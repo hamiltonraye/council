@@ -20,10 +20,13 @@ At thread open in a workspace: "Council engine X is available (you have Y)" with
 ## Engine versus data
 Engine (this repository): `agents/`, `skills/`, `commands/`, `scripts/`, `orchestrator/`, `presets/`, `docs/`, `templates/`, `CLAUDE.md`, `AGENTS.md`. Data (a workspace): `council.md`, `benches/`, plus its own `CLAUDE.md`, `AGENTS.md`, `README.md` born from `templates/workspace/`. A release never touches data. A preset change does not change any bench already copied from it.
 
+## Taking in an upstream release
+This is Hamilton Raye's copy of the acevans82-labs engine. To take in a new upstream release: add `https://github.com/acevans82-labs/council.git` as a second remote named `upstream`, merge its new tag into `main`, keep the `hamiltonraye` repository references, then tag and push as below.
+
 ## Workspace template
-`acevans82-labs/council-workspace` is a separate, tiny, public template repository: the four files from `templates/workspace/` plus `.gitmodules` pointing at this engine. When those four files change here, copy them there in the same release.
+`hamiltonraye/council-workspace` is a separate, tiny, public template repository: the four files from `templates/workspace/` plus `.gitmodules` pointing at this engine. When those four files change here, copy them there in the same release.
 
 ## Onboarding a tester
-1. `gh repo create my-council --template acevans82-labs/council-workspace --private --clone && cd my-council && git submodule update --init`, open it in Claude Code, say "set up my council".
+1. `gh repo create my-council --template hamiltonraye/council-workspace --private --clone && cd my-council && git submodule update --init`, open it in Claude Code, say "set up my council".
 2. They need Python 3.9+, `gh` authenticated, and for cloud rounds a Claude Code cloud environment with the GitHub app on their repo (`docs/cloud-setup.md`).
 3. Point them at `docs/how-a-round-works.md` first and `ROADMAP.md` for what is coming.

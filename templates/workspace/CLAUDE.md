@@ -1,7 +1,7 @@
-<!-- council-workspace block, engine template version 1.3.1. The doctor diffs this file against engine/templates/workspace/CLAUDE.md and offers the update. -->
+<!-- council-workspace block, engine template version 1.3.3. The doctor diffs this file against engine/templates/workspace/CLAUDE.md and offers the update. -->
 # This is a council workspace
 
-This repository holds one person's (or one team's) **council data**: `council.md` (who the principal is, the benches, the connections, the cloud routines) and `benches/` (each hat, its seats, its context, its efforts and rounds). The **engine** that runs it, the personas, skills, commands, scripts and orchestrators, lives in the `engine/` folder, a git submodule pinned to a released version of the public council engine (github.com/acevans82-labs/council). You never edit `engine/`; you update it.
+This repository holds one person's (or one team's) **council data**: `council.md` (who the principal is, the benches, the connections, the cloud routines) and `benches/` (each hat, its seats, its context, its efforts and rounds). The **engine** that runs it, the personas, skills, commands, scripts and orchestrators, lives in the `engine/` folder, a git submodule pinned to a released version of the public council engine (github.com/hamiltonraye/council). You never edit `engine/`; you update it.
 
 **Read `engine/CLAUDE.md` now and follow it**, with this one path rule on top:
 - A path in any engine file that starts with `agents/`, `skills/`, `commands/`, `scripts/`, `orchestrator/`, `presets/`, `docs/`, `examples/` or `templates/` is relative to `engine/`. So `skills/persona-protocol` means `engine/skills/persona-protocol`, and `python3 scripts/doctor.py` means `python3 engine/scripts/doctor.py`.

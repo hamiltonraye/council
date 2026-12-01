@@ -5,15 +5,15 @@
 You wear several hats. Each hat gets a **bench**: a board member's bench, a founder's bench, a head-of-regulatory bench, a parent's bench. Each bench has the seats that hat needs and a question it answers with a score. Each thing a bench works on is an **effort**. Each pass of the council on an effort is a **round**, and round N picks up exactly where round N-1 left off: the council tells you what it needs from you, you answer what you can, and it carries the rest forward.
 
 ## Engine and workspace
-This repository is the **engine**: personas, skills, commands, scripts, orchestrators, presets. It is versioned by tag and read-only for everyone but its maintainers. Your data lives in a **workspace** of your own, created from the [council-workspace](https://github.com/acevans82-labs/council-workspace) template, with this engine mounted at `engine/` and pinned to a release. You update the engine; you never edit it.
+This repository is the **engine**: personas, skills, commands, scripts, orchestrators, presets. It is versioned by tag and read-only for everyone but its maintainers. Your data lives in a **workspace** of your own, created from the [council-workspace](https://github.com/hamiltonraye/council-workspace) template, with this engine mounted at `engine/` and pinned to a release. You update the engine; you never edit it.
 
 ## Install in five minutes
-1. **Make your workspace.**
+1. **Make your workspace.** On GitHub, open [hamiltonraye/council-workspace](https://github.com/hamiltonraye/council-workspace), click **Use this template**, then **Create a new repository**, name it `my-council` and set it to **Private**. Then clone it with GitHub Desktop (it fetches the engine for you), or from a terminal:
    ```bash
-   gh repo create my-council --template acevans82-labs/council-workspace --private --clone
+   gh repo create my-council --template hamiltonraye/council-workspace --private --clone
    cd my-council && git submodule update --init
    ```
-2. **Open it in Claude Code** and say "set up my council". Nothing else to install: the workspace's `CLAUDE.md` routes plain words to the engine's commands. (Slash commands, optional: `claude plugin marketplace add acevans82-labs/council` then `claude plugin install council@council`.)
+2. **Open it in Claude Code** and say "set up my council". Nothing else to install: the workspace's `CLAUDE.md` routes plain words to the engine's commands. (Slash commands, optional: `claude plugin marketplace add hamiltonraye/council` then `claude plugin install council@council`.)
 3. **Answer the setup questions**: who you are, which hats you wear, which one to bench first. Setup offers a preset that matches and adjusts it with you.
 4. **Bring the first effort**: "run the council on Acme" or "vet this idea". Intake is one batch of questions; then the council runs. For a quick answer, "consult the council on X" gives a cited memo in minutes.
 
@@ -108,6 +108,8 @@ The engine is deliberately small: two scripts and a template. Everything else is
 Each effort's documents live in its own folder and are read only during that effort's rounds. Keep your copy private if your efforts are. To keep supplied documents out of git entirely, uncomment the last line of `.gitignore`.
 
 ## Lineage
+Council is built and maintained by acevans82-labs (MIT licensed). This copy is maintained by Hamilton Raye for its AI Executive Bootcamp; it points at Hamilton Raye's repositories and takes in acevans82-labs releases as they come.
+
 Council generalizes a private board-director's council built for US healthcare-services companies in 2026. That council's method (evidence tiers, the headline threshold, the conflict register, the rebuttal round, the evidence auditor, priority tiers on every ask) is kept whole; its field lives on as the `board-director-healthcare` preset.
 
 ## The suite

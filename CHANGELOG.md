@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.3 — 2026-12-01
+- **Hamilton Raye copy.** Repository references (the workspace template, the plugin marketplace, setup steps) now point at `hamiltonraye/council` and `hamiltonraye/council-workspace`, so AI Executive Bootcamp attendees set up from Hamilton Raye's repositories. The README's install step starts from GitHub's **Use this template** button, so nobody needs a terminal to make a workspace. Engine behavior is unchanged from 1.3.2. Why: attendees get one place to start, and updates come from the copy Hamilton Raye checks.
+- Workspace template 1.3.3: the engine link in the workspace `CLAUDE.md` names the new repository. The doctor offers to copy it over after the update.
+
 ## 1.3.2 — 2026-10-25
 - **The dashboard is published as a page, every time.** Every round close, and every consult that builds a dashboard, now delivers the dashboard twice: as a published claude.ai page (a link in the reply and in the pull request) and as the HTML file. `build_dashboard.py --artifact` writes the page version with a specific title ("Acme Round 2 Ledger") and a layout that fits a phone. Before anything is published, it lists personal emails and phone numbers for review, and `--redact` removes them. In the cloud, where publishing is not available, the local thread publishes the page when the round lands. Why: the page opens anywhere with one tap, and the file stays as the record.
 - The dashboard fits phone width (narrow-screen layout for the header and the numbers strip).
