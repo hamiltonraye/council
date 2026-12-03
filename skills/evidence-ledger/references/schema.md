@@ -84,8 +84,16 @@ One ledger per effort, at `benches/<bench>/efforts/<effort>/ledger.json`. Prior 
   "assessment": {
     "label": "the bench's score label, e.g. 'Probability of value creation over 3–5 years'",
     "score": 62, "band": 12, "horizon": "from the bench",
+    "base_rate": {"rate": 45, "reference_class": "PE-backed US healthcare services platforms, $10-100M revenue, 2012-2020",
+      "n": 214, "period": "2012-2020", "outcome_measured": "returned 2.0x or more over the hold",
+      "basis": "published | blended | neutral prior", "leans": "up (survivorship) | down (non-comparable denominator) | neutral",
+      "ladder": [{"rung": 0, "reference_class": "all US firms", "rate": 50, "n": null, "use": "context", "why": "not comparable", "source_ids": ["E-030"]}],
+      "source_ids": ["E-031"]},
+    "driver_index": 62,
+    "coverage": 55,
+    "override": {"points": 0, "finding_id": null, "reason": null},
     "drivers": [
-      {"name": "Competitive standing", "key": "standing", "weight": 20, "score": 6, "rationale": "string", "finding_ids": ["F-001"]}
+      {"name": "Competitive standing", "key": "standing", "weight": 20, "score": 6, "assessed": true, "peer_benchmark": "sub-sector median EBITDA 14% (E-040)", "rationale": "string", "finding_ids": ["F-001"]}
     ],
     "verdict": "narrative, 2–4 paragraphs, neutral voice",
     "top_movers": ["string x3"],
@@ -96,7 +104,7 @@ One ledger per effort, at `benches/<bench>/efforts/<effort>/ledger.json`. Prior 
   },
   "exec_summary": {"see skills/council-ledger": "schema and caps live there"},
   "score_history": [
-    {"round_id": "r1-20261020", "date": "2026-10-20", "score": 62, "band": 12, "note": "initial"}
+    {"round_id": "r1-20261020", "date": "2026-10-20", "score": 62, "band": 12, "base_rate": 45, "coverage": 55, "note": "initial"}
   ]
 }
 ```
@@ -107,4 +115,5 @@ Notes
 - `so_what` is required on headlines; `driver` is required on every finding so the chair can roll findings into driver scores. Driver keys come from the bench's scoring frame in `bench.md`.
 - Stakeholder findings carry `question` so the assessment can group them by the three questions.
 - `why_principal` is required on every judgment call. When the principal answers between rounds, `answer`, `answered_at` and `answered_in_round` are filled and the answer is recorded as T1 evidence ("principal, round N answers").
+- `assessment.score` is the council outlook (the base rate moved by the drivers, per `skills/scoring`). `base_rate`, `driver_index` and `coverage` were added in 1.4.0; ledgers from earlier rounds lack them and need no change, and the dashboard shows them only when present.
 - `effort.noun` is what the bench calls the thing it assesses; outputs use it in prose ("how the idea lands with each stakeholder").

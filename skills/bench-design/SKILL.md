@@ -1,6 +1,6 @@
 ---
 name: bench-design
-description: "How to design a bench: the interview that turns a person's role, field and question into a configured council (bench.md plus a seats/ folder), either from a preset or from scratch. Covers the roster method (who decides whether the effort succeeds; what must be true), the scoring frame (drivers, weights, anchors, label), the assessment outline, and the default frames per kind of effort. Read by /council-setup and /council-bench, and by anyone editing a bench by hand."
+description: "How to design a bench: the click-through interview that turns a person's role, field and question into a configured council (bench.md plus a seats/ folder), either from a preset or from scratch. Covers the roster method (who decides whether the effort succeeds; what must be true), the scoring frame (drivers, weights, anchors, label), the assessment outline, and the default frames per kind of effort. Read by /council-setup and /council-bench, and by anyone editing a bench by hand."
 ---
 
 # bench-design
@@ -18,18 +18,51 @@ benches/<slug>/
 
 Benches are cheap. Make one per hat, not one giant bench. Switching hats is switching the active bench.
 
-## The interview (one batch, skip what is known)
-1. **The hat.** Your role title in this hat, and the organization or "personal". What you can decide alone in this role, and what you cannot.
-2. **The field.** The industry, discipline or domain, in a sentence. The jurisdictions that matter.
-3. **What the bench assesses.** Pick a noun: company, idea, deal, decision, initiative, question, or your own. Give two example efforts.
-4. **The question.** In one sentence, what the council should answer about each effort, with a horizon ("probability of value creation over 3–5 years", "should we proceed, and what has to be true", "likelihood this delivers its objective by Q3", "which option best serves [goal] over the next two years").
-5. **Who decides whether an effort succeeds.** The people and bodies whose reaction matters: customers, users, partners, regulators, investors, staff, family, a counterparty. Each becomes a stakeholder seat.
-6. **What must be true.** The facts that have to hold: the numbers, the market, the rules, the feasibility, the evidence base. Each becomes an analyst seat.
-7. **The other party.** Who receives a briefing after a round (a management team, a counterparty, a vendor, nobody).
-8. **Confidentiality.** Anything that never leaves the effort folder; whether documents should be committed or kept local.
-9. **Context.** What every convening should already know before it starts: a page on the organization or situation, a glossary, the current strategy or plan, who is who, decisions already made, rules of the house. Collect what exists now into `context/`; list what to add later in `context/README.md`.
-10. **Materials.** What material a serious assessment needs on this bench (a board deck, financials, a plan, a study, a budget) and what a lighter one can do without. This becomes the materials ladder.
-11. **Preset.** Offer the presets whose noun and role match (`presets/*/bench.md`, read their frontmatter). The principal picks one to adjust, or builds from scratch.
+## The interview (click-through screens, skip what is known)
+Ask per `skills/asking`: screens of clickable choices, typing only where nothing can be offered, a confirmation card before anything is written. Say up front: "Five quick screens, mostly clicks." Skip any screen the conversation, `council.md` or the arguments already answer.
+
+### Screen 1: the hat
+| header | question | options (tailor from `council.md`'s "Hats not yet benched" and the conversation) |
+| --- | --- | --- |
+| Hat | Which hat is this bench for? | Up to four hats the principal already named, else: Board member or advisor · Founder or owner · Investor or deal team · Operator or functional leader |
+| Assesses | What will this bench review? | New ventures or ideas · Deals (PE, M&A, investment) · Companies (diligence, board review) · Plans and initiatives (marketing, GTM, ops). Other covers decisions, research questions, personal choices |
+| Org | Is this for an organization or personal? | The organization(s) named so far · Personal |
+
+### Screen 2: the preset
+Offer the presets whose noun and role match (`presets/*/bench.md` frontmatter), best match first and Recommended, with a one-line description of each and its seat count. Last option: **Build from scratch**. If more than four match, show the top three plus "See all presets".
+
+### Screen 3: the field and the benchmark
+| header | question | options |
+| --- | --- | --- |
+| Field | Which industry or field? | Two or three specific guesses from the conversation and the hat (sub-sector level) |
+| Peers | Who should this bench usually be compared against? | Draft two or three reference classes from the answers so far ("PE-backed US healthcare services, $10–100M revenue") · "Decide per effort at intake". This becomes `reference_class_hint` |
+| Geography | Which jurisdictions matter? | United States · North America · Europe · Global |
+| Horizon | Over what period should it judge? | 6–12 months · 18–24 months · 3–5 years (preselect the preset's) |
+
+### Screen 4: the question and the people
+| header | question | options |
+| --- | --- | --- |
+| Question | What should the council answer each time? | The preset's `score_label`, adjusted to the field (Recommended) · one or two alternatives drafted from the hat |
+| Decides | Whose reaction decides success? | multiSelect of the stakeholder seats the preset or the noun implies (customers, investors, regulators, partners, staff, a counterparty), best four first. Each becomes a stakeholder seat |
+| Facts | What must be true? | multiSelect of the analyst seats the noun implies (financials, market, regulation, operations, valuation and precedent, technology, evidence), best four first. Each becomes an analyst seat |
+| Briefing | Who gets a briefing after a round? | The preset's other party · Management team · Counterparty · Nobody |
+
+If more seats are implied than fit, add one follow-up screen for the rest.
+
+### Screen 5: materials and privacy
+Before this screen, look for candidate context: folders in the workspace and connected drives (Google Drive, Notion, SharePoint) whose names match the organization or the hat.
+| header | question | options |
+| --- | --- | --- |
+| Context | What should every review already know? | multiSelect of up to four found documents or folders (an overview, a strategy, an org chart, a glossary) · "Nothing yet, add later" |
+| Materials | What does a serious review on this bench need? | Drafted ladders for the noun ("Board deck + financials + contracts", "Pitch + model + customer evidence") · "Use the preset's" (Recommended) |
+| Privacy | How private are effort documents? | Committed to the private repo (Recommended) · Kept local, never committed |
+| Gate | If key material is missing, should a run stop? | No, run lighter and say what's missing (Recommended) · Yes, stop until it arrives (`materials_gate: hard`) |
+
+### Typing (only what cannot be clicked)
+One short message, numbered one-line blanks, any may be left blank: the role title in this hat; what the principal can decide alone in this role and what they cannot; two example efforts. Offer drafted versions as clickable options first where the conversation allows.
+
+### Confirm
+Show the bench card: name, hat and role, noun, field, reference class, horizon, the question, the roster by layer, the other party, the materials ladder, privacy, and anything assumed. Then **Build this bench (Recommended)** / **Change something** / **Cancel**. Write nothing before Build.
 
 ## Roster method
 - **Analysts** (phase 2) establish facts. Four to eight. Always include whichever of `financial`, `market-competitive`, `regulatory-policy`, `operating-model`, `research-evidence`, `options-tradeoffs`, `technical-feasibility`, `product-positioning`, `valuation-precedent` the "what must be true" answer implies.
@@ -39,7 +72,7 @@ Benches are cheap. Make one per hat, not one giant bench. Switching hats is swit
 - Give each seat a default `relevance` (high / moderate / low). The chair re-rates per effort and drops Low stakeholders.
 
 ## Scoring frame
-Four to eight drivers, weights summing to 100, each with anchors for 9–10, 5–6 and 0–2. Derive them from the question: what would have to be strong for the answer to be yes. Name the `score_label` in words. Add standards (thresholds) if the field needs them. Default frames by noun are below; adjust, do not copy blindly.
+Four to eight drivers, weights summing to 100, each with anchors for 9–10, 5–6 and 0–2. Derive them from the question: what would have to be strong for the answer to be yes. Write anchors relative to peers in the reference class (5–6 is typical of those peers), and describe what is weak in the effort, not what is missing from the file: `skills/scoring` treats an unassessed driver as typical-with-a-wide-band, never as a low score. Name the `score_label` in words, and the `reference_class_hint` the base rate starts from. Add standards (thresholds) if the field needs them. Default frames by noun are below; adjust, do not copy blindly.
 
 ### Default frames
 **company** (label: Probability of value creation over [horizon]): standing 20 · value_proposition 20 · operating 15 · runway 15 · regulatory 15 · capital 15.
@@ -81,6 +114,7 @@ field: <one line>
 noun: company | idea | deal | decision | initiative | question | <own>
 other_party: <who gets the briefing, or none>
 horizon: <period>
+reference_class_hint: <the default comparison group for the base rate: industry, sub-sector, stage or size, model, ownership; never 'all businesses'>
 preset: <preset slug or custom>
 rebuttal: on
 lookback_months: 24
@@ -133,4 +167,4 @@ Who they are, what they may see, what they may not.
 ```
 
 ## After writing
-Create `context/README.md`. Run `python3 scripts/doctor.py` and fix what it reports. Add the bench to the index in `council.md`. Tell the principal the roster in one compact table and the question in one line, and offer to start the first effort.
+Create `context/README.md`. Run `python3 scripts/doctor.py` and fix what it reports. Add the bench to the index in `council.md`. Tell the principal the roster in one compact table and the question in one line, then one screen: **Start the first effort (Recommended)** / **Adjust a seat** / **Done for now**.

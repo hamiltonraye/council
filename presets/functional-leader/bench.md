@@ -7,6 +7,7 @@ field: <fill in: the function and the company in one line, e.g. "regulatory and 
 noun: initiative
 other_party: the executive sponsor or steering group
 horizon: the initiative's target date, default 6–18 months
+reference_class_hint: initiatives of this type in organizations of similar size, sector and maturity; <fill in>
 preset: functional-leader
 rebuttal: on
 lookback_months: 24

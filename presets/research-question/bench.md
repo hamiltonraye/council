@@ -7,6 +7,7 @@ field: <fill in: the discipline or subject area the questions tend to come from,
 noun: question
 other_party: none
 horizon: not applicable
+reference_class_hint: studies of the same design in the same field and period; <fill in>
 preset: research-question
 rebuttal: on
 lookback_months: 120

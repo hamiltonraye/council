@@ -7,6 +7,7 @@ field: Any industry. The company the principal governs, runs or may join. <fill 
 noun: company
 other_party: The company's management team
 horizon: 3–5 years
+reference_class_hint: companies in the same sub-sector, revenue band and ownership type (public, PE-backed, founder-led) over the horizon; <fill in>
 preset: board-director
 rebuttal: on
 lookback_months: 24

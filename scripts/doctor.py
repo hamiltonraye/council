@@ -232,6 +232,9 @@ def check_bench(root, bench_dir, personas, is_preset=False):
         warn(f"{label}/bench.md: slug '{fm['slug']}' != folder name")
     if fm.get("noun") and fm["noun"] not in NOUNS:
         warn(f"{label}/bench.md: noun '{fm['noun']}' is custom (fine; outputs will use it as written)")
+    if not fm.get("reference_class_hint"):
+        warn(f"{label}/bench.md: no 'reference_class_hint' in frontmatter; the base rate will rely on each effort's "
+             "Benchmark alone (skills/scoring, step 1). Add the bench's usual peer group, never 'all businesses'")
     if not re.search(r"score_label\s*:", body):
         err(f"{label}/bench.md: no 'score_label:' line (skills/scoring needs it)")
     drivers = md_tables(body, r"###\s+Drivers")

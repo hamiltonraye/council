@@ -7,6 +7,7 @@ field: <fill in: the market and the kind of product or service in one sentence, 
 noun: idea
 other_party: none
 horizon: to the next milestone, default 18–24 months
+reference_class_hint: ventures in the same category, at the same stage, on the same funding path (bootstrapped, angel, venture), never all new businesses; <fill in>
 preset: founder-venture
 rebuttal: on
 lookback_months: 24

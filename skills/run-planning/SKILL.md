@@ -14,14 +14,18 @@ Planning always happens **in the local thread**, right after intake, with the pr
 - A quick consult that dispatches more than three seats, or any seat on the strongest model. A quick consult of three seats or fewer on the default ladder needs no plan; say "quick, three seats, about $3 to $8" in one line and go.
 - A resumed round: re-plan only what is left (the remaining phases), and keep what was spent as a line in the receipt.
 
-## The questions, in one message
-Skip any the conversation already answered; say what you assumed.
-1. **Ceiling.** What is the dollar ceiling for this run (and for the next round, if known)?
-2. **Milestone.** What exactly is being scored this time, and what is out of scope?
-3. **Tracks.** Which research tracks matter most, in order? Anything that can run lighter or sit out?
-4. **Seats.** Any guest seat to add, or seats that can sit out?
-5. **Models.** Any model off the table? (Default: none; the plan optimises value per dollar.)
-6. **Where.** Here in this thread, or the cloud routine? (Cloud is the default for a round when `council.md` records a routine.)
+## The questions, as screens
+Ask per `skills/asking`. Skip any the conversation or the intake card already answered and show them on the summary as assumed. Draft the options from the depth, the bench and the last cost receipt.
+| header | question | options |
+| --- | --- | --- |
+| Ceiling | What is the most this run may cost? | Three amounts bracketing the estimate for this depth (for a deep round: $150 · $250 (Recommended) · $500), plus Other |
+| Where | Where should it run? | In the cloud, unattended (Recommended when `council.md` records a routine) · Here in this thread |
+| Lighter | Anything that can run lighter or sit out? | multiSelect: Low-relevance stakeholders · The second sitting · Helpers · Nothing, run it all (Recommended) |
+| Models | Any model off the table? | None, optimise value per dollar (Recommended) · No Fable · No Opus · Sonnet only |
+
+A second screen only when the run needs it: **Guest seat** (None (Recommended) · up to three drafted guests the intake implied), **Tracks first** (multiSelect of the research tracks the brief implies, in drafted order). The milestone and what is out of scope come from the intake card; ask only if it left them open.
+
+Without `AskUserQuestion`, send the same questions as one form-style message per `skills/asking`.
 
 ## The model ladder
 | Use | Model | Why |
@@ -107,7 +111,7 @@ Before asking for go, show one screen, plain English, no jargon:
 **What it will not cover:** <out of scope, one line>
 ```
 
-Then ask with buttons: **Go**, **Change the plan**, **Cancel**. On Go, write `approved:` into the plan, commit the brief, and only then dispatch or fire the routine. On Change, edit and show the screen again. A change to the ceiling, depth or models after approval is a new approval.
+Then one `AskUserQuestion` screen: **Go (Recommended)**, **Change the plan**, **Cancel**. "Change the plan" offers the summary's lines (ceiling, depth, seats, models, where) as a multiSelect and re-asks only those. On Go, write `approved:` into the plan, commit the brief, and only then dispatch or fire the routine. On Change, edit and show the screen again. A change to the ceiling, depth or models after approval is a new approval.
 
 ## Recording what was used
 The chair records the model actually used per seat in the phase minutes (`phases[].summary`), names each dispatch `p<phase> <seat_id>` (so `cost_report.py` can map spend to phases), and passes every seat its search budget and the helper rule. At the close, `skills/round-close` writes the cost receipt against this plan.

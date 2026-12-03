@@ -7,6 +7,7 @@ field: Any industry. Investments, acquisitions, sales, mergers, liquidations and
 noun: deal
 other_party: The counterparty (and the target's management team, where distinct)
 horizon: The hold or completion period; default 3–5 years
+reference_class_hint: deals of the same type, sector, size band and sponsor type in a comparable vintage window; <fill in>
 preset: investor-deal
 rebuttal: on
 lookback_months: 24

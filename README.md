@@ -15,7 +15,7 @@ This repository is the **engine**: personas, skills, commands, scripts, orchestr
    ```
 2. **Open it in Claude Code** and say "set up my council". Nothing else to install: the workspace's `CLAUDE.md` routes plain words to the engine's commands. (Slash commands, optional: `claude plugin marketplace add hamiltonraye/council` then `claude plugin install council@council`.)
 3. **Answer the setup questions**: who you are, which hats you wear, which one to bench first. Setup offers a preset that matches and adjusts it with you.
-4. **Bring the first effort**: "run the council on Acme" or "vet this idea". Intake is one batch of questions; then the council runs. For a quick answer, "consult the council on X" gives a cited memo in minutes.
+4. **Bring the first effort**: "run the council on Acme" or "vet this idea". Intake is a few click-through screens (review type, benchmark, success, which files to read); then the council runs. For a quick answer, "consult the council on X" gives a cited memo in minutes.
 
 Python 3.9+ is the only requirement; the scripts use the standard library.
 
@@ -23,7 +23,7 @@ Python 3.9+ is the only requirement; the scripts use the standard library.
 The first turn of every new thread in your workspace runs the doctor's quick check. When a new engine release exists, it says so, shows the release notes, and offers **Update now**, **Skip** or **Remind me in 3 days**. Updating moves the `engine/` pointer; your benches are never touched. By hand: `python3 engine/scripts/check_update.py --apply`.
 
 ## What a round produces
-- **A score** (0–100 with a confidence band) against the question your bench asks, with the three findings that moved it.
+- **A score** against the question your bench asks, shown as the base rate for a named peer group, the council's outlook (0–100 with a confidence band) and evidence coverage, with the three findings that moved it.
 - **An assessment** in a neutral voice you could forward unedited.
 - **A dashboard**: one HTML file with an executive view, a narrative view and an audit view where every ID clicks through to its evidence.
 - **What the council needs from you**: numbered, tiered 0–3, the seed of the next round.

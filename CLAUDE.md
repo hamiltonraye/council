@@ -35,7 +35,7 @@ benches/<bench>/context/      standing material every convening reads first (the
 benches/<bench>/efforts/<effort>/   brief, documents, ledger.json, rounds/, consults/, watch.md, assessments/, dashboards/
 presets/<preset>/             ready-made benches to copy and adjust
 agents/                       the persona library (generic charters) and _template.md
-skills/                       the rules of the council: protocols, ledger, scoring, outputs, design
+skills/                       the rules of the council: protocols, ledger, scoring, outputs, design, asking
 commands/                     the slash commands above
 orchestrator/orchestrate.md   how a cloud routine runs a round unattended; orchestrator/watch.md runs the standing watch
 scripts/                      merge_ledger.py, doctor.py; the dashboard builder is under skills/council-ledger
@@ -48,6 +48,7 @@ scripts/cost_report.py        the cost receipt: real token usage from the sessio
 - **Nothing reaches an output without a ledger ID.** Evidence, findings, conflicts, rulings, requests, gaps, handoffs. See `skills/evidence-ledger`.
 - **The chair never reads a persona's reasoning**, only its five-line summary and the merged ledger. Dispatch personas as subagents with their own context, each told its seat ID, seat brief path and charter path.
 - **Outputs never say "you".** The principal's asks go in "What the council needs from the principal", tiered 0–3.
+- **Everything interactive is clickable.** Whenever the principal is asked anything (setup, a bench, a seat, intake, the plan, the watch, a pivot, the close), it is a screen of clickable choices per `skills/asking`, with typing only for what cannot be offered and a confirmation card before anything is written. Where there are no buttons, the same questions go as one form-style message.
 - **Run to completion.** Pause mid-round only when the effort is ambiguous or a supplied document contradicts the premise. Batch everything else into the requests list.
 - **Depth is a budget, not a roster.** Every convening is quick, standard or deep (`skills/convening`). Quick writes a memo and no ledger; standard and deep are rounds. The materials gate runs at every depth and says cleared, downgraded or blind.
 - **Plan locally, then spend.** Intake and run planning (`skills/run-planning`: a dollar ceiling, a model per seat, an estimate, a one-screen summary) happen in the local thread with the principal, and nothing is dispatched or fired before the principal's go. The cloud never plans.

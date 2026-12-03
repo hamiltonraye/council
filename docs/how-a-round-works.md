@@ -4,7 +4,7 @@ You bring the council something: a company you sit on the board of, an idea you 
 
 A **round** is one full pass of the council on that effort. It always runs in the same order:
 
-1. **Intake and the plan.** In chat, the session asks you one batch of questions: what the thing is, the case for it as its proponents make it, what you believe that should be tested, what worries you, which documents you can share. It writes a brief. Then it plans the run with you: your dollar ceiling, which seats sit, which model each one uses, and what it should cost, on one screen. Nothing runs until you say go.
+1. **Intake and the plan.** In chat, the session walks you through a few short click-through screens: what kind of review this is, who it should be benchmarked against (industry, stage, ownership), what success looks like, which folders and files to read, and a few lines on the case and your concerns. It ends on a one-screen card of everything it will use, including anything it assumed. It writes a brief. Then it plans the run with you: your dollar ceiling, which seats sit, which model each one uses, and what it should cost, on one screen. Nothing runs until you say go.
 2. **Roster.** The chair reads the bench's seats and rates how relevant each one is to this effort. Seats that have nothing to say sit out.
 3. **Analysts** (three at a time, blind to each other). Each establishes facts in its lane: the numbers, the market and the rivals, the rules, how it actually works, what the buyer is really buying, what precedent says, what the evidence says, what the real options are. Every fact gets an evidence record with a source. Everything they expected to find and could not becomes a recorded gap.
 4. **Conflict register.** The chair lines up the facts and logs every place two sources disagree. Nothing is quietly resolved.
@@ -13,12 +13,12 @@ A **round** is one full pass of the council on that effort. It always runs in th
 7. **Rebuttal.** Every stakeholder gets one pass to defend or revise its view against the others and the red team. One pass, no chains.
 8. **Answer pass.** Open challenges go back to the analyst best placed to answer them.
 9. **Evidence auditor.** Checks every headline's chain back to its sources, demotes what does not hold, and names the single weakest piece of evidence the score rests on.
-10. **Synthesis.** The chair scores the bench's drivers from cited findings, writes the verdict, tiers every open item by how much it matters, and produces the assessment, the dashboard, and **what the council needs from you**.
+10. **Synthesis.** The chair sets the base rate from the narrowest peer group with published data (the same sector, stage and ownership, never all businesses), scores the bench's drivers against those peers from cited findings, moves the base rate to the outlook, writes the verdict, tiers every open item by how much it matters, and produces the assessment, the dashboard, and **what the council needs from you**.
 
 That last list is the hinge. The council does not stop because it ran out of things to say; it stops because the rest depends on things only you can supply: a document, a decision, an answer. You answer what you can, when you can, and start the **next round**. The council carries every piece of evidence, every open conflict and every unanswered request forward, re-runs only the seats your answers touch, and tells you what moved and why. Round after round, for as long as the effort lives.
 
 ## What you get after each round
-- **The score**, 0 to 100 with a confidence band, against the question your bench asks, and the three things that moved it.
+- **The score**, as three numbers side by side: the base rate for comparable efforts (with the peer group named), the council's outlook for this one with a confidence band, and evidence coverage (how much the council could verify). Thin files widen the band; they do not drag the odds down.
 - **The assessment**, a written document in a neutral voice that you could forward unedited.
 - **The dashboard**, one HTML file with an executive view, a narrative view for sharing, and an audit view where every ID is clickable back to its evidence.
 - **The requests list**, numbered and tiered, Tier 0 first.
