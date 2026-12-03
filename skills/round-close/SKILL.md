@@ -55,7 +55,7 @@ Locally, use `SendUserFile` when the session has it (status `normal` when the pr
 
 ## 5. The close message
 Plain English, short, no ledger jargon in the first screen:
-- the score label, score and one-paragraph verdict;
+- the score label, the outlook with its band, the base rate with its reference class, evidence coverage, and the one-paragraph verdict;
 - what moved since the last round (round 2+);
 - the published dashboard link and the four delivered files;
 - the cost line ("$203 against an estimate of $185 and a ceiling of $250; phase 2 ran over because ...");

@@ -20,14 +20,14 @@ Structure, in this order; sections with nothing to say are one line, never omitt
 Round [round_id] (round N) · [initial | update: trigger] · depth: [standard|deep] · materials: [cleared|downgraded|blind: items] · [date] · Chair competence: [rating]
 
 ## 1. Score and verdict
-[score_label]: score, band, horizon. The verdict. Top movers. Biggest stakeholder risk. What would raise the score.
+[score_label]: outlook, band, horizon, then on the same line the base rate with its reference class and n, and evidence coverage ("Outlook 42% ±14 · base rate 30%, PE-backed US dental platforms 2012–2020, n = 88 · coverage 55%"). The arithmetic in one line from `scripts/score.py`. The verdict. Top movers. Biggest stakeholder risk. What would raise the score.
 (Round 2+: movement since the last round, which drivers moved, and which principal answers moved them.)
 
 ## 2. [Subject sections from the bench's assessment outline, e.g. Industry standing / Competitive positioning / Operating strengths and weaknesses, or Problem and demand / Solution and differentiation / Timing]
 One to three paragraphs each, citing F- IDs. Named rivals, named jurisdictions, named constituencies.
 
-## 3. Driver scores
-The table: driver, weight, score, rationale, finding IDs.
+## 3. Base rate and driver scores
+The reference-class ladder: rung, class, rate, n, used or not and why, source IDs; the rung used, and which way it leans. Then the driver table: driver, weight, score (vs. peers), assessed or not, the peer benchmark used, rationale, finding IDs.
 
 ## 4. How the [noun] lands with each stakeholder
 One short section per stakeholder on the roster, in the bench's roster order. Each: the persona's `view` paragraph, then findings grouped by the three questions with tags and IDs, plus any table the seat's charter promises (a jurisdictions table, a line-of-business table, an access assessment).

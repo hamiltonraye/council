@@ -7,6 +7,7 @@ field: US healthcare services and benefits businesses: benefits administration a
 noun: company
 other_party: The company's management team
 horizon: 3–5 years
+reference_class_hint: US healthcare companies in the same sub-sector (payer services, provider, health IT, life sciences services), revenue band and ownership type; <fill in>
 preset: board-director-healthcare
 rebuttal: on
 lookback_months: 24

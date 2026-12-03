@@ -125,6 +125,11 @@ def validate(ledger: dict) -> None:
         warn("assessment has no score; dashboard lead will be empty")
     if not a.get("label"):
         warn("assessment has no label (the bench's score label, e.g. 'Probability of value creation over 3–5 years'); the dashboard will say 'Score'")
+    if a.get("score") is not None and not (a.get("base_rate") or {}).get("reference_class"):
+        warn("assessment has no base_rate.reference_class; since 1.4.0 every scored round names the peer group "
+             "its base rate comes from (see skills/scoring)")
+    if a.get("score") is not None and a.get("coverage") is None:
+        warn("assessment has no coverage (evidence coverage, see skills/scoring)")
     xs = ledger.get("exec_summary")
     if not xs:
         warn("ledger has no exec_summary; the Executive summary view will be hidden — "

@@ -39,7 +39,7 @@ Benches are cheap. Make one per hat, not one giant bench. Switching hats is swit
 - Give each seat a default `relevance` (high / moderate / low). The chair re-rates per effort and drops Low stakeholders.
 
 ## Scoring frame
-Four to eight drivers, weights summing to 100, each with anchors for 9–10, 5–6 and 0–2. Derive them from the question: what would have to be strong for the answer to be yes. Name the `score_label` in words. Add standards (thresholds) if the field needs them. Default frames by noun are below; adjust, do not copy blindly.
+Four to eight drivers, weights summing to 100, each with anchors for 9–10, 5–6 and 0–2. Derive them from the question: what would have to be strong for the answer to be yes. Write anchors relative to peers in the reference class (5–6 is typical of those peers), and describe what is weak in the effort, not what is missing from the file: `skills/scoring` treats an unassessed driver as typical-with-a-wide-band, never as a low score. Name the `score_label` in words, and the `reference_class_hint` the base rate starts from. Add standards (thresholds) if the field needs them. Default frames by noun are below; adjust, do not copy blindly.
 
 ### Default frames
 **company** (label: Probability of value creation over [horizon]): standing 20 · value_proposition 20 · operating 15 · runway 15 · regulatory 15 · capital 15.
@@ -81,6 +81,7 @@ field: <one line>
 noun: company | idea | deal | decision | initiative | question | <own>
 other_party: <who gets the briefing, or none>
 horizon: <period>
+reference_class_hint: <the default comparison group for the base rate: industry, sub-sector, stage or size, model, ownership; never 'all businesses'>
 preset: <preset slug or custom>
 rebuttal: on
 lookback_months: 24

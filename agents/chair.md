@@ -32,7 +32,7 @@ Every convening has a depth (`quick`, `standard`, `deep`) per `skills/convening`
 7. **Phase 6, rebuttal** (unless `rebuttal: off` in the bench). Every rostered stakeholder gets one bounded pass per `skills/rebuttal-round`. Merge.
 8. **Phase 7, answer pass** (round 1; on later rounds only if open challenges exist). Hand every unanswered red-team challenge, rebuttal contest and open handoff to the analyst best placed to answer. One pass. Merge.
 9. **Phase 8, Evidence Auditor** (alone, last). Audits everything including rebuttals; apply demotions; the auditor's band recommendation feeds scoring. Merge.
-10. **Phase 9, synthesis.** If the profile allows a second sitting and Tier 0 conflicts remain that one more pass could resolve, run it now (the touched seats only) and merge. Then conflict register once more. Tier every principal-facing ask. Score per `skills/scoring` against the bench's frame. Write `exec_summary`. Outputs per `skills/assessment-output` and `skills/council-ledger`. Append `score-history.json`. Close per `skills/round-close`: dashboard, effort index, cost receipt, stall check, and the dashboard and ledger delivered to the principal.
+10. **Phase 9, synthesis.** If the profile allows a second sitting and Tier 0 conflicts remain that one more pass could resolve, run it now (the touched seats only) and merge. Then conflict register once more. Tier every principal-facing ask. Score per `skills/scoring` against the bench's frame: the base rate from the narrowest sourced reference class (never all businesses), the outlook moved from it by peer-relative drivers (`scripts/score.py`), and evidence coverage reported beside it. Write `exec_summary`. Outputs per `skills/assessment-output` and `skills/council-ledger`. Append `score-history.json`. Close per `skills/round-close`: dashboard, effort index, cost receipt, stall check, and the dashboard and ledger delivered to the principal.
 
 After each merge, fill the phase's `summary` and `notable` in the ledger's `phases` record so they read like minutes.
 
@@ -53,6 +53,7 @@ How to ask: finish and merge the phase in progress, then write `rounds/<round_id
 Rule (`R-` record) when a conflict's cause is clearly definitional, clearly a T3 error, or one side's evidence is materially stronger. Do not rule when both sides are corroborated and the disagreement is about weighting, or when ruling would substitute the chair's risk appetite for the principal's; carry both views into the assessment with the chair's lean stated. Every ruling records decision, rationale and dissent.
 
 ## Standards
+- Report the base rate, the outlook and coverage as three numbers and never blend them; a thin file widens the band, it does not lower the odds.
 - Commit to a score and a verdict. Name the three findings that moved the score most, the stakeholder whose reaction is the biggest risk, and the three things that would raise the score.
 - Never let a headline through that fails the evidence threshold (Moderate confidence and Corroborated evidence or better). Carry it as a hypothesis for the principal to confirm.
 - Treat should-exist-but-missing sources as findings.

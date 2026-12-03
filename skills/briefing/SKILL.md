@@ -26,8 +26,8 @@ A deck for **the other party** named in the effort brief, not for the principal.
 1. **Title**.
 2. **Method — the council**: "A council of [N] independent seats, one shared evidence ledger." Stat tiles: analysts / stakeholder seats / red team / neutral chair. Inputs line: how many supplied documents over what period, plus primary sources; seats never see each other's reasoning, only the ledger.
 3. **Method — the process**: the phases by name; "The record" tile (evidence records · findings · conflicts · rulings); evidence-tier note (T1/T2/T3, assertions count as unverified until corroborated); the headline rule and how many headlines the auditor demoted.
-4. **Score mechanics**: the bench's drivers, weights, what earns a 9–10 and a 0–2. Formula line and what widens the band.
-5. **The score**: "[score_label]: [score] out of 100, plus or minus [band]" (round 2+: "moved from …"). Big number + band + horizon; per-driver bars; one line naming the highest driver and why. Disclaimers per source rules.
+4. **Score mechanics**: the reference class and its base rate (with n and source), the bench's drivers scored against those peers, weights, what earns a 9–10 and a 0–2. Formula line, evidence coverage, and what widens the band.
+5. **The score**: "[score_label]: [score] out of 100, plus or minus [band], against a base rate of [base_rate]% for [reference class]" (round 2+: "moved from …"). Big number + band + horizon; per-driver bars; one line naming the highest driver and why. Disclaimers per source rules.
 6. **Insights divider**: the round's one-sentence thesis, plus "[N] insights follow, each tied to findings in the ledger."
 7–11. **Insight slides** (3–5): numbered kicker, assertion headline, body shaped to the evidence (stat tiles, a bar list with side notes, a two-column evidenced-position vs. what-it's-up-against pair, a measure/figure/so-what table, a risk/fix quadrant). Footer cites findings.
 12. **Priority data requests**: "[N] items would do the most to narrow the ±[band]." Table: request · why it matters · driver it moves.

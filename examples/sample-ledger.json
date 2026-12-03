@@ -404,7 +404,8 @@
         "finding_ids": [
           "F-002",
           "F-005"
-        ]
+        ],
+        "assessed": true
       },
       {
         "name": "Value proposition strength",
@@ -414,7 +415,8 @@
         "rationale": "Operationally strong with channel-partners; channel conflict caps it.",
         "finding_ids": [
           "F-004"
-        ]
+        ],
+        "assessed": true
       },
       {
         "name": "Operating quality and execution",
@@ -424,7 +426,8 @@
         "rationale": "Payments and quoting praised; plan delivery unproven.",
         "finding_ids": [
           "F-004"
-        ]
+        ],
+        "assessed": true
       },
       {
         "name": "Growth runway",
@@ -435,7 +438,8 @@
         "finding_ids": [
           "F-001",
           "F-006"
-        ]
+        ],
+        "assessed": true
       },
       {
         "name": "Regulatory and policy tailwind",
@@ -445,15 +449,17 @@
         "rationale": "Binary on a dated federal decision.",
         "finding_ids": [
           "F-003"
-        ]
+        ],
+        "assessed": true
       },
       {
         "name": "Capital and exit optionality",
         "key": "capital",
         "weight": 15,
-        "score": 7,
-        "rationale": "Consolidating segment with multiple buyer types.",
-        "finding_ids": []
+        "score": 5,
+        "rationale": "No findings this round; scored typical of peers and the band widened (skills/scoring). Consolidating segment noted but unsourced.",
+        "finding_ids": [],
+        "assessed": false
       }
     ],
     "verdict": "Sample Co is a well-run administrator whose growth case is held hostage by its own channel strategy. Channel partners like the product and dislike competing with it; the plan's partner-channel growth will not arrive until that is resolved. The pending federal rule sets the ceiling on the lower-wage segment. If the board resolves the channel question in favor of partners and the pending federal rule goes the company's way, the score moves into the high 60s; if neither, into the 40s.",
@@ -468,11 +474,57 @@
       "Independent market sizing (principal: supply the deck's source)",
       "A favorable pending federal rule"
     ],
-    "confidence_rationale": "One headline demoted; one load-bearing gap open; capital driver rests on fewer than two findings.",
+    "confidence_rationale": "One headline demoted; one load-bearing gap open; capital driver unassessed. Base 55% · driver index 54 · outlook 58% ±14 · coverage 65%.",
     "standing_summary": "A credible mid-tier administrator in a consolidating segment; share unverified.",
     "positioning_summary": "Operationally differentiated with channel-partners; positioning undermined by channel conflict.",
     "operating_summary": "Strong payments and quoting; plan delivery and partner scaling unproven.",
-    "label": "Probability of value creation over 3–5 years"
+    "label": "Probability of value creation over 3–5 years",
+    "base_rate": {
+      "rate": 55,
+      "reference_class": "Illustrative: sponsor-backed benefits-administration platforms, $20-80M revenue, 2014-2021 entries",
+      "n": 61,
+      "period": "2014-2021",
+      "outcome_measured": "exited at or above entry value within 5 years",
+      "basis": "published",
+      "leans": "up (survivorship: failed platforms under-reported)",
+      "ladder": [
+        {
+          "rung": 0,
+          "reference_class": "Illustrative: all US firms, 5-year survival",
+          "rate": 50,
+          "n": null,
+          "use": "context",
+          "why": "includes non-employer firms; measures survival, not value creation",
+          "source_ids": []
+        },
+        {
+          "rung": 1,
+          "reference_class": "Illustrative: insurance services companies, sponsor-backed",
+          "rate": 48,
+          "n": 410,
+          "use": "rejected",
+          "why": "broader than needed; a narrower rung has n >= 30",
+          "source_ids": []
+        },
+        {
+          "rung": 4,
+          "reference_class": "Illustrative: sponsor-backed benefits-administration platforms, $20-80M revenue",
+          "rate": 55,
+          "n": 61,
+          "use": "base_rate",
+          "why": "narrowest rung with n >= 30 measuring the bench's outcome",
+          "source_ids": []
+        }
+      ],
+      "source_ids": []
+    },
+    "driver_index": 53.5,
+    "coverage": 65,
+    "override": {
+      "points": 0,
+      "finding_id": null,
+      "reason": null
+    }
   },
   "score_history": [
     {
@@ -480,7 +532,9 @@
       "date": "2026-09-23",
       "score": 58,
       "band": 14,
-      "note": "initial"
+      "note": "initial",
+      "base_rate": 55,
+      "coverage": 65
     }
   ]
 }

@@ -7,6 +7,7 @@ field: <fill in: the kind of decision and the setting in one line, e.g. "a famil
 noun: decision
 other_party: none
 horizon: default 2 years, set per effort
+reference_class_hint: people who made this choice in comparable circumstances (age, means, location, family situation); <fill in>
 preset: personal-decision
 rebuttal: on
 lookback_months: 24
