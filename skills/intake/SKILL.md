@@ -32,7 +32,7 @@ The principal chooses between downgraded and blind; the default is downgraded. A
 Every convening has a depth, `quick`, `standard` or `deep`, per `skills/convening`. Record it in `effort.depth` for a round and in the memo header for a consult. Ask only if neither the command's default nor the arguments settled it.
 
 ## Round 1: the interactive intake
-The principal should be clicking, not reading. Intake is a short run of click-through screens in chat, each one a single `AskUserQuestion` call, with typing kept to a few short lines. Where `AskUserQuestion` is not available (a cloud session, claude.ai chat, another agent), send the paste-in form in `references/intake-form.md` instead and parse what comes back into the same brief.
+The principal should be clicking, not reading. The general rules are in `skills/asking`; this is their fullest use. Intake is a short run of click-through screens in chat, each one a single `AskUserQuestion` call, with typing kept to a few short lines. Where `AskUserQuestion` is not available (a cloud session, claude.ai chat, another agent), send the paste-in form in `references/intake-form.md` instead and parse what comes back into the same brief.
 
 ### Before the first screen
 1. Read the bench (`benches/<bench>/bench.md`) so the screens use its words: its noun, its other party, its horizon, its `reference_class_hint`. Read `benches/<bench>/context/`, the effort folder if one exists, and the conversation so far.

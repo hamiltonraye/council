@@ -27,7 +27,7 @@ Without a usage tool (another host, or the reading comes back unavailable), fall
 Offer only at a seam: after a round closes, after a plan is approved and the routine fired, after the principal's answers are written into the brief, after a consult memo is delivered, and at the first turn of a thread that was resumed. Never in the middle of dispatching seats or merging a phase: finish the phase first. Offer at most once per seam. "Keep going" at the 60% offer is respected until the thread crosses 80%; "Keep going" at 80% is respected until the next seam, where it is recommended again.
 
 ## 1. Name the role
-The successor carries exactly this thread's role, never the next one. Usually: "council home for <workspace>" with the active bench and effort. If the thread did several things, ask which role the successor carries.
+The successor carries exactly this thread's role, never the next one. Usually: "council home for <workspace>" with the active bench and effort. If the thread did several things, ask with one clickable screen which role the successor carries.
 
 ## 2. Flush what lives only in this conversation
 The successor wakes cold: it has the repository and nothing else. Before starting it, get every chat-only fact somewhere durable:

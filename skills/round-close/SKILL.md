@@ -61,4 +61,4 @@ Plain English, short, no ledger jargon in the first screen:
 - the cost line ("$203 against an estimate of $185 and a ceiling of $250; phase 2 ran over because ...");
 - any stall, in one sentence;
 - the numbered "What the council needs from the principal" list, Tier 0 first;
-- one line: how to answer ("answer any of these with /council-round <slug>").
+- then one screen (per `skills/asking`): **Answer requests now** (starts `/council-round <slug>` and its click-through answers) · **Build the briefing deck** · **Watch this effort** · **Done for now (Recommended)**. In the cloud, the PR body says instead: "answer any of these with /council-round <slug>".
