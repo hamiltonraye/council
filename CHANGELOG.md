@@ -2,6 +2,7 @@
 
 ## 1.5.1 — 2026-12-08
 - **Fix: seat shorthand in the merge.** 1.5.0 padded bare references like `E-7` to `E-007`, but a seat writing `E-7` means its own seventh record (its temp ID `financial-E-7`), not the ledger's E-007. `merge_ledger.py` now remaps bare one- and two-digit references inside a seat's own records through that seat's temp IDs, and never pads. In `--repair`, a record carried from an earlier round resolves through that round's map, so repair each round oldest first. Why: on a real ledger, padding pointed a pricing calculation at the wrong documents; the remap points it at the right ones. Anyone who ran 1.5.0's `--repair` should restore those ledgers from git and repair again with 1.5.1.
+- "Repair the ledger" in plain words now routes to `merge_ledger.py --repair` (engine `CLAUDE.md`).
 - `merge_ledger.py` keeps each ledger's existing JSON indentation and escaping, so a merge or repair shows only the IDs it changed.
 
 ## 1.5.0 — 2026-12-08

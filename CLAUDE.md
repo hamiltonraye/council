@@ -66,6 +66,7 @@ scripts/cost_report.py        the cost receipt: real token usage from the sessio
 python3 scripts/doctor.py                  # check the workspace (add --presets to check presets too); finds the workspace from the current directory
 python3 scripts/check_update.py            # is a newer engine release available? (--apply to take it, --snooze for 3 days)
 python3 scripts/merge_ledger.py <ledger.json> <round_dir> --phase N --purpose "<name>" --personas <seat ids>
+python3 scripts/merge_ledger.py <ledger.json> <round_dir> --repair   # "repair the ledger": fix leftover temp IDs in rounds merged before 1.5.1; run each round oldest first, then the effort's top-level ledger.json against its latest round_dir; show the principal the summary and commit
 python3 skills/council-ledger/scripts/build_dashboard.py <ledger.json> <out.html>
 python3 scripts/cost_report.py --brief <brief.md> --label "<bench>/<effort> <round_id>" --out <receipt.md> [--since prior-receipt|<time>]   # exit 2 = a spend limit or network stall was found; --since when rounds share a thread
 ```
