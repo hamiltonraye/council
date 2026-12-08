@@ -69,6 +69,11 @@ quick: nothing beyond the context folder
 standard: the teaser or summary, the headline terms, and the latest numbers on the asset
 deep: the full data-room index with the financials, the draft terms or term sheet, the contracts with change-of-control clauses, and the valuation work done so far
 
+## Intake
+track: deal
+numbers: the governing document (LOI, revised offer, latest model); base-case EBITDA or revenue and its source; hold period, exit multiple, fees, distribute or hold cash; corporate or overhead load; fund or vehicle and how it is funded
+checklist: LOI or term sheet; QoE; financial model; management presentation; sources and uses
+
 ## Depth profiles
 (defaults per skills/convening)
 

@@ -67,6 +67,11 @@ quick: nothing beyond the context folder
 standard: the question written precisely and the sources the principal already trusts or distrusts
 deep: the question, the principal's own data or prior work, and the specific studies or sources the answer must engage
 
+## Intake
+track: research
+numbers: none unless the question is numeric
+checklist: the study base or sources already gathered; the question as first framed
+
 ## Depth profiles
 (defaults per skills/convening)
 

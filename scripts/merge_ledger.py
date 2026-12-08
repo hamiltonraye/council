@@ -18,6 +18,18 @@ rewrites every cross-reference to a temp ID anywhere in the merged records.
 - Idempotent: merged files are recorded in <round_dir>/merge-log.json and
   skipped on re-run.
 - A phases entry is appended with summary "PENDING" for the chair to fill.
+- Cross-phase references: every temp ID ever assigned in the round is kept in
+  <round_dir>/merge-log.json ("idmap"), so a stakeholder in phase 4 citing an
+  analyst's temp ID from phase 2 (regulatory-policy-E-15) is remapped too.
+- A "P/" prefix a seat writes on a carried ID (P/E-012) is stripped, and an
+  unpadded reference (E-12) is padded when the padded ID exists (E-012).
+
+Repair an already-merged ledger (merged before 1.5.0):
+  merge_ledger.py <ledger.json> <round_dir> --repair
+rebuilds the temp-ID map from the persona files in <round_dir> by matching
+each record's text to the merged record, then rewrites leftover temp IDs,
+P/ prefixes and unpadded references in place. It prints what it changed and
+what it could not match; nothing else in the ledger is touched.
 """
 import argparse
 import json
@@ -32,6 +44,10 @@ TYPE_KEYS = {  # record-type prefix -> ledger array
 ARRAYS = ["evidence", "findings", "conflicts", "rulings", "judgment_calls",
           "handoffs", "gaps", "open_questions"]
 TEMP_ID = re.compile(r"\b((?:rebuttal-)?[a-z][a-z0-9-]*?)-([EFCGHQ])-(\d+)\b")
+CARRIED = re.compile(r"\bP/([A-Z])-(\d+)\b")
+UNPADDED = re.compile(r"(?<![\w/-])([EFCGHQRJ])-(\d{1,2})\b(?!-)")
+TEXT_KEYS = ("claim", "statement", "summary", "text", "title", "question",
+             "description", "finding", "note", "detail", "what")
 
 
 def load(path, default):
@@ -51,24 +67,131 @@ def next_num(ledger, prefix):
     return mx + 1
 
 
-def rewrite(obj, idmap):
-    """Recursively replace temp IDs in every string field."""
+def ledger_ids(ledger):
+    ids = set()
+    for key in ARRAYS:
+        for rec in ledger.get(key, []):
+            ids.add(str(rec.get("id", "")))
+    return ids
+
+
+def canon(m):
+    return f"{m.group(1)}-{m.group(2)}-{int(m.group(3))}"
+
+
+def fix_string(s, idmap, known):
+    s = TEMP_ID.sub(lambda m: idmap.get(m.group(0)) or idmap.get(canon(m))
+                    or m.group(0), s)
+    s = CARRIED.sub(lambda m: f"{m.group(1)}-{m.group(2)}", s)
+    if known:
+        def pad(m):
+            cand = f"{m.group(1)}-{int(m.group(2)):03d}"
+            return cand if cand in known else m.group(0)
+        s = UNPADDED.sub(pad, s)
+    return s
+
+
+def rewrite(obj, idmap, known=None):
+    """Recursively replace temp IDs, P/ prefixes and unpadded IDs in every
+    string field (dict keys named 'id' are rewritten too)."""
     if isinstance(obj, str):
-        return TEMP_ID.sub(lambda m: idmap.get(m.group(0), m.group(0)), obj)
+        return fix_string(obj, idmap, known)
     if isinstance(obj, list):
-        return [rewrite(x, idmap) for x in obj]
+        return [rewrite(x, idmap, known) for x in obj]
     if isinstance(obj, dict):
-        return {k: rewrite(v, idmap) for k, v in obj.items()}
+        return {k: rewrite(v, idmap, known) for k, v in obj.items()}
     return obj
+
+
+def text_key(rec):
+    for k in TEXT_KEYS:
+        v = rec.get(k)
+        if isinstance(v, str) and v.strip():
+            norm = TEMP_ID.sub("#", v)
+            norm = re.sub(r"\b[A-Z]-\d+\b", "#", norm)
+            return k, re.sub(r"\s+", " ", norm).strip()[:200]
+    return None
+
+
+def repair(ledger_path, round_dir):
+    ledger = load(ledger_path, None)
+    if ledger is None:
+        print(f"error: {ledger_path} does not exist", file=sys.stderr)
+        return 2
+    mlog = load(round_dir / "merge-log.json", {})
+    idmap = dict(mlog.get("idmap", {}))
+    index = {}
+    for array in TYPE_KEYS.values():
+        for rec in ledger.get(array, []):
+            tk = text_key(rec)
+            who = rec.get("persona") or rec.get("recorded_by")
+            if tk:
+                index.setdefault((array, who, tk), []).append(rec["id"])
+    by_persona = {}
+    for array in TYPE_KEYS.values():
+        for rec in ledger.get(array, []):
+            who = rec.get("persona") or rec.get("recorded_by")
+            by_persona.setdefault((array, who), []).append(rec["id"])
+    unmatched = 0
+    for f in sorted(round_dir.glob("*.json")):
+        if f.name in ("merge-log.json", "ledger.json", "cost.json"):
+            continue
+        try:
+            data = json.loads(f.read_text())
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            continue
+        if not isinstance(data, dict):
+            continue
+        pid = data.get("persona_id") or f.stem.removeprefix("rebuttal-")
+        for array in TYPE_KEYS.values():
+            recs = data.get(array, []) or []
+            merged = by_persona.get((array, pid), [])
+            # Positional fallback: same count in file and ledger for this
+            # seat and record type (a single merge of that seat's file).
+            positional = len(merged) == len(recs) and not f.name.startswith("rebuttal-")
+            for i, rec in enumerate(recs):
+                tmp = str(rec.get("id", ""))
+                mt = TEMP_ID.fullmatch(tmp)
+                if not mt or tmp in idmap:
+                    continue
+                tk = text_key(rec)
+                hits = index.get((array, pid, tk)) if tk else None
+                if hits and len(hits) == 1:
+                    final = hits[0]
+                elif positional:
+                    final = merged[i]
+                else:
+                    unmatched += 1
+                    continue
+                idmap[tmp] = final
+                idmap[canon(mt)] = final
+    known = ledger_ids(ledger)
+    before = json.dumps(ledger)
+    left_before = len(set(TEMP_ID.findall(before)))
+    for key in ARRAYS + ["assessment", "judgment_calls"]:
+        if key in ledger:
+            ledger[key] = rewrite(ledger[key], idmap, known)
+    after = json.dumps(ledger)
+    leftover = sorted(set(m.group(0) for m in TEMP_ID.finditer(after)))
+    if after != before:
+        ledger_path.write_text(json.dumps(ledger, indent=2) + "\n")
+    mlog["idmap"] = idmap
+    (round_dir / "merge-log.json").write_text(json.dumps(mlog, indent=2) + "\n")
+    print(f"repair: {len(idmap)} temp IDs mapped; {unmatched} persona "
+          f"records could not be matched; leftover temp references: "
+          f"{len(leftover)}" + (f" ({', '.join(leftover[:10])})" if leftover else ""))
+    return 0
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ledger")
     ap.add_argument("round_dir")
-    ap.add_argument("--phase", type=int, required=True)
-    ap.add_argument("--purpose", required=True)
-    ap.add_argument("--personas", nargs="+", required=True,
+    ap.add_argument("--repair", action="store_true",
+                    help="fix leftover temp IDs in an already-merged ledger")
+    ap.add_argument("--phase", type=int)
+    ap.add_argument("--purpose")
+    ap.add_argument("--personas", nargs="+",
                     help="persona ids in dispatch order")
     ap.add_argument("--files", nargs="*", default=None,
                     help="explicit files; default <persona>.json (or "
@@ -78,6 +201,10 @@ def main():
 
     ledger_path = Path(args.ledger)
     round_dir = Path(args.round_dir)
+    if args.repair:
+        return repair(ledger_path, round_dir)
+    if args.phase is None or not args.purpose or not args.personas:
+        ap.error("--phase, --purpose and --personas are required unless --repair")
     ledger = load(ledger_path, None)
     if ledger is None:
         print(f"error: {ledger_path} does not exist", file=sys.stderr)
@@ -89,6 +216,7 @@ def main():
 
     log_path = round_dir / "merge-log.json"
     mlog = load(log_path, {"merged_files": []})
+    mlog.setdefault("merged_files", [])
 
     # Resolve the file list.
     files = []
@@ -107,7 +235,7 @@ def main():
                       f"(abstention or already merged)")
 
     counters = {p: next_num(ledger, p) for p in TYPE_KEYS}
-    idmap = {}
+    idmap = dict(mlog.get("idmap", {}))  # temp IDs from earlier phases
     staged = []          # (array_key, record) in persona order
     roster_updates = []  # (persona_id, fields)
     contests = []        # (target_finding_id, {persona, note})
@@ -136,6 +264,9 @@ def main():
                 counters[key_prefix] += 1
                 if tmp:
                     idmap[tmp] = final
+                    mt = TEMP_ID.fullmatch(tmp)
+                    if mt:
+                        idmap[canon(mt)] = final
                 rec["id"] = final
                 rec.setdefault("recorded_by" if array == "evidence"
                                else "persona", pid)
@@ -155,8 +286,9 @@ def main():
         merged_now.append(f.name)
 
     # Second pass: rewrite temp-ID references everywhere in staged records.
+    known = ledger_ids(ledger) | {rec["id"] for _, rec in staged}
     for array, rec in staged:
-        ledger[array].append(rewrite(rec, idmap))
+        ledger[array].append(rewrite(rec, idmap, known))
 
     for pid, fields in roster_updates:
         for entry in ledger["roster"]:
@@ -164,7 +296,7 @@ def main():
                 entry.update(fields)
                 break
     for fid, note in contests:
-        fid = idmap.get(fid, fid)
+        fid = fix_string(str(fid), idmap, known)
         for fnd in ledger["findings"]:
             if fnd.get("id") == fid:
                 fnd.setdefault("contested_by", []).append(note)
@@ -173,7 +305,7 @@ def main():
             print(f"warning: contest targets unknown finding {fid}",
                   file=sys.stderr)
     for hid, status in handoff_answers:
-        hid = idmap.get(hid, hid)
+        hid = fix_string(str(hid), idmap, known)
         for h in ledger["handoffs"]:
             if h.get("id") == hid:
                 h["status"] = status
@@ -188,10 +320,18 @@ def main():
 
     ledger_path.write_text(json.dumps(ledger, indent=2) + "\n")
     mlog["merged_files"].extend(merged_now)
+    mlog["idmap"] = idmap
     log_path.write_text(json.dumps(mlog, indent=2) + "\n")
     n_new = len(staged)
+    leftover = sorted(set(m.group(0) for m in
+                          TEMP_ID.finditer(json.dumps([r for _, r in staged]))))
+    leftover = [t for t in leftover if t not in idmap]
     print(f"merged {len(merged_now)} file(s), {n_new} record(s); "
           f"abstained: {abstained or 'none'}")
+    if leftover:
+        print(f"warning: {len(leftover)} temp reference(s) point at records "
+              f"not yet merged (they resolve when that seat merges, or "
+              f"run --repair): {', '.join(leftover[:10])}", file=sys.stderr)
     return 0
 
 

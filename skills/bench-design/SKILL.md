@@ -94,6 +94,15 @@ deep: <e.g. the board deck, financial statements, contracts or the study base>
 ```
 Add `materials_gate: hard` to the frontmatter when a convening must not proceed blind.
 
+## Intake
+Optional, recommended. An `## Intake` section in `bench.md` tunes the round-1 intake (`skills/intake`) for this hat, three lines:
+```
+track: deal | launch | decision | pricing | research
+numbers: <the facts intake should always ask when the files lack them, e.g. value of a day of the principal's time; what a cost figure includes; list size>
+checklist: <the documents the materials screen asks about, e.g. last 12 months of actuals; pricing history; client list>
+```
+`track` sets the default track (the goal on screen 1 can still change it). Without the section, intake uses the track defaults in `skills/intake` and this bench's materials ladder.
+
 ## Depth profiles
 Defaults live in `skills/convening`. A bench that needs different cells writes only those under `## Depth profiles` as `profile.lever: value` lines (for example `standard.lookback_months: 120`, `deep.max_depth: standard`, `deep.chair_model: <id>`).
 
@@ -150,6 +159,11 @@ Subject sections in order; stakeholder order.
 quick: …
 standard: …
 deep: …
+
+## Intake
+track: …
+numbers: …
+checklist: …
 
 ## Depth profiles
 (optional; only the cells that differ from skills/convening)

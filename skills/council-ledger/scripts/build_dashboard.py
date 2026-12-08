@@ -45,7 +45,12 @@ def changes(cur: dict, prior: dict) -> dict:
         for rec in cur.get(key, []):
             rid = str(rec.get("id", ""))
             base = strip_p(rid)
-            if rid.startswith("P/") and base in pr_index:
+            # A carried record keeps its ID (with or without a legacy "P/"
+            # prefix) in the same record type; anything else is new.
+            # Findings and rulings never carry (skills/evidence-ledger), so a
+            # reused F- or R- number is a new record unless marked carried.
+            never_carried = key in ("findings", "rulings") and not rec.get("carried_from")
+            if not never_carried and base in pr_index and pr_index[base][0] == key:
                 old = pr_index[base][1]
                 a = {k: v for k, v in rec.items() if k not in VOLATILE}
                 o = {k: v for k, v in old.items() if k not in VOLATILE}

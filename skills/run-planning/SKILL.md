@@ -75,7 +75,7 @@ Under the round's `## Round parameters`, exactly this shape (the chair, the orch
 
 ```
 ### Model plan
-ceiling: $250 · estimate: $185 · depth: deep · where: cloud · approved: 2026-10-24 by the principal
+ceiling: $250 · estimate: $185 · depth: deep · where: cloud · approved: 2026-10-24T14:05Z by the principal
 | phase | seats | model | est $ | why |
 | --- | --- | --- | --- | --- |
 | chair | intake, rulings, scoring, synthesis | fable | 35 | judgment and valuation |
@@ -94,7 +94,7 @@ Helpers: at most two per seat, on sonnet or haiku; the seat writes its own file.
 
 - `phase` is the phase number from `agents/chair.md` (`chair` for the chair's own work across phases).
 - `est $` is the estimate for that whole row; the rows sum to the `estimate`.
-- `approved:` is written only after the principal says go, with the date. No `approved:` line means the plan is a draft and nothing is dispatched.
+- `approved:` is written only after the principal says go, with the date **and the time in UTC** (`2026-10-24T14:05Z`); the cost receipt counts from it, and a bare date cannot separate two rounds run the same day in one thread. No `approved:` line means the plan is a draft and nothing is dispatched.
 - Seats the table does not name run on the chair's model and are reported as unplanned in the receipt.
 
 ## The one-screen summary (the gate)

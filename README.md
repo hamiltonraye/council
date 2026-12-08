@@ -15,7 +15,7 @@ This repository is the **engine**: personas, skills, commands, scripts, orchestr
    ```
 2. **Open it in Claude Code** and say "set up my council". Nothing else to install: the workspace's `CLAUDE.md` routes plain words to the engine's commands. (Slash commands, optional: `claude plugin marketplace add hamiltonraye/council` then `claude plugin install council@council`.)
 3. **Answer the setup questions**: who you are, which hats you wear, which one to bench first. Setup offers a preset that matches and adjusts it with you.
-4. **Bring the first effort**: "run the council on Acme" or "vet this idea". Intake is a few click-through screens (review type, benchmark, success, which files to read); then the council runs. For a quick answer, "consult the council on X" gives a cited memo in minutes.
+4. **Bring the first effort**: "run the council on Acme" or "vet this idea". Intake starts with what you are trying to solve for, reads your files, says back the path, and asks the rest as click-through screens (who to compare against, success, your numbers, who decides); then the council runs. For a quick answer, "consult the council on X" gives a cited memo in minutes.
 
 Python 3.9+ is the only requirement; the scripts use the standard library.
 

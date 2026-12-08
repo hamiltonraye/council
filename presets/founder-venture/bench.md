@@ -73,6 +73,11 @@ quick: nothing beyond the context folder
 standard: the pitch or one-pager, the current model or budget, and any customer evidence so far
 deep: the deck, the model, every customer conversation or pilot record, the cap table or funding plan, and the technical plan
 
+## Intake
+track: launch
+numbers: price and how it was set; cost to deliver and what it includes; list or audience size; hours of the founder's time per unit
+checklist: pitch or one-pager; pricing; early customer or pilot results; cost estimates
+
 ## Depth profiles
 (defaults per skills/convening)
 
