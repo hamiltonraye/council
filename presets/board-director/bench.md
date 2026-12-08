@@ -73,6 +73,11 @@ quick: nothing beyond the context folder
 standard: the latest management summary or board pack narrative, and the most recent quarter's numbers
 deep: the full board deck, financial statements or management accounts for the last eight quarters, the plan, and the major contracts or their summaries
 
+## Intake
+track: decision
+numbers: the decision the board must take and by when; the governing plan or budget; management's base case
+checklist: board deck; last 12 months of financials; budget vs actual; management's plan
+
 ## Depth profiles
 (defaults per skills/convening)
 

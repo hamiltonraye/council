@@ -17,8 +17,19 @@ parent's phase; otherwise the seat IDs in the plan are matched against the
 description. The session's own messages are the chair.
 
 With no --session it takes the most recently modified session for the current
-directory. With no --since it uses the plan's `approved:` timestamp when that
-carries a time, so a long local thread only counts this run.
+directory.
+
+The window (rounds that share a thread). Every receipt prints the window it
+counted, and only messages inside it are priced. --since takes:
+  - an ISO date or time in any common form ("2026-12-03", "2026-12-03 14:05",
+    "2026-12-03T14:05-05:00"); times without a zone are read as UTC;
+  - "prior-receipt": start where the newest earlier receipt in the brief's
+    assessments/ folder stopped (its "Window:" line), so round 2 in the same
+    thread as round 1 counts only round 2;
+  - "all": no lower bound.
+With no --since it uses the plan's `approved:` timestamp. A date-only approval
+counts from midnight UTC of that day, and the receipt warns that two rounds
+approved the same day in one thread cannot be told apart without --since.
 
 It also scans for stalls: a spend or usage limit, and web fetches that failed
 for lack of network. Exit 0, or 2 when a stall was found. Stdlib only.
@@ -159,6 +170,41 @@ def resolve_sessions(args):
         if cands:
             out.append(cands[-1])
     return out, pdir
+
+
+def norm_time(value, end=False):
+    """Normalise a user or plan timestamp to UTC 'YYYY-MM-DDTHH:MM:SSZ'.
+    Returns (iso, date_only) or (None, False) when it cannot be read."""
+    from datetime import datetime, timezone
+    if not value:
+        return None, False
+    v = value.strip().replace(" ", "T")
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):
+        return v + ("T23:59:59Z" if end else "T00:00:00Z"), True
+    v = v[:-1] + "+00:00" if v.endswith("Z") else v
+    try:
+        dt = datetime.fromisoformat(v)
+    except ValueError:
+        return None, False
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), False
+
+
+def prior_receipt_end(brief_path, label):
+    """The 'until' of the newest earlier receipt next to the brief."""
+    if not brief_path:
+        return None
+    folder = Path(brief_path).parent / "assessments"
+    best = None
+    for f in folder.glob("*-cost.md"):
+        text = f.read_text(encoding="utf-8", errors="replace")
+        if label and f"# Cost receipt — {label}" in text:
+            continue
+        m = re.search(r"^Window: .*? to (\S+)", text, re.M)
+        if m and m.group(1) != "now" and (best is None or m.group(1) > best):
+            best = m.group(1)
+    return best
 
 
 def parse_plan(brief_path):
@@ -304,7 +350,7 @@ def build(plan, agents, chair, stalls, net, label, sessions):
         if ph == "chair":
             parts = [f"the chair's own turns ${chair['cost']:.2f} on {'/'.join(chair['models']) or '?'}"]
         why.append(dict(phase=ph, over=round(meas.get(ph, 0) - (est.get(ph) or 0), 2), top=parts))
-    return dict(label=label, ceiling=plan["ceiling"], estimate=plan["estimate"], measured=round(total, 2),
+    return dict(label=label, ceiling=plan["ceiling"], estimate=plan["estimate"], measured=round(total, 2), window=None,
                 rows=rows, why=why, stalls=stalls, net_failures=net, agents=len(agents),
                 sessions=[str(s) for s in sessions])
 
@@ -344,7 +390,12 @@ def markdown(rep):
         if c:
             verdict += ", within the ceiling" if m <= c else f", {money(m - c)} over the ceiling"
         head += f" · {verdict}"
+    w = rep.get("window") or {}
     lines = [f"# Cost receipt — {rep['label']}", "", head, "",
+             f"Window: {w.get('since') or 'start of thread'} to {w.get('until') or 'now'} ({w.get('basis', 'unknown')})", ""]
+    if w.get("warning"):
+        lines += [f"Note: {w['warning']}", ""]
+    lines += [
              "| phase | estimate | measured | difference | seats | note |", "| --- | --- | --- | --- | --- | --- |"]
     for r in rep["rows"]:
         diff = "" if r["est"] is None else f"{'+' if r['measured'] - r['est'] >= 0 else '-'}${abs(r['measured'] - r['est']):,.2f}"
@@ -373,14 +424,43 @@ def main():
     ap.add_argument("--json")
     args = ap.parse_args()
     plan = parse_plan(args.brief)
-    since = args.since
-    if not since and plan["approved"] and "T" in plan["approved"]:
-        since = plan["approved"]
+    warning, basis = None, None
+    if args.since == "all":
+        since, basis = None, "all messages in the thread"
+    elif args.since == "prior-receipt":
+        since = prior_receipt_end(args.brief, args.label)
+        basis = "from where the prior receipt stopped"
+        if not since:
+            warning = "no earlier receipt with a window was found, so the whole thread was counted"
+            basis = "no prior receipt found"
+    elif args.since:
+        since, date_only = norm_time(args.since)
+        if since is None:
+            print(f"error: --since '{args.since}' is not a date or time", file=sys.stderr)
+            return 1
+        basis = "--since as given"
+    else:
+        since, date_only = norm_time(plan["approved"])
+        basis = "the plan's approval time" if since else "no approval time in the plan"
+        if since and date_only:
+            basis = "the plan's approval date (from midnight UTC)"
+            warning = ("the plan's approval has a date but no time; if another round ran in "
+                       "this thread the same day, rerun with --since <time> or --since prior-receipt")
+        elif not since:
+            warning = "the plan carries no approval time, so the whole thread was counted"
+    until = None
+    if args.until:
+        until, _ = norm_time(args.until, end=True)
     sessions, pdir = resolve_sessions(args)
     if not sessions:
         print(f"no session transcript found under {pdir}; the receipt shows the estimate only", file=sys.stderr)
-    agents, chair, stalls, net = collect(sessions, since, args.until, plan)
+    agents, chair, stalls, net = collect(sessions, since, until, plan)
     rep = build(plan, agents, chair, stalls, net, args.label, sessions)
+    from datetime import datetime, timezone
+    stamp = until or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rep["window"] = dict(since=since, until=stamp, basis=basis, warning=warning)
+    if warning:
+        print(f"note: {warning}", file=sys.stderr)
     md = markdown(rep)
     if args.out:
         Path(args.out).parent.mkdir(parents=True, exist_ok=True)

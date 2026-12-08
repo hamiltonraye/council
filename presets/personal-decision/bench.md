@@ -68,6 +68,11 @@ quick: nothing beyond the context folder
 standard: the options written down and the household budget
 deep: the options with their real costs, the offers or documents behind each, any professional assessment, and what the people affected have said
 
+## Intake
+track: decision
+numbers: budget cap; what is given up; the date that forces the call; value of a day of time
+checklist: costs and offers in writing; any contracts; timeline
+
 ## Depth profiles
 (defaults per skills/convening)
 

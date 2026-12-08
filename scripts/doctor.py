@@ -237,6 +237,14 @@ def check_bench(root, bench_dir, personas, is_preset=False):
              "Benchmark alone (skills/scoring, step 1). Add the bench's usual peer group, never 'all businesses'")
     if not re.search(r"score_label\s*:", body):
         err(f"{label}/bench.md: no 'score_label:' line (skills/scoring needs it)")
+    im = re.search(r"^## Intake\s*$(.*?)(?=^## |\Z)", body, re.M | re.S)
+    if not im:
+        print(f"note: {label}/bench.md: no '## Intake' section; intake uses the track defaults "
+              "(skills/bench-design, Intake). Add track, numbers and checklist to tailor it")
+    else:
+        tm = re.search(r"^track:\s*(\S+)", im.group(1), re.M)
+        if tm and tm.group(1) not in ("deal", "launch", "decision", "pricing", "research", "…"):
+            warn(f"{label}/bench.md: '## Intake' track '{tm.group(1)}' is not one of deal, launch, decision, pricing, research")
     drivers = md_tables(body, r"###\s+Drivers")
     if drivers is None:
         err(f"{label}/bench.md: no '### Drivers' table")
@@ -365,6 +373,10 @@ def check_effort(label, ed):
         err(f"{elabel}: no brief.md (run intake)")
     else:
         check_plan(elabel, ed / "brief.md")
+        btext = (ed / "brief.md").read_text(encoding="utf-8")
+        if not re.search(r"^Peer group:", btext, re.M):
+            print(f"note: {elabel}/brief.md: no confirmed 'Peer group:' line (intake before 1.5.0); "
+                  "the next round's intake offers to confirm one and rescore (skills/intake, round 2)")
     rounds = sorted((ed / "rounds").glob("*/")) if (ed / "rounds").exists() else []
     if rounds:
         latest = rounds[-1]

@@ -17,6 +17,10 @@ One ledger per effort, at `benches/<bench>/efforts/<effort>/ledger.json`. Prior 
     "round_number": 1,
     "date": "2026-10-20",
     "trigger": "string: what prompted this round, or 'initial'",
+    "track": "optional, 1.5.0: deal | launch | decision | pricing | research (from the brief)",
+    "goal": "optional, 1.5.0: what the principal is solving for, in their words",
+    "peer_group": "optional, 1.5.0: the peer group the principal confirmed at intake",
+    "reframe": "optional, 1.5.0: the new question when the round-2+ reframe check changed it, else absent",
     "depth": "standard|deep (quick convenings are consults and have no ledger)",
     "materials_gate": {"result": "cleared|downgraded|blind", "missing": ["string"]},
     "prior_round": {"round_id": "string|null", "mode": "none|carry_forward|full_rerun"},
@@ -115,5 +119,5 @@ Notes
 - `so_what` is required on headlines; `driver` is required on every finding so the chair can roll findings into driver scores. Driver keys come from the bench's scoring frame in `bench.md`.
 - Stakeholder findings carry `question` so the assessment can group them by the three questions.
 - `why_principal` is required on every judgment call. When the principal answers between rounds, `answer`, `answered_at` and `answered_in_round` are filled and the answer is recorded as T1 evidence ("principal, round N answers").
-- `assessment.score` is the council outlook (the base rate moved by the drivers, per `skills/scoring`). `base_rate`, `driver_index` and `coverage` were added in 1.4.0; ledgers from earlier rounds lack them and need no change, and the dashboard shows them only when present.
+- `assessment.score` is the council outlook (the base rate moved by the drivers, per `skills/scoring`). `base_rate`, `driver_index` and `coverage` were added in 1.4.0; `effort.track`, `goal`, `peer_group` and `reframe` in 1.5.0. Ledgers from earlier rounds lack them and need no change, and the dashboard shows them only when present.
 - `effort.noun` is what the bench calls the thing it assesses; outputs use it in prose ("how the idea lands with each stakeholder").

@@ -27,7 +27,7 @@ Why: a single blended number confused two different things. Thin files read as b
 Weights may change for one effort only if the principal said so at intake; record any change in the assessment. If the bench has no frame (a seat-only bench made by hand), use the default frame in `skills/bench-design` and say so.
 
 ## Step 1. Set the reference class
-Start from the **Benchmark** section of `brief.md` (review type, industry, sub-sector, business model, stage and size, geography, ownership and funding, named peers). Then read the `valuation-precedent` findings that carry a reference-class ladder.
+Start from the **Benchmark** section of `brief.md`: the **Peer group** sentence the principal confirmed at intake, then industry, sub-sector, business model, stage and size, geography, ownership and funding, named peers. The confirmed peer group is the target rung: build the ladder up to it, use it when it has a sourced rate with n ≥ 30, and when it does not, widen one rung at a time and say in the assessment which rung was used and why. Never start from the broad end. Then read the `valuation-precedent` findings that carry a reference-class ladder.
 
 Build the ladder from broad to narrow, one row per rung, and keep every rung in the ledger:
 | rung | reference class | rate | denominator (n) | period | source IDs | used? |
@@ -45,6 +45,7 @@ Rules:
 - **Match the outcome to the goal.** A survival rate is not a success rate. If the bench asks about reaching a milestone, a return target or an objective, the base rate must measure that outcome (raised a Series A, returned 2.0x, hit plan) or the nearest proxy, with the gap named.
 - **Match the population to the subject.** A funded company is compared with funded companies at its stage; a PE platform with PE platforms in its sector; a marketing plan with campaigns of its channel and budget band; an internal initiative with programs of its type in organizations of its size.
 - **Watch survivorship both ways.** A peer set chosen for success inflates the rate; a population full of businesses that were never trying to scale deflates it. Name which way the chosen rung leans.
+- **No score without a peer group.** A weighted driver total is not a probability. If the brief has no peer group (an effort from before 1.5.0), build one from the Benchmark section, state it in the assessment, and offer the principal a confirmation at the next intake (`skills/intake`, round 2, the rescore click).
 - **No published rate at any useful rung:** say so, give the nearest analogue with why it is weak, use 50% as a neutral prior, mark `base_rate.basis: "neutral prior"`, and add ±5 to the band. Never fall back to rung 0.
 
 Record the result in `assessment.base_rate` (schema in `skills/evidence-ledger/references/schema.md`).

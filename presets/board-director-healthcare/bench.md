@@ -74,6 +74,11 @@ quick: nothing beyond the context folder
 standard: the latest board pack narrative, the most recent quarter's numbers, and the state and program footprint
 deep: the full board deck, financial statements or management accounts for the last eight quarters, the plan, the license and contract list, and any regulator correspondence
 
+## Intake
+track: decision
+numbers: the decision the board must take and by when; the governing plan or budget; reimbursement or payer mix assumptions
+checklist: board deck; last 12 months of financials; budget vs actual; quality and compliance reports
+
 ## Depth profiles
 (defaults per skills/convening)
 

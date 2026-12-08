@@ -74,6 +74,11 @@ quick: nothing beyond the context folder
 standard: the initiative's one-page objective and the budget or resource ask
 deep: the full plan with dates and owners, the budget, the vendor or technical proposals, and the compliance or risk assessment done so far
 
+## Intake
+track: pricing
+numbers: current price or budget and its history; volume; cost per unit and what it includes; who approved the last change
+checklist: the plan or proposal; current numbers; budget; prior results
+
 ## Depth profiles
 (defaults per skills/convening)
 

@@ -67,5 +67,5 @@ python3 scripts/doctor.py                  # check the workspace (add --presets 
 python3 scripts/check_update.py            # is a newer engine release available? (--apply to take it, --snooze for 3 days)
 python3 scripts/merge_ledger.py <ledger.json> <round_dir> --phase N --purpose "<name>" --personas <seat ids>
 python3 skills/council-ledger/scripts/build_dashboard.py <ledger.json> <out.html>
-python3 scripts/cost_report.py --brief <brief.md> --label "<bench>/<effort> <round_id>" --out <receipt.md>   # exit 2 = a spend limit or network stall was found
+python3 scripts/cost_report.py --brief <brief.md> --label "<bench>/<effort> <round_id>" --out <receipt.md> [--since prior-receipt|<time>]   # exit 2 = a spend limit or network stall was found; --since when rounds share a thread
 ```
