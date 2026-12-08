@@ -47,7 +47,7 @@ Principal answers collected at intake are written into the carried `J-` records 
 
 ## ID conventions
 
-`E-` evidence · `F-` finding · `C-` conflict · `R-` ruling · `J-` request to the principal · `G-` gap · `H-` handoff · `Q-` open question. Sequential within a round. Carried records keep their ID unchanged (no prefix) and carry `carried_from: <round_id>`; findings and rulings are never carried, so their numbers restart each round. A `P/` a seat writes on a carried ID is stripped at merge.
+`E-` evidence · `F-` finding · `C-` conflict · `R-` ruling · `J-` request to the principal · `G-` gap · `H-` handoff · `Q-` open question. Sequential within a round. Carried records keep their ID unchanged (no prefix) and carry `carried_from: <round_id>`; findings and rulings are never carried, so their numbers restart each round. A `P/` a seat writes on a carried ID is stripped at merge. Inside its own file a seat may cite its own records by bare number (`E-7` for `financial-E-7`); the merge remaps those, and always writes final IDs with three digits (`E-007`).
 
 ## Writing to the file
 
