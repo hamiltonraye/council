@@ -1,0 +1,288 @@
+{
+ "effort": {
+  "slug": "agent-builders",
+  "name": "Hamilton Raye as administrative agent builders and managers",
+  "bench": "hamilton-raye-founder",
+  "bench_name": "Hamilton Raye founder",
+  "noun": "idea",
+  "description": "Build AI agents from Hamilton Raye's EA knowledge and manage them for companies",
+  "principal_role": "Founder and CEO",
+  "round_type": "initial",
+  "round_id": "r1-20261221",
+  "round_number": 1,
+  "date": "2026-12-21",
+  "trigger": "initial",
+  "track": "launch",
+  "goal": "Go/no-go, who else does this, pricing for every component, cheapest test",
+  "peer_group": "bootstrapped US professional-services firms (EA/VA agencies, staffing, ops and automation consultancies) under about $10M revenue that launched a productized build-then-manage AI or automation offer on monthly retainer, 2023-2026",
+  "depth": "standard",
+  "materials_gate": {
+   "result": "cleared",
+   "missing": [
+    "cost model / build hours",
+    "customer evidence"
+   ]
+  },
+  "prior_round": {
+   "round_id": null,
+   "mode": "none"
+  },
+  "supplied_documents": [
+   {
+    "name": "01 Post-Bootcamp Retainer research",
+    "type": "notes",
+    "received": "2026-12-21"
+   },
+   {
+    "name": "02 Exec Bootcamp pricing and Skill Building Plan",
+    "type": "notes",
+    "received": "2026-12-21"
+   },
+   {
+    "name": "03 EA AI Bootcamp pricing",
+    "type": "notes",
+    "received": "2026-12-21"
+   },
+   {
+    "name": "04 AI hub and agent library",
+    "type": "notes",
+    "received": "2026-12-21"
+   }
+  ]
+ },
+ "chair": {
+  "persona_id": "chair",
+  "competence": "Moderate",
+  "rationale": "Strong on method; field evidence on managed-agent pricing is young and mostly T3"
+ },
+ "roster": [
+  {
+   "persona_id": "market-competitive",
+   "name": "Market & Competitive",
+   "layer": "analyst",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Names who already builds and manages agents, in admin and other industries"
+  },
+  {
+   "persona_id": "valuation-precedent",
+   "name": "Precedents",
+   "layer": "analyst",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Precedent firms that launched build-then-manage offers, including failures"
+  },
+  {
+   "persona_id": "financial",
+   "name": "Financial & Pricing",
+   "layer": "analyst",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Pricing architecture and unit economics for every component"
+  },
+  {
+   "persona_id": "options-tradeoffs",
+   "name": "Options & Cheapest Test",
+   "layer": "analyst",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Options incl. doing nothing and the cheapest pilot"
+  },
+  {
+   "persona_id": "product-positioning",
+   "name": "Positioning",
+   "layer": "analyst",
+   "relevance": "Moderate",
+   "competence": "Moderate",
+   "rationale": "Offer in the buyer's words vs EA agency and AI agency framings"
+  },
+  {
+   "persona_id": "technical-feasibility",
+   "name": "Technical Feasibility",
+   "layer": "analyst",
+   "relevance": "Moderate",
+   "competence": "Moderate",
+   "rationale": "Can agents be run and monitored across client accounts at this team size"
+  },
+  {
+   "persona_id": "regulatory-policy",
+   "name": "Rules & Contracts",
+   "layer": "analyst",
+   "relevance": "Moderate",
+   "competence": "Moderate",
+   "rationale": "Data, platform terms, liability for agent actions on client accounts"
+  },
+  {
+   "persona_id": "management",
+   "name": "The pitch (founder mirror)",
+   "layer": "stakeholder",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Mirrors Amanda's pitch"
+  },
+  {
+   "persona_id": "customer-buyer",
+   "name": "Buyer (CEO/COO)",
+   "layer": "stakeholder",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Decides whether demand is real"
+  },
+  {
+   "persona_id": "end-user",
+   "name": "Executive user",
+   "layer": "stakeholder",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Decides whether it sticks"
+  },
+  {
+   "persona_id": "key-partner",
+   "name": "Platform (Anthropic and others)",
+   "layer": "stakeholder",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Platform risk"
+  },
+  {
+   "persona_id": "employee",
+   "name": "Hamilton Raye EA turned agent manager",
+   "layer": "stakeholder",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Role shift"
+  },
+  {
+   "persona_id": "channel-partner",
+   "name": "Referral partners",
+   "layer": "stakeholder",
+   "relevance": "Moderate",
+   "competence": "Moderate",
+   "rationale": "Distribution beyond Amanda"
+  },
+  {
+   "persona_id": "investor",
+   "name": "Owner as funder",
+   "layer": "stakeholder",
+   "relevance": "Low",
+   "competence": "Moderate",
+   "rationale": "Bootstrapped; dropped"
+  },
+  {
+   "persona_id": "co-decider",
+   "name": "Co-decider",
+   "layer": "stakeholder",
+   "relevance": "Low",
+   "competence": "Moderate",
+   "rationale": "Dropped this round"
+  },
+  {
+   "persona_id": "legal-counsel",
+   "name": "Legal counsel",
+   "layer": "stakeholder",
+   "relevance": "Low",
+   "competence": "Moderate",
+   "rationale": "Dropped; folded into regulatory-policy"
+  },
+  {
+   "persona_id": "adversary",
+   "name": "Adversary",
+   "layer": "redteam",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Best-placed rival"
+  },
+  {
+   "persona_id": "pre-mortem",
+   "name": "Pre-mortem",
+   "layer": "redteam",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Failure story"
+  },
+  {
+   "persona_id": "evidence-auditor",
+   "name": "Evidence Auditor",
+   "layer": "redteam",
+   "relevance": "High",
+   "competence": "Moderate",
+   "rationale": "Grades claims"
+  }
+ ],
+ "phases": [
+  {
+   "n": 1,
+   "purpose": "Set up and roster",
+   "personas": [
+    "chair"
+   ],
+   "abstained": [],
+   "summary": "Materials gate cleared at standard; day-one requests raised as gaps; 16 seats rostered, 3 Low stakeholders dropped.",
+   "notable": []
+  }
+ ],
+ "evidence": [],
+ "findings": [],
+ "conflicts": [],
+ "rulings": [],
+ "judgment_calls": [],
+ "handoffs": [],
+ "gaps": [
+  {
+   "id": "G-001",
+   "expected": "Current EA hourly rate(s) and planned flat-rate price",
+   "why_expected": "day-one request at intake",
+   "searched": [
+    "documents 01-04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Current EA hourly rate(s) and planned flat-rate price"
+  },
+  {
+   "id": "G-002",
+   "expected": "Active EA client count and revenue mix",
+   "why_expected": "day-one request at intake",
+   "searched": [
+    "documents 01-04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Active EA client count and revenue mix"
+  },
+  {
+   "id": "G-003",
+   "expected": "Build hours for 3-5 recent skills and builder cost per hour",
+   "why_expected": "day-one request at intake",
+   "searched": [
+    "documents 01-04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Build hours for 3-5 recent skills and builder cost per hour"
+  },
+  {
+   "id": "G-004",
+   "expected": "Confirmation of the assumed success milestone",
+   "why_expected": "day-one request at intake",
+   "searched": [
+    "documents 01-04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Confirmation of the assumed success milestone"
+  },
+  {
+   "id": "G-005",
+   "expected": "Candidate pilot clients or alumni",
+   "why_expected": "day-one request at intake",
+   "searched": [
+    "documents 01-04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Candidate pilot clients or alumni"
+  }
+ ],
+ "questions": []
+}
