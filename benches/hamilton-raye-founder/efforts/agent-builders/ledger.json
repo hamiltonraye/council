@@ -196,7 +196,8 @@
    "layer": "redteam",
    "relevance": "High",
    "competence": "Moderate",
-   "rationale": "Best-placed rival"
+   "rationale": "Best-placed rival",
+   "view": "Internal memo, composite rival (IT provider, platform, established EA firm): we do not need to beat Hamilton Raye's agents, we need to own the line item. The IT provider holds the contract, the tenant and, from early 2027, Pax8's tooling to manage and bill agents across every client; the platforms give the generic agents and the training away; and the big EA firms already sell an accountable human using AI at half the price of the firm's EA-plus-agents bundle. The firm's only ground we cannot take quickly is its own clients and its executive playbook. If it spends its founder's scarce hours selling managed agents to new companies, it is fighting us where we are strongest; if it finishes its flat-rate plan and sells agents into its own book, we barely notice it."
   },
   {
    "persona_id": "pre-mortem",
@@ -275,6 +276,20 @@
     "Generic builds are now free from the platform; the managed, accountable layer is what is left to sell",
     "Reviewed tier priced per agent crosses the cost of 40 EA hours at the third agent",
     "C-004 narrowed toward 8-15 agents per manager"
+   ]
+  },
+  {
+   "n": 5,
+   "purpose": "Red team",
+   "personas": [
+    "adversary",
+    "pre-mortem"
+   ],
+   "abstained": [],
+   "summary": "Adversary (composite of the client's IT MSP, the platform used directly, and AI-augmented EA firms): Pax8 8os (GA early 2027) lets MSPs manage and bill agents across clients; 150+ Anthropic-approved trainers run free workshops; software agents at $20-40/mo make $450 per Managed agent look 11-23x high unless a named human is in the offer; Athena/BELAY sell an accountable human using AI at $2,500-3,600/mo; strongest case for O0 is defer to 2027-04-01 with flat-rate plan and self-logging first. Pre-mortem: most likely failure is management fees cancelled at month 5-6 after a day-90 go; most damaging is hours per agent at 4-5h vs 2.25h modeled; unspoken is collision with the flat-rate move. Adds renewal checks at months 6 and 9, a 12h/week founder cap, and a watchdog before client one.",
+   "notable": [
+    "Pax8 8os timing overlaps the pilot window",
+    "Pilot go/no-go date falls before the churn window"
    ]
   }
  ],
@@ -2802,6 +2817,150 @@
    "carried_from": null,
    "reverified": null,
    "supersedes": null
+  },
+  {
+   "id": "E-210",
+   "claim": "Anthropic says more than 150 organizations trained as Approved Claude SMB Trainers will run over 750 free workshops in their communities; the 2026 SMB tour ran free half-day hands-on workshops for about 100 local small-business leaders per stop, with one month of Claude Max granted to each attendee; a third-party trainer page advertises further free workshops from January 2027 (US, Canada, UK, Ireland).",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs ; https://www.fastcompany.com/91540953/anthropic-launches-claude-for-small-business ; https://www.gend.co/claude/small-business (via web-search summary; pages not opened)",
+   "retrieved": "2026-12-21T06:00Z",
+   "recorded_by": "adversary",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-211",
+   "claim": "Pax8 unveiled 8os (an operating system for MSPs to centrally manage and bill AI agents across SMB customer environments, tracking usage and cost per user and per customer) and 8bot (a managed AI coworker for end-customers' employees) on 2026-10-19 at Beyond EMEA, Copenhagen; limited early access now, general availability planned early 2027 (an Australian page says 8bot from January 2027); pricing to be announced near launch.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://itdaily.com/news/software/pax8-8os-8bot-ai-agents-sme/ ; https://www.pax8.com/en-us/8bot-managed-ai-coworker/ ; https://www.channelinsider.com/ai/pax8-8os-8bot-ai-msp-managed-intelligence/ (via web-search summary)",
+   "retrieved": "2026-12-21T06:00Z",
+   "recorded_by": "adversary",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-212",
+   "claim": "Microsoft Copilot Cowork became generally available worldwide on 2026-06-16; it requires a Microsoft 365 Copilot user licence and bills Cowork usage on Copilot Credits (PayGo $0.01/credit); at GA it runs on Anthropic models.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available ; https://www.neowin.net/news/microsofts-copilot-cowork-now-generally-available-with-usage-based-billing/ (via web-search summary)",
+   "retrieved": "2026-12-21T06:00Z",
+   "recorded_by": "adversary",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-213",
+   "claim": "Reseller summary: Microsoft 365 Business Premium + Copilot Business about $32/user/month (1-300 seats, annual), Business Premium list $22 from 2026-07-01; Copilot Business promo ends 2026-12-31. Whether Copilot Business satisfies Cowork's licence requirement was not confirmed.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.sherweb.com/blog/?p=25990 (via web-search summary)",
+   "retrieved": "2026-12-21T06:00Z",
+   "recorded_by": "adversary",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-214",
+   "claim": "Espa (AI executive assistant, founded by Forethought founder Deon Nicholas) launched 2026-05-07, positioned as an EA 'without the cost barrier'; tiers reported at $19.99/mo Personal and $39.99/mo Executive (checked Oct 2026 by a review site).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.businesswire.com/news/home/20260507803803/en/ ; https://www.usecarly.com/blog/espa-vs-lindy/ (via web-search summary)",
+   "retrieved": "2026-12-21T06:00Z",
+   "recorded_by": "adversary",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-215",
+   "claim": "Ray (getray.ai) sells a dedicated executive assistant 'all in' at EUR 3,000, 2,800 or 2,520 per month (EUR 30,240 a year on annual commitment), including vetted pre-trained talent, a Ray assistant SOP database and expert coaches; tiers undated and not explained in the snippet.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://getray.ai/ (homepage snippet via web search; undated)",
+   "retrieved": "2026-12-21T06:00Z",
+   "recorded_by": "adversary",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-216",
+   "claim": "BELAY marketing (2026): 'doesn't replace human expertise with AI. We amplify it'; examples include AI meeting capture and summaries done by its assistants. No 2026 AI-agent product launch found for BELAY, Boldly or Athena.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://blog.belaysolutions.com/from-inbox-overload-to-organized-operations-ai-empowered-assistants-in-action ; https://sacra.com/chat/h/c10358d4-4298-4bdf-907a-e7aa3853b03e/ (via web-search summary)",
+   "retrieved": "2026-12-21T06:00Z",
+   "recorded_by": "adversary",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-217",
+   "claim": "Derived (adversary, from ledger figures): manager revenue per full-time month at the technical seat's capacity (F-059: 6-10 Reviewed agents, about 15 Managed library agents) vs the financial seat's (F-029: 25 Reviewed, 60 Managed). Reviewed $1,200 x 6-10 = $7,200-12,000; Managed $450 x 15 = $6,750; vs EA billing 120h at assumed $65 = $7,800 (E-110). Manager loaded cost $45-80 per delivered hour (E-102) x ~120 delivered hours = $5,400-9,600/mo. Managed-only book at 15 agents: contribution ($6,750 - $5,400..9,600)/$6,750 = +20% to -42%. Reviewed book at 6-10 agents: -33% (6 agents, $80/h) to +55% (10 agents, $45/h); at mid $60/h ($7,200 cost) 0% to +40%.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "calc from E-110, E-102, E-104, F-029, F-059 (inference, not measured)",
+   "retrieved": "2026-12-21T06:00Z",
+   "recorded_by": "adversary",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-218",
+   "claim": "Public post-mortems of AI automation agencies report: under 30% profit at about $80K/month revenue with contractor costs; client concentration (about 60% of revenue in a few clients) making churn unbearable; and, in one case, a $2,500/month client lost after a lead-capture workflow broke unnoticed for three days (about 40 leads), the client leaving over the failure rather than results. Self-reported, unverified.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "web search 2026-12-21: growwstacks.com/blog/why-im-shutting-down-my-80k-month-ai-agency/; indiehackers.com 'lost a 2 500 month client in my ai automation agency in the worst way possible'",
+   "retrieved": "2026-12-21T05:00Z",
+   "recorded_by": "pre-mortem",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-219",
+   "claim": "Productized-service writeups name the founder as the bottleneck for sales, delivery and quality control, customization creep that destroys standardization, and retainers that still bill against effort behaving like the hourly model; one retainer business reports about 20% of customers churning monthly. A Digiday interview describes an indie agency that went into administration after the founder over-relied on generative AI. Mostly blogs and vendor content.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "web search 2026-12-21: wayfront.com/blog/challenges-productizing-service; spp.co/blog/challenges-productizing-service; digiday.com/marketing/confessions-how-an-indie-agencys-over-reliance-on-ai-drove-it-out-of-business",
+   "retrieved": "2026-12-21T05:00Z",
+   "recorded_by": "pre-mortem",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-220",
+   "claim": "No documented failed pivot of a VA/EA staffing firm into managed AI was found; closest sources advise proving one service line before expanding, not leading with 'AI agency' positioning before clients understand it (Haben Consultants), and not diluting a core business with new lines (Bullhorn). The absence is itself a gap: the reference class for this exact peer set is empty.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "web search 2026-12-21: habenconsultants.com/in/blog/from-consulting-to-ai-agency-lessons-haben-pivot; bullhorn.com/blog/unlock-new-revenue-streams/",
+   "retrieved": "2026-12-21T05:00Z",
+   "recorded_by": "pre-mortem",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-221",
+   "claim": "Where the early signals would be visible: the firm's own Notion pilot tracker, a per-agent 15-minute time log and run log, Stripe or payment-link status for setup fees and term signatures, the client's weekly usage of agents, and the EA hours billed per pilot client. None of these exists today; the time log is proposed to start 2027-01-05 (F-040).",
+   "source_tier": "T1",
+   "reliability": "D",
+   "locator": "ledger F-040, F-041, G-019, G-024; documents/04-ai-at-hamilton-raye-and-agent-library.md (no run log)",
+   "retrieved": "2026-12-21T05:00Z",
+   "recorded_by": "pre-mortem",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
   }
  ],
  "findings": [
@@ -3619,7 +3778,12 @@
     "E-104"
    ],
    "status": "open",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: capacity of 60 Managed / 25 Reviewed agents per manager is not supported; at F-059's 6-10 Reviewed / ~15 Managed, revenue per manager is $6,750-12,000 a month, 0.9-1.5x an EA, and a Managed-only book can run negative (adversary-F-6, adversary-E-8)."
+    }
+   ],
    "so_what": "This is the case for changing how the firm operates, and it is entirely modeled; a 3-client pilot will not test carrying capacity, only hours per agent.",
    "driver": "economics",
    "extra": {
@@ -3908,7 +4072,12 @@
     "F-033"
    ],
    "status": "headline",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: the new-company (O3) slot and pre-flat-rate O5 slots spend founder hours before the two cheapest inputs (30-day self-log, flat-rate price) exist; see the O0-with-trigger case (adversary-F-9, adversary-F-8)."
+    }
+   ],
    "so_what": "The pilot answers go/no-go, the first buyer and the price in one pass; costs are dominated by founder hours, which is the real capital at risk.",
    "driver": "problem_demand",
    "extra": {
@@ -4244,7 +4413,12 @@
     "E-142"
    ],
    "status": "headline",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: the monitoring gap is real today but Pax8 8os (announced 2026-10-19, GA early 2027) gives MSPs cross-customer agent management and billing; do not price the offer on this gap (adversary-F-1, adversary-E-2)."
+    }
+   ],
    "so_what": "Monitoring has to be built by the firm and priced in; it is also the part of the offer that is genuinely managed-service work. A fleet view across clients is not native to any Claude surface found, so it is a firm-owned build (cost not estimated).",
    "driver": "economics",
    "extra": {
@@ -4769,7 +4943,12 @@
     "E-004"
    ],
    "status": "supporting",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: 'less hours-bound' holds only for the plumbing layer that MSPs and platforms are absorbing; the defensible review layer is hours-bound (adversary-F-6, adversary-F-1)."
+    }
+   ],
    "so_what": "Leverage is plausible, not shown. The pitch should say 'less hours-bound if hours per agent hold' and carry C-004 rather than the larger capacity figure.",
    "driver": "economics",
    "question": "lands",
@@ -4961,7 +5140,12 @@
     "E-004"
    ],
    "status": "supporting",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: bootcamp-as-pipeline now faces 750+ free Anthropic-trainer workshops with a free month of Claude Max (adversary-E-1, adversary-F-3)."
+    }
+   ],
    "so_what": "This is the right first buyer on the evidence but the pipeline has no conversion rate. The pre-sale gate (F-041) produces it.",
    "driver": "problem_demand",
    "question": "lands",
@@ -5319,7 +5503,12 @@
     "E-182"
    ],
    "status": "supporting",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: human review is a differentiator against self-serve tools but not against Athena/BELAY-type firms, which sell exactly that human; it differentiates within the existing book, not in the open market (adversary-F-5)."
+    }
+   ],
    "so_what": "State the review promise precisely (which outputs, within what time) in the contract and the monthly receipt; vague review language is worse than none.",
    "driver": "solution_differentiation",
    "question": "lands"
@@ -5594,7 +5783,12 @@
     "F-004"
    ],
    "status": "headline",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: the 'judgment plus accountability' layer is not unoccupied; established EA firms already sell an accountable human using AI at $2,500-3,600 a month, and can claim agent management in one sentence (adversary-F-5)."
+    }
+   ],
    "so_what": "Position and price the offer as executive-office judgment plus accountability (an EA who designs, reviews and answers for the agents), not as agent hosting or maintenance; that is the part each platform is paying partners to supply.",
    "driver": "solution_differentiation",
    "question": "choose_or_leave",
@@ -5880,7 +6074,12 @@
     "F-032"
    ],
    "status": "supported",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: alumni warmth is real but the bootcamp itself competes with a free, platform-branded workshop; measure alumni conversion separately (adversary-F-3)."
+    }
+   ],
    "so_what": "Count alumni who run or influence a company budget and ask each of 10 for one named introduction during the pre-sale; that measures channel strength directly.",
    "driver": "problem_demand",
    "question": "lands",
@@ -5928,7 +6127,12 @@
     "E-001"
    ],
    "status": "supported",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: cites E-001 (doc 01 retainer tiers) for Pax8 MIP; the Pax8 MIP evidence is E-207 or E-010. Likely temp-ID mapping error at merge."
+    }
+   ],
    "so_what": "Choose the pilot clients on Google or Notion, away from MSP-controlled M365 tenants (as options-tradeoffs already proposes), and approach one friendly MSP as a delivery partner only after the pilot shows hours per agent.",
    "driver": "market_timing",
    "question": "lands",
@@ -6018,7 +6222,12 @@
     "F-004"
    ],
    "status": "supported",
-   "contested_by": [],
+   "contested_by": [
+    {
+     "persona": "adversary",
+     "note": "adversary: cites E-003 (O365HQ pricing) for the Claude Partner Network; the matching evidence is E-209 or E-185. Likely temp-ID mapping error at merge."
+    }
+   ],
    "so_what": "Apply to the Claude Partner Network as a zero-cost credibility step; do not count it as pipeline.",
    "driver": "market_timing",
    "question": "lands",
@@ -6026,6 +6235,586 @@
     "channel_conflict": "none",
     "what_the_channel_says": "Partner network benefits are training, portal, directory; no referral fees reported.",
     "sub_voice": "Platform directory (partner-seat note)"
+   }
+  },
+  {
+   "id": "F-129",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "Speaking as the client's IT MSP: the monitoring gap the pitch wants to fill (F-055: cloud scheduled tasks show only Succeeded/Failed, no native failure alerts) is exactly what my distributor is shipping me. Pax8 announced 8os on 2026-10-19 to let MSPs centrally manage and bill AI agents across all customer environments, with usage and cost per user and per customer, plus 8bot, a managed AI coworker for my clients' employees; GA is planned early 2027 (E-211). Pax8's MIS already delivers outcome-priced agent builds white-label under my brand (E-207), and Agent 365 is on Pax8's marketplace for agent governance (E-196). In the first half of 2027 I add 'managed AI coworker' as a per-user line on the monthly contract I already hold with the 10-500 person company (F-005), at a price set to sit beside my $100-200 per user managed IT fee (E-095). I do not need executive-admin knowledge to sell it; I need the contract, the tenant and the billing, and I have all three.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-211",
+    "E-207",
+    "E-196",
+    "E-095",
+    "E-012",
+    "F-005",
+    "F-055"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The 'we monitor and keep agents alive' half of the offer should not be priced as the value; by mid-2027 the incumbent IT provider will offer it as a line item. Only the executive-judgment layer is defensible, and the pilot must prove buyers pay for that layer alone.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "move": "Bundle 8bot/managed agents into the existing per-user MSP contract in early 2027 and pitch it to the same CEO/COO at the quarterly business review.",
+    "timing": "months 1-9 (GA early 2027; QBR cycle)",
+    "cost_to_adversary": "Low: Pax8 builds the platform; MSP cost is onboarding staff to the tool and a few hours per client QBR.",
+    "undermines": [
+     "F-055",
+     "F-110",
+     "F-026",
+     "solution_differentiation"
+    ],
+    "earliest_signal": "A pilot or prospect client says their IT provider 'is rolling out AI agents next quarter' or forwards a Pax8/8bot one-pager.",
+    "requires": "The MSP contract, tenant admin and Pax8 account: the record shows MSPs hold these (F-005, E-010); 8os pricing and GA date are not yet public (gap)."
+   }
+  },
+  {
+   "id": "F-130",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "Speaking as the client's IT MSP: I hold the keys. The Claude Microsoft 365 connector needs a one-time Entra Global Administrator consent, cannot scope SharePoint to sites, and must be re-consented when permissions change (E-136); Microsoft's partner admin route (GDAP) is mine, time-bound and approved by the client's Global Admin, and is not for running a user's agents (E-139). I do not need to compete on price: when the CEO asks me to approve an outside firm's agent, I cite data security (the top SMB AI barrier at 33%, E-170) and propose my own Copilot/Cowork option instead. The council's own answer is to choose pilot clients on Google or Notion (F-124), which concedes the Microsoft-shop segment to me before the first sale.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-136",
+    "E-139",
+    "E-170",
+    "F-058",
+    "F-124",
+    "F-093"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The reachable market for any managed offer beyond the pilot excludes or discounts every MSP-run Microsoft 365 client unless the firm partners with the MSP; the principal should know what share of current EA clients run Microsoft 365 before betting on O3 to new companies.",
+   "driver": "market_timing",
+   "extra": {
+    "move": "Slow-walk or refuse admin consent for an outside agent vendor and counter-offer an MSP-run Copilot Cowork package.",
+    "timing": "immediate, every deal",
+    "cost_to_adversary": "Near zero: one email to the client.",
+    "undermines": [
+     "F-041",
+     "F-038",
+     "market_timing"
+    ],
+    "earliest_signal": "A prospect replies 'I need to run it past IT' and the deal stalls beyond 2 weeks; a security questionnaire arrives.",
+    "requires": "Tenant admin role at the client: held by the MSP in most outsourced-IT SMBs (inferred from F-005; share of HR clients on M365 unknown, gap)."
+   }
+  },
+  {
+   "id": "F-131",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "Speaking as the platform (Anthropic Claude for Small Business): I am training 150+ approved SMB trainer organizations to run 750+ free half-day workshops, give each attendee a month of Claude Max, and keep scheduling free sessions into January 2027 (E-210); the ready-made Cowork workflows connect Google Workspace, Microsoft 365, QuickBooks and HubSpot at no charge beyond the seat (E-188), and scheduled tasks run on every paid plan (E-015). This hits the pitch twice. First, the generic Tier 1 agents (meeting prep, briefing, inbox triage, recurring report; E-115) are things the client's own EA, already a daily AI user (76.9%, E-027), can set up after a free afternoon. Second, it competes with Hamilton Raye's paid bootcamp, which the pitch counts on as the pipeline (F-083, F-122): a CEO choosing between a free Anthropic-branded workshop and a paid one needs a reason the firm has not yet written down.",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-210",
+    "E-188",
+    "E-015",
+    "E-027",
+    "E-115",
+    "F-083",
+    "F-122",
+    "F-102"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The bootcamp-as-pipeline belief is untested and now faces a free, platform-branded substitute; the pilot's pre-sale should measure bootcamp-alumni conversion separately, and the firm should test whether it can itself become an approved trainer (turning the rival into a channel).",
+   "driver": "problem_demand",
+   "extra": {
+    "move": "Keep funding free trainer-led workshops and free Max months for SMB owners through 2027.",
+    "timing": "now through 2027",
+    "cost_to_adversary": "Already budgeted by the platform (partner network $100M, E-185); marginal cost per workshop borne by trainers.",
+    "undermines": [
+     "F-083",
+     "F-122",
+     "F-045",
+     "problem_demand"
+    ],
+    "earliest_signal": "Bootcamp inquiries ask 'how is this different from the free Claude workshop?'; alumni conversion to paid builds below 1 in 10.",
+    "requires": "Announced program (E-210, E-188); whether trainers may sell paid services afterward was not found (gap)."
+   }
+  },
+  {
+   "id": "F-132",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "Speaking as the platform (Microsoft) plus the AI-EA software tier: the price anchor for 'an agent' is now a seat, not a service. Copilot Cowork is GA (2026-06-16) on the client's existing Microsoft 365 Copilot licence, usage-billed, with scheduled and event-triggered tasks and approval checkpoints before sending email (E-212, E-014); a Business Premium plus Copilot Business bundle is reported at about $32 per user per month (E-213); Espa sells an AI executive assistant at $19.99-39.99 a month (E-214). Against that, $450 per Managed agent per month (F-026) is 11-23x a $20-40 seat for one workflow, and the SMB median AI spend is $16 per employee per month (E-167). The buyer files the offer under services (F-086), which is only safe if the human is visibly in it; a 'managed agents' line without a named reviewer loses to the seat.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-212",
+    "E-213",
+    "E-214",
+    "E-014",
+    "E-167",
+    "F-026",
+    "F-086",
+    "F-087"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Do not sell or price a Managed-only (unreviewed) tier to new companies; every price must carry the named human, which pulls the offer back toward hours.",
+   "driver": "economics",
+   "extra": {
+    "move": "Keep the per-seat price flat and push Cowork scheduled tasks and approval checkpoints in every SMB Copilot sale; Espa-type vendors market 'EA without the cost'.",
+    "timing": "now",
+    "cost_to_adversary": "Nothing incremental for Microsoft; Espa's marketing spend is its own.",
+    "undermines": [
+     "F-026",
+     "F-088",
+     "F-032",
+     "economics"
+    ],
+    "earliest_signal": "Prospects quote a $20-40 tool back at the firm, or ask to drop the Managed tier and 'just have our EA do it'.",
+    "requires": "Published products and prices (E-212..5); Copilot Business eligibility for Cowork unconfirmed (E-213)."
+   }
+  },
+  {
+   "id": "F-133",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "Speaking as an established EA firm (BELAY/Boldly/Athena type): the council's recommended positioning, 'EA + agents, one flat monthly fee' (F-053), and its strongest differentiator, an accountable human who knows the executive and reviews the output (F-098, F-087), describe what I already sell. Athena gives every assistant enterprise ChatGPT and builds AI tools for them at $3,000/month on a 12-month term (E-049, E-021); BELAY markets 'we amplify human expertise with AI' (E-216, E-048); Ray sells an all-in EA with an SOP database and coaches at EUR 2,520-3,000 (E-215). I do not need to launch an agent product: I add one sentence to my site, 'your assistant sets up and runs AI agents for you', at no extra line item, and I outspend a 2-3 person firm on search and referral. The firm's EA + Agents package at $6,000 a month (F-032) is about twice my published price for a dedicated EA. What I cannot copy quickly is the firm's existing client relationships and its library of executive skills, so the firm's defensible ground is its own book, not the open market.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-049",
+    "E-021",
+    "E-048",
+    "E-215",
+    "E-216",
+    "F-053",
+    "F-098",
+    "F-032",
+    "F-014"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Treat 'EA + agents' as a retention and upsell offer for the existing book (O5), not a new-market wedge; against new buyers the firm is a smaller, pricier version of a known brand.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "move": "Add 'your assistant builds and runs your AI agents' to the existing EA plans as an included feature, priced inside the current monthly fee.",
+    "timing": "months 3-12 (Inferred; no announcement found)",
+    "cost_to_adversary": "Low: copy and assistant training; tooling already in place.",
+    "undermines": [
+     "F-053",
+     "F-098",
+     "F-050",
+     "F-038",
+     "solution_differentiation"
+    ],
+    "earliest_signal": "Athena, BELAY or Boldly pricing pages or ads mention agents run by the assistant; prospects compare a $6,000 bundle to a $3,000 EA quote.",
+    "requires": "Assistants already equipped with AI (E-021, E-049) and marketing budgets (inferred). No public plan to do it (E-216): Inferred move."
+   }
+  },
+  {
+   "id": "F-134",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "The leverage story collapses at the technical seat's capacity. F-029's 'one manager carries $27,000-30,000 a month vs $7,800 for an EA' depends on 60 Managed or 25 Reviewed agents per manager; the technical seat infers 6-10 Reviewed agents with daily review, about 15 Managed library agents (F-059, C-004). At those numbers one manager earns $7,200-12,000 a month on Reviewed agents and $6,750 on Managed agents, 0.9-1.5x an EA billing hours, and a Managed-only book of 15 agents runs at +20% to -42% contribution against a $45-80 loaded hour (E-217, inference). The part that is safe from platforms and MSPs (human review, F-110) is the part that does not scale; the part that scales (monitoring, keep-alive) is the part the platforms and MSPs are absorbing (F-129). The 'less hours-bound' belief (F-076) therefore rests on one unmeasured number, which is what an MSP would happily let the firm discover with its own margin.",
+   "confidence": "Moderate",
+   "evidence_strength": "Moderate",
+   "evidence_ids": [
+    "E-217",
+    "E-110",
+    "E-102",
+    "E-104",
+    "F-029",
+    "F-059",
+    "F-114",
+    "F-076"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The go decision should require measured exceptions per agent per week from the 30-day self-log (F-040) and the pilot, and should not assume more than about 10 Reviewed agents per manager until measured.",
+   "driver": "economics",
+   "extra": {
+    "move": "None needed: the rival waits while the firm's margin finds its level.",
+    "timing": "months 3-9 (as the pilot runs)",
+    "cost_to_adversary": "Zero.",
+    "undermines": [
+     "F-029",
+     "F-076",
+     "F-026",
+     "economics"
+    ],
+    "earliest_signal": "The 30-day self-log shows more than 45 minutes per agent per week of review or fixes.",
+    "requires": "No resource; this is the economics of the firm's own model (inference from ledger figures)."
+   }
+  },
+  {
+   "id": "F-135",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "Trust and paperwork favour me (MSP and established EA firm) at 50-500 person companies. I carry SOC 2 (Prialto announced Type 2 in Apr 2026, E-022) or a managed-security practice, cyber and E&O cover, and a master services agreement the client's lawyer has already signed. The firm runs write-capable agents in client tools (E-160) with no agent-error log, DPA or insurance information supplied, while generative-AI exclusions are now filed on CGL and E&O forms (E-157, F-069) and vendor terms push liability for an agent's mistake down to the firm in the middle (F-067). An executive's unforgivable errors are a wrong email in their name or a missed meeting (F-097). One such incident at a pilot client, without insurance that responds, costs more than the pilot earns (~$23,700 if all slots fill, F-041).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-022",
+    "E-160",
+    "E-157",
+    "F-067",
+    "F-069",
+    "F-097",
+    "F-041"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Before the first paid agent client the firm needs written confirmation from its broker that its policies respond to AI-agent errors, a capped agent addendum, and read-or-draft-only agents in the pilot (no autonomous sends).",
+   "driver": "capital_risk",
+   "extra": {
+    "move": "Lead sales conversations with 'SOC 2, insured, already your vendor' and send the firm's prospects a security questionnaire.",
+    "timing": "immediate",
+    "cost_to_adversary": "Near zero: existing collateral.",
+    "undermines": [
+     "F-041",
+     "F-072",
+     "capital_risk"
+    ],
+    "earliest_signal": "A prospect's IT or legal sends a vendor security questionnaire or asks for a certificate of insurance naming AI.",
+    "requires": "SOC 2 and insurance at named EA firms (E-022) and MSPs (inferred); the firm's own coverage unknown (G record)."
+   }
+  },
+  {
+   "id": "F-136",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "The scarcest resource in this contest is the founder's hours, and every rival has more of them. The pilot needs about 120 founder/builder hours over 10 weeks (F-041), the milestone about 150 builder hours and 25 founder hours a month (F-033), while the founder is also lead bootcamp facilitator and seller (E-116, F-085), the flat-rate EA plan that gates O5 is still unpriced (F-037), and the result at milestone is about $9,000 MRR that does not fund a builder (F-033). The base rate for the milestone is about 25% (range 15-40%, F-021). An MSP or EA firm loses nothing if the firm spends Q1-Q2 2027 on a 3-client pilot; the firm loses the same 25 hours a month it could spend finishing the flat-rate plan and selling it to its existing book, which is the precondition for agents adding rather than cutting revenue (F-030).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "F-041",
+    "F-033",
+    "E-116",
+    "F-085",
+    "F-037",
+    "F-021",
+    "F-030"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Sequence the founder's hours: flat-rate EA plan first, then agents as its upgrade; do not run a new-company slot (O3) in the first pilot.",
+   "driver": "team_execution",
+   "extra": {
+    "move": "No move needed; the rival benefits from the founder's split attention.",
+    "timing": "months 0-6",
+    "cost_to_adversary": "Zero.",
+    "undermines": [
+     "F-041",
+     "F-033",
+     "team_execution"
+    ],
+    "earliest_signal": "Pilot build slips past 2027-02-26 (E-123) or bootcamp delivery dates move to make room.",
+    "requires": "None; derives from the firm's own capacity (T1 docs and financial model)."
+   }
+  },
+  {
+   "id": "F-137",
+   "persona": "adversary",
+   "phase": 5,
+   "statement": "The strongest honest case for O0 with a dated end trigger, or the smallest version, over the two-step pilot (answering H-021). (a) Nothing in the pilot is needed to learn the number that breaks every option: hours per agent can be logged on the firm's own agents for free in 30 days (F-040). (b) O5, the best option, cannot be sold until the flat-rate EA plan exists and is priced (F-037), so a pilot started before that sells agents into hourly contracts where they cut revenue (F-030). (c) The cost of a 3-6 month delay is position and learning, not revenue (F-036), and the incumbents' managed-agent tooling (F-129) reaches GA only in early 2027, so the window does not close in one quarter. (d) The smallest live version, Agent Care offered only to clients the firm has already handed skills to (F-045), tests the core 'pay to manage' belief with no new builds and almost no founder build hours. So the minimum-regret path is: Q1 2027 finish and launch the flat-rate plan, run the 30-day self-log, offer Agent Care as a priced add-on to existing hand-overs, and apply to the Claude Partner Network and the SMB trainer program at no cost (F-104, E-210); decide on the 3-slot pilot by 2027-04-01 with the logged hours in hand. The case for O6 (the MSP bundles it, the firm designs) is weaker: it hands the customer relationship to the party that holds every other lever (F-129, F-130) and cannot be tested in 90 days (F-044).",
+   "confidence": "Moderate",
+   "evidence_strength": "Moderate",
+   "evidence_ids": [
+    "F-040",
+    "F-037",
+    "F-030",
+    "F-036",
+    "F-045",
+    "F-104",
+    "F-044",
+    "E-210",
+    "E-211"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The council should present 'flat-rate plan + self-log + Agent Care to existing hand-overs, pilot decision 2027-04-01' as a real option beside the pilot, with its end trigger, rather than treating O0 as a strawman.",
+   "driver": "economics",
+   "extra": {
+    "move": "n/a (argument for the other option)",
+    "timing": "n/a",
+    "cost_to_adversary": "n/a",
+    "undermines": [
+     "F-041",
+     "F-036",
+     "economics"
+    ],
+    "earliest_signal": "If the flat-rate plan is not priced by 2027-02-01, the O5 pilot is selling into hourly contracts.",
+    "requires": "n/a"
+   }
+  },
+  {
+   "id": "F-138",
+   "persona": "pre-mortem",
+   "phase": 5,
+   "statement": "Story 1 (most likely, fewest things must go wrong): the pilot 'worked' on goodwill and discounts, and the management fee was cancelled around month 5-6. Three warm clients paid the $2,500 setup, kept agents running through the 90 days, then declined the 6-month term at list or accepted only at a deep discount, because the monthly fee looked like maintenance for something that runs invisibly. The milestone's 'renew' leg failed even though 'sign' nearly hit.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "F-015",
+    "F-052",
+    "F-075",
+    "F-089",
+    "F-021",
+    "F-042",
+    "E-218",
+    "E-219"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The 6-month term is signed at day 75-90, but the churn window the precedents show (month 5-6) falls after the pilot's own decision date; a go call at day 90 does not test renewal. The monthly deliverable (F-089) must be live from week 1 and the stop rule must watch conversion at list, not signatures.",
+   "driver": "problem_demand",
+   "extra": {
+    "story": "most_likely",
+    "pattern": "The thesis was never one anyone paid for",
+    "narrative": "By December 2027 the team could see it had been in the ledger from the start. F-075 said no buyer evidence existed for paying monthly to have agents managed, and F-015 said the manage fee is the first thing precedent says churns, around month 5-6. The pre-sale sold to three warm contacts who trusted the firm, so the setup fee proved goodwill, not demand (F-092 said as much: existing EA clients buy because of the relationship). The pilot ran, agents did their jobs quietly, and with no monthly deliverable showing work, two of three clients asked at day 90 for a lower price or a month-to-month plan. One signed at a 25% discount, past the 20% founding cap (F-042). By month 6 only one client was paying a recurring fee; by month 12 none renewed. The firm had read 'signed term' as 'renewing'.",
+    "linked_ids": [
+     "F-015",
+     "F-052",
+     "F-075",
+     "F-089",
+     "F-092",
+     "F-021",
+     "F-042",
+     "G-014",
+     "G-042",
+     "G-043"
+    ],
+    "signals": [
+     {
+      "signal": "Fewer than 2 paid setups from 12 warm asks, or the 'yes' answers all ask for a free or reduced setup; any buyer asks 'what exactly am I paying monthly for?'",
+      "when_visible": "Week 4 (end of pre-sale, 2027-01-29)",
+      "where_visible": "Payment-link status and the ask list in the pilot tracker",
+      "would_current_evidence_catch_it": "yes"
+     },
+     {
+      "signal": "Weekly executive use of agents drops below 1 per client after week 6 (doc 01's 4-8 week stall); the client cannot name one thing the manage fee delivered; monthly note unopened",
+      "when_visible": "Week 8 (about 2027-03-28)",
+      "where_visible": "Run log and agent-usage count; reply or open rate on the monthly one-page note",
+      "would_current_evidence_catch_it": "partly"
+     },
+     {
+      "signal": "A client asks for month-to-month, a lower price, or to 'pause' management while keeping agents; conversion at list is below 2 of 3 by day 75-90",
+      "when_visible": "Week 12 (about 2027-05-28)",
+      "where_visible": "Term negotiations; signed PandaDoc or payment link on the 6-month term",
+      "would_current_evidence_catch_it": "yes"
+     }
+    ],
+    "stop_rule": "Week 4: if fewer than 2 paid setups from 12 asks, do not build; fall back to O0/O1 (pilot_design stop). Week 8: if weekly use per client is under 1 agent, freeze the build and spend 2 weeks asking each client why, before the day-90 offer. Week 12: if fewer than 2 of 3 sign a 6-month term at 90% or more of list, stop selling the management fee as a product; keep only per-build pricing and treat 'sign' as not met. Never count a discounted term below 80% of list as a renewal.",
+    "persona_who_should_own_it": "customer-buyer"
+   }
+  },
+  {
+   "id": "F-139",
+   "persona": "pre-mortem",
+   "phase": 5,
+   "statement": "Story 2 (most damaging): delivery hours per agent were double the model and a silent failure reached an executive first. At 3-5 hours per agent per month, contribution on the managed portion fell below 50% (F-027), Amanda became the only person who could fix incidents, a wrong or missed output reached a client's executive, and the senior EA asked to be agent manager declined once it was clear that the manager personally takes the blame (F-115). With no AI-specific insurance (F-069) the client relationship and possibly the EA contract were lost.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "F-027",
+    "F-040",
+    "F-054",
+    "F-055",
+    "F-059",
+    "F-067",
+    "F-069",
+    "F-097",
+    "F-114",
+    "F-115",
+    "F-120",
+    "E-218"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Same cause as the 'economics' headline, delivery hours, and the plan addresses it only by measuring in step zero (F-040). It has no stop rule for an incident, no liability owner and no monitoring built before client one. The firm's reputation in its core EA business is the downside, not the pilot's revenue.",
+   "driver": "economics",
+   "extra": {
+    "story": "most_damaging",
+    "pattern": "Execution capability was never built",
+    "narrative": "The ledger had flagged each piece. F-027 said the model breaks on hours per agent; F-055 said 'Succeeded' does not mean the work was done and no failure alerts exist; F-114 showed the capacity claim of 60 agents per manager was an order of magnitude too high, with 8-15 realistic; F-120 left open who builds after Amanda. In practice the firm never logged hours on its own agents (G-019), priced Managed agents at $450, and then spent 4-5 hours per agent per month on connector re-authorizations, model changes and transcript checks. In month 3 an inbox-triage agent stopped after a token expired; the executive discovered it by missing a board-related email, not the firm. The agent manager, an EA still on a client book, had no written rule on who owns an error (F-115) and quietly redid work by hand, so hours rose again. Amanda stayed the builder, bootcamps slipped, and by month 6 the firm had three clients, margin near 25%, and one client asking for a refund of the setup fee. The firm's cyber and E&O policy had an AI exclusion nobody had checked (F-069).",
+    "linked_ids": [
+     "F-027",
+     "F-040",
+     "F-054",
+     "F-055",
+     "F-059",
+     "F-067",
+     "F-069",
+     "F-097",
+     "F-114",
+     "F-115",
+     "F-120",
+     "C-004",
+     "G-019",
+     "G-024",
+     "G-038"
+    ],
+    "signals": [
+     {
+      "signal": "First two weeks of the time log: median delivery above 3 hours per Managed agent per month, or any agent failing without the firm knowing before the client",
+      "when_visible": "Week 4 (step zero log, 2027-01-05 to 2027-02-05, and first pilot weeks)",
+      "where_visible": "Firm time log in 15-minute increments; watchdog heartbeat table; incident queue",
+      "would_current_evidence_catch_it": "partly"
+     },
+     {
+      "signal": "A client finds a silent failure first; the volunteer agent manager stalls on incident ownership or asks 'who is responsible if this goes wrong'; hours per agent above 4.5 for two weeks running",
+      "when_visible": "Week 8",
+      "where_visible": "Incident log, client email or chat, manager's weekly 30-minute run review, internal Slack",
+      "would_current_evidence_catch_it": "partly"
+     },
+     {
+      "signal": "Founder time above 12 hours a week on the pilot, a builder seat or connector revoked, a preview feature change breaks a scheduled task, or the insurance answer is still open at day 60",
+      "when_visible": "Week 12",
+      "where_visible": "Founder hour log; platform changelogs; broker reply",
+      "would_current_evidence_catch_it": "no"
+     }
+    ],
+    "stop_rule": "Week 4: do not sign any pilot client until the watchdog heartbeat and written error-ownership rule exist and the insurance question is answered in writing (F-072 gates). Week 8: if median delivery exceeds 4.5 hours per Managed agent (contribution under about 35%), reprice or stop adding agents; no new client. Any silent failure found first by a client triggers a 2-week pause on new work and a written root cause. Week 12: if founder hours exceed 12 per week or the agent manager cannot be named, end the pilot at the current term instead of extending it.",
+    "persona_who_should_own_it": "technical-feasibility"
+   }
+  },
+  {
+   "id": "F-140",
+   "persona": "pre-mortem",
+   "phase": 5,
+   "statement": "Story 3 (unspoken): the agent launch landed on top of the flat-rate EA move and the bootcamp calendar, and the core EA business was the casualty. EA clients on hourly billing used the agents to cut hours, the in-house EAs at a few clients said 'I already do this in ChatGPT', one senior EA left or refused the agent-manager role, and the founder's time went to a pilot instead of selling EA and bootcamp work. The offer did not fail on its own merits; it cost more of the base than it added. Nobody is discussing it because the pitch frames agents as additive.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "F-017",
+    "F-030",
+    "F-081",
+    "F-085",
+    "F-093",
+    "F-099",
+    "F-112",
+    "F-115",
+    "F-116",
+    "F-033",
+    "E-219",
+    "E-220"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The ledger says the offer is additive only on a flat-rate bundle (F-030, F-081), but the flat-rate price and plan are unsupplied (G-001, G-022) and the EA book, tenure and pay are unknown (G-002, G-053). The 'does it hurt the EA business' belief has no measurement or stop rule in the pilot, other than EA-hours billed before/during.",
+   "driver": "team_execution",
+   "extra": {
+    "story": "unspoken",
+    "pattern": "The people affected rejected it",
+    "narrative": "The plan treated the EA business as a stable platform. F-081 had said the cannibalization belief could not be confirmed until the flat-rate plan was priced and that the pitch should be sequenced behind it. In 2027 the firm did both at once: rebundled hourly clients onto flat plans and launched agents. Two hourly clients saw the hours fall and paid less (F-030). A client's in-house EA saw the agents as a threat or a duplicate (F-093, F-099) and the executive sided with the EA. The most trusted senior EA was asked to take on 5-10 hours a week of agent management on top of her client (F-116) without a pay step (F-112, F-113), burned out by month 5 and gave notice. Amanda, as builder, facilitator and seller (F-085), cut bootcamp facilitation to keep up, so the pipeline that was supposed to feed the offer shrank. At the year-end review the agent line had one paying client, EA revenue was down, and the Zirtual shape of changing the operating model faster than revenue could follow (F-017) was the explanation.",
+    "linked_ids": [
+     "F-017",
+     "F-030",
+     "F-033",
+     "F-081",
+     "F-085",
+     "F-093",
+     "F-099",
+     "F-112",
+     "F-113",
+     "F-115",
+     "F-116",
+     "G-001",
+     "G-002",
+     "G-022",
+     "G-023",
+     "G-026",
+     "G-052",
+     "G-053"
+    ],
+    "signals": [
+     {
+      "signal": "EA hours billed by a pilot EA client fall more than the agent add-on adds in the first 4 weeks; an in-house EA or the client's IT provider slow-walks admin consent or says they already do this",
+      "when_visible": "Week 4",
+      "where_visible": "EA time entries and invoices per pilot client; client onboarding thread",
+      "would_current_evidence_catch_it": "yes"
+     },
+     {
+      "signal": "The volunteer EA declines the role or asks for a pay step; an executive says they have 'lost their EA'; founder hours exceed 12 per week and a bootcamp is cancelled or moved",
+      "when_visible": "Week 8",
+      "where_visible": "1:1 with the EA and AC; client feedback; bootcamp calendar; founder hour log",
+      "would_current_evidence_catch_it": "partly"
+     },
+     {
+      "signal": "A senior EA gives notice or reduces availability; a flat-plan client does not renew the EA contract; new EA or bootcamp pipeline for the quarter is down against the prior quarter",
+      "when_visible": "Week 12",
+      "where_visible": "Staffing roster, EA contract renewals, Notion pipeline and bootcamp registrations",
+      "would_current_evidence_catch_it": "no"
+     }
+    ],
+    "stop_rule": "Before week 1: put the flat-rate plan price in writing and do not launch agents to hourly-billed clients; run pilots only on flat plans (F-030, F-094). Week 4: if EA hours fall more than add-on revenue rises for any client, pause that client's agents. Week 8: if the volunteer EA or AC declines the role, do not recruit a second person until a pay step and an error-ownership rule are agreed. Week 12: if EA-line revenue is down more than the agent line adds, or a senior EA resigns because of the pilot, stop the pilot and revert to bootcamps and per-build sales.",
+    "persona_who_should_own_it": "employee"
+   }
+  },
+  {
+   "id": "F-141",
+   "persona": "pre-mortem",
+   "phase": 5,
+   "statement": "Two of the three stories share one cause the plan addresses only by measurement and not by a rule: Amanda's own hours. Stories 2 and 3 both end with the founder as builder, incident handler and seller (F-033, F-085, F-120); the pilot's hard limit is founder time (about 12 hours a week) and the plan names no day on which a builder is hired or the pilot is capped. The founder who keeps going six months past the signal does so because each pilot client is a warm relationship that is awkward to stop.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "F-033",
+    "F-085",
+    "F-120",
+    "F-041",
+    "G-023",
+    "E-219"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Pilot rules should include a founder-hours stop and a written cap on clients (three slots), told to every referrer (F-127). No ledger record names a stop condition owned by someone other than the founder; the co-decider seat was dropped for the round.",
+   "driver": "team_execution",
+   "extra": {
+    "story": "unspoken",
+    "pattern": "Execution capability was never built",
+    "narrative": "Cross-story note: the founder, not the market, is the common thread.",
+    "linked_ids": [
+     "F-033",
+     "F-085",
+     "F-120",
+     "G-023",
+     "G-052"
+    ],
+    "signals": [],
+    "persona_who_should_own_it": "management"
+   }
+  },
+  {
+   "id": "F-142",
+   "persona": "pre-mortem",
+   "phase": 5,
+   "statement": "The reference class for this exact failure is empty: no public post-mortem of a VA/EA staffing firm adding managed AI agents exists in the sources searched. Public evidence is from generic AI automation agencies (thin margin, short retainer life, silent breakage) and productized-service founders (founder bottleneck), all self-reported. The 25% base rate (F-021) is therefore a blend of guesses and the stories are inferred from adjacent precedent, not shown for this peer set.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "E-220",
+    "F-021",
+    "G-011",
+    "G-012",
+    "G-016"
+   ],
+   "status": "open",
+   "contested_by": [],
+   "so_what": "The principal should not read the stories as base rates; the cheapest proof remains the firm's own pre-sale conversion (G-014).",
+   "driver": "capital_risk",
+   "extra": {
+    "story": "unspoken",
+    "pattern": "The thesis was never one anyone paid for",
+    "narrative": "Not a story; a limit on the exercise.",
+    "linked_ids": [
+     "F-021",
+     "G-011",
+     "G-012",
+     "G-016",
+     "G-014"
+    ],
+    "signals": [],
+    "persona_who_should_own_it": "valuation-precedent"
    }
   }
  ],
@@ -6214,7 +7003,7 @@
    "to": "adversary",
    "item": "Rival set to choose from: (1) the client's IT MSP via Pax8 MIP/Agent 365; (2) Microsoft Copilot Cowork or Claude Cowork used by the client's own EA; (3) Magic Agent $99/week; (4) INSIDEA-type managed AI ops retainer; (5) Boldly/BELAY adding agents to their EA plans.",
    "why": "Named rivals with why each is dangerous are in the competitor_map",
-   "status": "open",
+   "status": "answered",
    "persona": "market-competitive"
   },
   {
@@ -6414,7 +7203,7 @@
    "to": "adversary",
    "item": "Strongest case for O0 or O6 over the O5-led pilot (client EA builds it with Cowork; MSP bundles it).",
    "why": "Do-nothing and partner must be argued, not strawmanned.",
-   "status": "open",
+   "status": "answered",
    "persona": "options-tradeoffs"
   },
   {
@@ -6590,7 +7379,7 @@
    "to": "adversary",
    "item": "Strongest platform case against the idea: Claude for Small Business ships generic admin workflows free with free trainer-led workshops, Workspace Studio and Copilot Cowork do the same for Google and Microsoft shops, and observability is arriving natively",
    "why": "F-102, F-109",
-   "status": "open",
+   "status": "answered",
    "persona": "key-partner"
   },
   {
@@ -6632,6 +7421,46 @@
    "why": "Channel conflict with MSPs depends on platform program rules",
    "status": "open",
    "persona": "channel-partner"
+  },
+  {
+   "id": "H-044",
+   "phase": 5,
+   "from": "adversary",
+   "to": "pre-mortem",
+   "item": "Signals current evidence would not catch: (1) Pax8 8os/8bot GA and price in early 2027 and the first client QBR where the MSP pitches it; (2) bootcamp inquiries citing the free Claude SMB workshop; (3) a prospect's security questionnaire or insurance request; (4) Athena/BELAY/Boldly pages adding 'your assistant runs your agents'.",
+   "why": "F-129, F-131, F-133, F-135",
+   "status": "open",
+   "persona": "adversary"
+  },
+  {
+   "id": "H-045",
+   "phase": 5,
+   "from": "adversary",
+   "to": "financial",
+   "item": "Re-run manager capacity and package margins at F-059's 6-10 Reviewed / ~15 Managed agents per manager, and state the hours-per-agent threshold at which the Managed tier falls below 50% contribution.",
+   "why": "F-134, C-004",
+   "status": "open",
+   "persona": "adversary"
+  },
+  {
+   "id": "H-046",
+   "phase": 5,
+   "from": "adversary",
+   "to": "evidence-auditor",
+   "item": "Check citations in F-124 (cites E-001 for Pax8 MIP; should be E-207/E-010) and F-128 (cites E-003 for Claude Partner Network; should be E-209/E-185); likely temp-ID mapping errors from the channel-partner file at merge.",
+   "why": "Load-bearing claims point at unrelated evidence",
+   "status": "open",
+   "persona": "adversary"
+  },
+  {
+   "id": "H-047",
+   "phase": 5,
+   "from": "pre-mortem",
+   "to": "chair",
+   "item": "Add to pilot_design stop rules: (1) a month 6 and month 9 renewal check beyond the day-90 decision; (2) a founder-hours cap of 12 per week with a named hire or cap date; (3) a pause threshold on EA hours billed per pilot client; (4) a watchdog and error-ownership rule before client one.",
+   "why": "The three stories' stop rules are not all in the current pilot thresholds; the renewal leg of the milestone is untested by a day-90 decision.",
+   "status": "open",
+   "persona": "pre-mortem"
   }
  ],
  "gaps": [
@@ -7351,8 +8180,130 @@
    "raised_to_principal": true,
    "principal_could_supply": true,
    "persona": "channel-partner"
+  },
+  {
+   "id": "G-059",
+   "expected": "Pax8 8os / 8bot price per user or per agent, and confirmed GA date",
+   "why_expected": "Sets the MSP's price for the managed-agent line the firm would compete with",
+   "searched": [
+    "Pax8 8os 8bot launch date pricing",
+    "Pax8 Managed Intelligence Services pricing per agent"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "persona": "adversary"
+  },
+  {
+   "id": "G-060",
+   "expected": "Share of Hamilton Raye's current EA clients on Microsoft 365 with an outsourced IT provider, versus Google Workspace or Notion",
+   "why_expected": "Decides how much of the warm book the MSP consent gate (F-130) blocks",
+   "searched": [
+    "documents 01-04",
+    "ledger"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "A count of current EA clients by email platform (Microsoft 365 / Google) and whether each has an outside IT provider",
+   "persona": "adversary"
+  },
+  {
+   "id": "G-061",
+   "expected": "Hamilton Raye's current professional liability / cyber coverage and whether it responds to AI-agent errors; any SOC 2 or security documentation",
+   "why_expected": "Rivals lead with SOC 2 and insurance; generative-AI exclusions now filed (E-157)",
+   "searched": [
+    "documents 01-04",
+    "ledger E-160"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Policy declarations or a broker's written answer on AI-agent errors",
+   "persona": "adversary"
+  },
+  {
+   "id": "G-062",
+   "expected": "Rules of the Approved Claude SMB Trainer program: how to apply, and whether trainers may sell paid services to attendees",
+   "why_expected": "Decides whether the free-workshop rival can be turned into the firm's channel",
+   "searched": [
+    "Claude SMB Trainer program approved trainers apply workshops paid services"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "persona": "adversary"
+  },
+  {
+   "id": "G-063",
+   "expected": "Any 2026 announcement by BELAY, Boldly or Athena of assistants building or managing client AI agents",
+   "why_expected": "Would turn F-133 from Inferred to observed",
+   "searched": [
+    "BELAY OR Boldly OR Athena executive assistant AI agents launch 2026"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "persona": "adversary"
+  },
+  {
+   "id": "G-064",
+   "expected": "A published post-mortem or case of a VA/EA/assistant staffing firm that added managed AI agents and missed or met targets",
+   "why_expected": "Seat brief names staffing firms that pivoted to AI as a starting point",
+   "searched": [
+    "web search: virtual assistant staffing firm pivot to AI lessons failed new service line first clients",
+    "web search: AI automation agency shut down post-mortem retainer clients churned"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": false,
+   "persona": "pre-mortem"
+  },
+  {
+   "id": "G-065",
+   "expected": "The founder's own stated biggest fear at intake (T1)",
+   "why_expected": "Seat brief names it as a starting point; used to test whether the first number to turn bad is one the founder is watching",
+   "searched": [
+    "brief.md",
+    "documents 01-04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": true,
+   "persona": "pre-mortem"
   }
  ],
  "questions": [],
- "open_questions": []
+ "open_questions": [
+  {
+   "id": "Q-001",
+   "question": "Will the pilot's go decision at day 75-90 be taken before the month 5-6 window in which agency precedent says retainers churn, and what will the firm check at month 6 and 9 to confirm renewals?",
+   "why": "Story 1: the pilot's own decision date (about 2027-05-28) precedes the churn window (F-015), so current evidence would miss the renewal failure.",
+   "suggested_owner": "options-tradeoffs",
+   "raised_to_principal": false,
+   "persona": "pre-mortem"
+  },
+  {
+   "id": "Q-002",
+   "question": "Does the firm have a way to learn that an agent failed before the client does (heartbeat table, daily expected-run check) running before the first client is signed, and who reads it daily?",
+   "why": "Story 2: F-055 says native monitoring is weak; no ledger record shows the watchdog exists or has an owner.",
+   "suggested_owner": "technical-feasibility",
+   "raised_to_principal": true,
+   "persona": "pre-mortem"
+  },
+  {
+   "id": "Q-003",
+   "question": "What is the written founder-hours cap for the pilot and the date a builder or manager is hired or the pilot is capped, and who other than the founder can call the stop?",
+   "why": "Stories 2 and 3 share this cause; no stop condition owned by anyone but the founder is recorded (co-decider seat dropped).",
+   "suggested_owner": "management",
+   "raised_to_principal": true,
+   "persona": "pre-mortem"
+  },
+  {
+   "id": "Q-004",
+   "question": "Will the flat-rate EA plan be priced and live before any EA client is offered the agent add-on, and what EA-hours decline per client would pause that client's agents?",
+   "why": "Story 3: F-081 says cannibalization cannot be judged until the flat-rate plan is priced (G-001, G-022); nobody has set the pause threshold.",
+   "suggested_owner": "financial",
+   "raised_to_principal": true,
+   "persona": "pre-mortem"
+  }
+ ]
 }
