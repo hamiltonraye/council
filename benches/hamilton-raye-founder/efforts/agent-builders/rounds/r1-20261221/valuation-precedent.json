@@ -1,0 +1,952 @@
+{
+ "persona_id": "valuation-precedent",
+ "competence": "Moderate",
+ "competence_rationale": "Good public precedent for MSP economics and EA/VA offers; thin, self-reported data for AI agencies; no peer-set denominator; WebFetch blocked so all T3 read from search snippets.",
+ "evidence": [
+  {
+   "id": "valuation-precedent-E-1",
+   "claim": "Kaseya 2026 State of the MSP report (released 2026-04-14, survey of more than 1,000 MSPs): 48% of MSPs rank AI and automation as clients' top IT need for 2026; 13% currently generate meaningful revenue from AI and automation services. 'Meaningful' is not defined in the press material read.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.kaseya.com/press-release/ai-emerges-as-the-key-to-scaling-msp-operations-as-growth-gets-harder/ (search snippet; page fetch blocked by session network)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-2",
+   "claim": "ITPro independently reports the same Kaseya 2026 split (AI demand high, few MSPs monetizing it; 'significant monetization gap').",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.itpro.com/technology/artificial-intelligence/ai-demand-soars-as-traditional-deal-sizes-shrink-kaseya-reports (search snippet)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-3",
+   "claim": "Pax8 June 2025 report 'The Agentic Inflection Point' coined 'Managed Intelligence Provider' (MIP) as the successor to the MSP: MSPs orchestrate and govern agents for clients; proposes per-agent, per-action, per-workflow and per-outcome pricing, with per-agent priced against the human equivalent.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.pax8.com/en-us/news-post/pax8-introduces-the-era-of-managed-intelligence-in-its-2025-research-report-the-agentic-inflection-point/ (search snippet); corroborated by rcpmag.com 2025-07 and channele2e.com",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-4",
+   "claim": "Microsoft/Pax8 case: US MSP Sourcepass moved from managing Microsoft licences to building and delivering AI agents for SMB clients under the MIP model; no client counts, prices or revenue published.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "Pax8 blog https://www.pax8.com/blog/smb-ai-transformation-with-microsoft-managed-intelligence/ (search snippet)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-5",
+   "claim": "Vendor blog (May 2026): agent platforms price wholesale around $75-150 per deployed agent per month; suggests MSPs resell at $250-500 per agent per month. RingLogix: white-label AI voice agent resold at $75-150/month at 70%+ margin.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://vida.io/blog/ai-for-msps ; https://www.ringlogix.com/blog/ai-voice-pricing-for-msps-whats-actually-working (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-6",
+   "claim": "ConnectWise Service Leadership: average managed-services gross margin among IT solution providers 46.2% in Q2 2024; best-in-class services gross margin 48.7%; ChannelPro: best-in-class MSPs ~50% gross margin on managed services.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.connectwise.com/company/press/releases/2024-08-06-service-leadership-q2-data-report ; https://www.connectwise.com/blog/metrics-for-value-creation ; channelpronetwork.com (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-7",
+   "claim": "Service Leadership Index: best-in-class IT solution providers above 19% adjusted EBITDA for a sixth consecutive year in 2025; Q1-2023 data: median adjusted EBITDA 8.4%, top-quartile cutoff 18.1%, bottom quartile -2.2%.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://itbrief.com.au/story/it-solution-providers-post-record-margins-valuations ; https://www.connectwise.com/company/press/releases/service-leadership-index-q4-data (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-8",
+   "claim": "MSP M&A advisors (2026): balanced MSP (about 50% MRR) 6-8x EBITDA; high-MRR MSP (70%+) 9-12x; books around 40% MRR repriced toward staffing multiples; time-and-materials and staff-augmentation revenue underwrites 2-4 turns below MRR-heavy books. Smallest MSPs (under $1-2M revenue) 3-4x (Aventis).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.ctacquisitions.com/guides/msp-ma-multiples-2026/ ; aventis-advisors.com (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-9",
+   "claim": "Staffing company multiples: typical 4.0-7.0x adjusted EBITDA (Adastra, typical 5.25x); clerical/light industrial 4-6x; commodity staffing 0.3-0.6x revenue (CT Acquisitions 2026).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.adastraequity.com/ebitda-multiples/staffing-company ; https://ctacquisitions.com/sell-your-business/staffing/ (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-10",
+   "claim": "MSP recurring-revenue share remains uneven: ScalePad survey has 46% of MSPs with recurring revenue at 25% or less of the business; Datto found 44% with more than 50% recurring. The break-fix to managed shift is still incomplete decades after it began (TechTarget 2015: many MSPs still derive part of revenue from break/fix).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.scalepad.com/2026-msp-trends-report/financial-performance ; https://www.itpro.com/business-operations/managed-service-provider-msp/365496/recurring-services-key-to-msp-success-datto ; https://searchitchannel.techtarget.com/definition/break-fix-model (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-11",
+   "claim": "BELAY press release (Aug 2025) positions 'AI-augmented human support': assistants apply or override AI outputs. BELAY's own comparison page (updated 2026-08-19) says BELAY is not an AI assistant platform and every BELAY assistant is a person.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.newswire.com/news/belay-champions-the-power-of-ai-augmented-human-support-in-a-changing-workforce ; https://competitors.belaysolutions.com/competitor/ai-assistant/ (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-12",
+   "claim": "Athena (EA firm): full-time dedicated EA $3,000/month on 12-month commitment (own pricing page), about $3,600/month on shorter terms (PricingSaaS, Wing comparison); builds internal AI apps as an 'assistant to our assistants' (pre-drafted emails, suggested delegations); EAs get enterprise ChatGPT licences.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.athena.com/pricing ; https://pricingsaas.com/companies/athena ; https://wingassistant.com/wing-vs-athena/ (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-13",
+   "claim": "Wing Assistant (founded 2018, Berkeley) describes itself as an AI-enhanced managed service in which human VAs use AI tools to hold prices down.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://clutch.co/profile/wing-assistant (search snippet)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-14",
+   "claim": "AgentSync (Australia) launched 2026-05-13 a service placing AI-trained executive assistants with founders and CEOs; claims up to $70,000 saving vs a local EA (own estimate).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://cfotech.com.au/story/agentsync-launches-ai-trained-eas-for-australian-founders (search snippet)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-15",
+   "claim": "Moneypenny (human receptionist / answering firm) launched an AI receptionist voice agent (reported Oct 2025) that escalates to human receptionists; sells human, AI and hybrid plans month to month, from about $99/month (undated homepage banner).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://moneypenny.com/us/resources/blog/moneypenny-ai-receptionist-fully-launched-and-ready-to-transform-your-business/ ; https://metroatlantaceo.com/news/2025/10/moneypenny-launches-ai-voice-agent (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-16",
+   "claim": "Self-reported AI agency shutdown (growwstacks; also a YouTube video summarized by recapio attributed to Arseny Shatokhin): best month $80K revenue but under 30% kept as profit after contractors and costs; needed 3 full-time developers and constant client hand-holding; custom work per client did not scale; founder pivoted to outcome-based automation systems.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://growwstacks.com/blog/why-im-shutting-down-my-80k-month-ai-agency/ ; https://recapio.com/digest/ai-agency-is-a-trap-i-m-shutting-it-down-by-arseny-shatokhin (search snippets; figures unverified)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-17",
+   "claim": "AI automation agency operators report short client lives on retainers: one operator says average client stayed about 5-6 months, 'after that you're maintaining, and nobody pays $5k/mo for maintenance'; another says well-built automations become invisible and clients then question the monthly fee.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.growth-rocket.com/blog/the-agency-client-relationship-in-the-ai-era/ ; https://www.mindstudio.ai/blog/ai-agency-pricing-retainers-mistakes/ (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-18",
+   "claim": "Medium essay (2026-07-02) 'AI Automation Agencies Charge $5K a Client. Few Get Five.': five $5K retainers model to about $22K/month profit, but reaching five clients is 'the entire job'; those who get there are almost always the ones who can sell; advises one narrow niche with a measurable outcome.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://medium.com/@automation.labs/ai-automation-agencies-charge-5k-a-client-few-get-five-f0e9ad0b5dde (search snippet; no denominator)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-19",
+   "claim": "Morningside AI (founded 2022 by Liam Ottley, sold chatbots/agents to SMBs) shifted weight toward education (AAA Accelerator teaching others to start AI agencies); a 2024 profile says the agency was folded into a content-and-education brand. Sources conflict on current structure.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://automationatlas.io/creators/liam-ottley/ ; https://www.skool.com/learn-ai/new-video-ai-is-replacing-ai-agencies-now-what (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-20",
+   "claim": "First Page Sage retention study, 418 US marketing agencies, about 19,700 client relationships: agencies with 1-10 employees average 88.4% monthly client retention and 8.6-month average client lifetime.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/ (search snippet)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-21",
+   "claim": "Focus Digital agency churn report (revised Oct 2026): retainer-based agencies 2.47% monthly churn, 25.9% annual churn, 40.4-month average client life; project-based agencies 56.4% annual churn. Earlier version had 1.6% monthly / 18% annual / 56 months.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://focus-digital.co/average-marketing-agency-churn/ (search snippet)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-22",
+   "claim": "Predictable Profits 2025 benchmark of 300+ seven- and eight-figure agencies: annual client retention 92% (eight-figure) and 78% (seven-figure); retainer agencies 80%+ vs project agencies around 40% (as reproduced by Swydo).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://predictableprofits.com/2025-agency-growth-benchmark-key-metrics-from-300-7-8-figure-agencies/ ; https://swydo.com/blog/client-churn-kpis/ (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-23",
+   "claim": "Designjoy: one-person productized design subscription launched 2017; price rose $449 (2017) to $1,999/month (2020) to $4,995-5,995/month (2026); founder-reported revenue $120K-130K/month (Starter Story, unverified).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://designjoy.co/ ; https://starterstory.com/stories/design-joy-breakdown ; onepage-research.sliplane.app/products/designjoy (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-24",
+   "claim": "Managed RevOps / CRM-admin retainers published: InsideA from $2,000/month (3-month minimum, 30-day off-ramp) and $4,500/month managed ops; Bluleadz $3,000/month; RevPartners from $9,850/month (~40 hours); Elefante RevOps 6-month minimum; hour packages $3,200 (32 h) and $5,299 (56 h).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://insidea.com/revops/managed-revops ; https://www.bluleadz.com/hubspot-management-services/revops ; https://www.tripledart.com/blog/best-revops-agencies ; https://www.g2.com/products/elefante-revops/pricing (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-25",
+   "claim": "Zirtual (US VA firm) paused all operations 2015-08-10 after switching its assistants from contractors to W-2 employees in early 2015, which founder says raised burn to about $400K/month; also blamed a cash forecast that missed three-payroll months; assets bought by Startups.co.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://fortune.com/2015/08/12/zirtual-maren-kate-donovan/ ; https://thehustle.co/maren-kate-donovan-zirtual ; https://techcrunch.com/2015/08/10/zirtual-pause/amp/ (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-26",
+   "claim": "Earlier human-in-the-loop AI assistant ventures ended as tuck-in acquisitions: x.ai ('Amy Ingram' scheduling) acquired by Bizzabo June 2021; Clara Labs acquired by TopFunnel August 2019.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.cbinsights.com/company/xai-bizzabo/ ; https://www.cbinsights.com/compare/clara-labs-vs-xai-bizzabo (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-27",
+   "claim": "MIT NANDA 'The GenAI Divide' (Aug 2025; 150 interviews, 350-employee survey, 300 public deployments): about 5% of enterprise GenAI pilots show rapid revenue impact; tools bought from or built with external partners succeed about two-thirds of the time vs about one-third for internal builds.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/ ; https://www.computing.co.uk/news/2025/ai/mit-report-95pc-corporate-generative-ai-pilots-fail (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-28",
+   "claim": "Gartner (2025-06-25) predicts over 40% of agentic AI projects will be canceled by end of 2027 due to costs, unclear value or weak risk controls; estimates only about 130 of thousands of 'agentic' vendors are real.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027 (search snippet)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-29",
+   "claim": "US Census BTOS: AI use by US businesses in any business function 17-20% between Dec 2025 and May 2026 (19.8% at 2026-05-03); adoption rose among firms with 20+ employees but not significantly among smaller firms.",
+   "source_tier": "T2",
+   "reliability": "A",
+   "locator": "https://census.gov/library/stories/2026/05/ai-use-businesses.html (search snippet)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-30",
+   "claim": "Goldman Sachs 10,000 Small Businesses survey (Jan-Feb 2026, n=1,256): 73% say they would benefit from more training and resources to implement AI; 14% fully integrating AI into core operations. Pax8 (Mar 2026, vendor): 84% of US small-business leaders would trust an outside technology advisor to implement AI.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.goldmansachs.com/community-impact/10000-small-businesses-voices/insights/ai-presents-a-major-opportunity-for-small-businesses ; https://www.pax8.com/en-us/news-post/new-pax8-research-reveals-small-businesses-are-adopting-ai-faster-than-theyre-building-strategies-to-manage-it/ (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-31",
+   "claim": "PDMA 2012 Comparative Performance Assessment (453 business units, 24 countries): 61% of launched products succeeded commercially (North America 67.5%). Cooper NewProd (~200 cases): 59.4% of developed products successful, 18.7% commercial failures, 21.9% killed pre-launch. Products only; no service-launch rate found.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://community.pdma.org/knowledgehub/bok/tools-and-metrics/best-vs-the-rest ; https://www.emerald.com/insight/content/doi/10.1108/EUM0000000004906/full/html (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-32",
+   "claim": "GTIA 2026 (UK and Ireland channel): 35% of IT providers get 11-25% of revenue from AI-related services; 7% get more than half. North America: 37% expect AI services to be their biggest growth category over two years.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://itbrief.co.uk/story/ai-services-set-to-drive-uk-ireland-channel-growth ; https://www.itpro.com/uk/business/business-strategy/ai-emerging-as-top-growth-driver-for-uk-and-i-channel-partners (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-33",
+   "claim": "Venture money in the category goes to AI-enabled services roll-ups and large builders, not small agencies: General Catalyst AI roll-up strategy (~$1.5B reported), Titan managed IT $74M (acquired RFA, 400+ clients); Distyl AI $175M at $1.8B (Sep 2025). Tribe AI bootstrapped 2019-2024 before a $3.25M raise (TechCrunch, Jul 2024). TechCrunch (Sep 2025): AI-services margin gains may not appear if firms keep staff to fix AI output.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.generalcatalyst.com/stories/our-investment-in-titan ; https://news.crunchbase.com/ai/distyl-raises-valuation-175m-seriesb/ ; https://techcrunch.com/2024/07/17/tribe-ai-raised-venture-capital-to-keep-up-with-demand-after-six-years-of-bootstrapping ; https://techcrunch.com/2025/09/28/the-ai-services-transformation-may-be-harder-than-vcs-think/ (search snippets)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-34",
+   "claim": "Principal's draft retainer research (doc 01): proposed tiers $2,500/$4,500/$6,500 a month on 3- or 6-month terms; maintenance-only $500-1,000/month; cites published comparables incl. Alpenglow AI $250/month per system maintenance and MondayAgents $2,499/month; margin unknown because hours per credit and builder cost are open.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/01-post-bootcamp-retainer.md",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "valuation-precedent-E-35",
+   "claim": "Modeled: probability that at least 2 of 3 clients renew past a 6-month first term, under two retention benchmarks. Small-agency benchmark (88.4% monthly retention, E-20): 6-month survival 0.884^6 = 0.477; P(>=2 of 3) = 3p^2(1-p)+p^3 = 0.47. Retainer-agency benchmark (25.9% annual churn, E-21): 6-month survival = 0.741^0.5 = 0.861; P(>=2 of 3) = 0.95. Midpoint about 0.70.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "calc, see calc field",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "valuation-precedent",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Inputs E-20 (monthly retention 0.884), E-21 (annual churn 0.259). p6a=0.884^6=0.477; p6b=(1-0.259)^(6/12)=0.861. P(>=2 of 3)=3p^2(1-p)+p^3 -> 0.47 and 0.95. Assumes independence across clients, a 6-month first term, and that marketing-agency retention transfers to admin/agent retainers (it may not: AI agency anecdotes in E-17 point lower)."
+  }
+ ],
+ "findings": [
+  {
+   "id": "valuation-precedent-F-1",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "The firms whose business model is closest to 'build then manage' (IT MSPs) have mostly not monetized managed AI yet: 48% of MSPs say AI/automation is clients' top need for 2026, but only 13% generate meaningful revenue from it (Kaseya, n>1,000, Apr 2026). Pax8 named the 'Managed Intelligence Provider' model in June 2025; the one public MSP case (Sourcepass) publishes no client counts or prices.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-1",
+    "valuation-precedent-E-2",
+    "valuation-precedent-E-3",
+    "valuation-precedent-E-4"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Demand is stated widely but converting it to paid managed-agent revenue is the hard step even for firms that already sell managed services; the milestone tests exactly this step, so the founder's warm EA client base is the main edge over the MSP precedent.",
+   "driver": "problem_demand",
+   "extra": {
+    "precedent": "IT MSPs adding AI/agent services (Kaseya 2026; Pax8 MIP)",
+    "metric": "share generating meaningful AI/automation revenue",
+    "multiple_or_rate": "13% of >1,000 MSPs",
+    "date": "2026-04-14",
+    "still_applies": "partly: same model and period; buyer differs (IT buyer vs CEO/COO buying admin outcomes)",
+    "buyer_type": "SMB and mid-market IT buyers"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-2",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "The break-fix to managed-services shift is the strongest precedent that recurring 'manage' revenue makes a services firm more valuable: MSP books at 70%+ recurring revenue are quoted at 9-12x EBITDA vs 6-8x at about 50% and staffing-like multiples (4-7x) for time-and-materials books. But the shift took MSPs well over a decade and remains incomplete (roughly half of MSPs still have 25% or less recurring revenue).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-8",
+    "valuation-precedent-E-9",
+    "valuation-precedent-E-10"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The end state the founder describes (less hours-bound, more valuable) has real precedent in valuation terms, but only once managed revenue dominates the book; a small managed line beside an hourly EA business will be valued like the EA business.",
+   "driver": "capital_risk",
+   "extra": {
+    "precedent": "Break-fix to MSP transition; 2026 MSP vs staffing M&A multiples",
+    "metric": "EV/EBITDA by recurring-revenue share",
+    "multiple_or_rate": "9-12x (70%+ MRR) vs 6-8x (50%) vs 4-7x staffing",
+    "date": "2026",
+    "still_applies": "partly: advisor-quoted ranges, not audited deals; small firms under $2M revenue trade at 3-4x regardless",
+    "buyer_type": "PE-backed MSP platforms; strategic acquirers"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-3",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "Precedent caps the margin clause in the assumed milestone: managed-services gross margin averaged 46% in Q2 2024 and best-in-class runs about 48-50% (ConnectWise Service Leadership); median MSP adjusted EBITDA was 8.4% with top quartile above 18-19%. A self-reported AI agency at $80K/month kept under 30% as profit.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-6",
+    "valuation-precedent-E-7",
+    "valuation-precedent-E-16"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "A 50% contribution margin on the managed portion would put Hamilton Raye at or above best-in-class MSPs in its first year; feasible only if the managed work is light (monitoring, templated fixes) and priced on value, so the margin clause should be measured on the managed fee alone and its cost basis stated.",
+   "driver": "economics",
+   "extra": {
+    "precedent": "ConnectWise Service Leadership Index; AI agency shutdown self-report",
+    "metric": "managed-services gross margin; EBITDA",
+    "multiple_or_rate": "46.2% average, ~50% best-in-class; EBITDA median 8.4%, top quartile 18.1%",
+    "date": "2023-2025",
+    "still_applies": "partly: IT services cost structure differs from admin agent management; agent tooling could lift margins (vendor resale claims 70%+, E-5)",
+    "buyer_type": "n/a",
+    "peer_benchmarks": [
+     {
+      "metric": "managed-services gross margin",
+      "peer_median": "46%",
+      "peer_top_quartile": "48-50%",
+      "source_ids": [
+       "valuation-precedent-E-6"
+      ]
+     },
+     {
+      "metric": "adjusted EBITDA (IT solution providers)",
+      "peer_median": "8.4%",
+      "peer_top_quartile": "18.1-19%+",
+      "source_ids": [
+       "valuation-precedent-E-7"
+      ]
+     },
+     {
+      "metric": "annual client retention, retainer agencies",
+      "peer_median": "74% (25.9% churn)",
+      "peer_top_quartile": "78-92% (7-8 figure agencies)",
+      "source_ids": [
+       "valuation-precedent-E-21",
+       "valuation-precedent-E-22"
+      ]
+     },
+     {
+      "metric": "small-agency (1-10 staff) average client life",
+      "peer_median": "8.6 months",
+      "peer_top_quartile": null,
+      "source_ids": [
+       "valuation-precedent-E-20"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "valuation-precedent-F-4",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "The large EA/VA firms answered AI by making their human assistants AI-augmented, not by selling agent management: BELAY says every assistant is a person (Aug 2026); Athena prices a human EA at $3,000-3,600/month and builds AI tools for its assistants; Wing calls itself an AI-enhanced managed service; AgentSync (Australia, May 2026) places AI-trained EAs. No EA or VA firm was found selling 'we build and run your agents' as a priced line.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-11",
+    "valuation-precedent-E-12",
+    "valuation-precedent-E-13",
+    "valuation-precedent-E-14"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Option 4 (EA who manages agents, flat monthly) has direct precedent in the EA category and a known price anchor; option 3 (pure managed agents) has none in EA, which is both the white space and the warning that the category leaders chose not to sell it.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "precedent": "BELAY, Athena, Wing Assistant, AgentSync",
+    "metric": "offer design and price",
+    "multiple_or_rate": "Athena $3,000-3,600/month per full-time EA",
+    "date": "2025-2026",
+    "still_applies": "yes",
+    "buyer_type": "founders, executives, SMB owners"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-5",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "AI automation agencies of 2023-2026 show three recurring failure modes in public post-mortems: thin margins from custom per-client work (under 30% profit at $80K/month, three developers), short retainer lives once the build is done (one operator: average client 5-6 months; 'nobody pays $5k/mo for maintenance'; invisible automations prompt fee scrutiny), and clients doing it themselves as tools improve (Morningside AI's shift toward education; 'few get five' clients).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-16",
+    "valuation-precedent-E-17",
+    "valuation-precedent-E-18",
+    "valuation-precedent-E-19"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The 'manage' fee is the part precedent says churns first; the offer has to make the ongoing value visible (reports, owned outcomes, a named human) or it will look like maintenance and be cancelled around month 5-6, which sits right inside the 12-month renewal test.",
+   "driver": "economics",
+   "extra": {
+    "precedent": "AI automation agency shutdowns and pivots (growwstacks/Shatokhin, Morningside AI, operator essays)",
+    "metric": "profit margin; client life",
+    "multiple_or_rate": "<30% profit; 5-6 month average client (self-reported)",
+    "date": "2025-2026",
+    "still_applies": "yes, with caveat that all are self-reports, several from course sellers",
+    "buyer_type": "SMBs"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-6",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "Retainer precedents that did work share a productized, flat-fee, cancel-anytime or short-minimum shape with published prices: Designjoy (solo, $449 to $4,995-5,995/month over nine years), managed RevOps/CRM admin ($2,000-9,850/month, 3-6 month minimums), MSP per-agent resale ($250-500/agent/month on $75-150 wholesale), Moneypenny human/AI/hybrid receptionist plans month to month. The principal's draft tiers ($2,500-6,500/month; maintenance $500-1,000) sit inside these bands.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-5",
+    "valuation-precedent-E-15",
+    "valuation-precedent-E-23",
+    "valuation-precedent-E-24",
+    "valuation-precedent-E-34"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Pricing anchors exist for each component (build retainer, per-agent management, hybrid human+AI); the draft tiers are market-consistent, so the open question is cost to serve, not price level.",
+   "driver": "economics",
+   "extra": {
+    "precedent": "Designjoy; InsideA/Bluleadz/RevPartners; MSP agent resale; Moneypenny",
+    "metric": "monthly price",
+    "multiple_or_rate": "$250-500 per agent; $2,000-9,850 managed ops; $4,995-5,995 unlimited productized",
+    "date": "2026",
+    "still_applies": "yes",
+    "buyer_type": "SMB and mid-market"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-7",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "Zirtual (2015) is the cautionary precedent for an EA/VA firm changing how it operates: switching assistants from contractors to W-2 raised burn to about $400K/month and the firm paused overnight. The earlier 'AI + human assistant' wave (x.ai, Clara Labs) ended in small acquisitions rather than standalone scale.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "valuation-precedent-E-25",
+    "valuation-precedent-E-26"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Re-tooling the EA team into agent managers should be staged against signed revenue, not ahead of it; and 'AI assistant with humans behind it' has been tried as a venture and did not stand alone, which favours keeping it as a line inside a profitable services firm.",
+   "driver": "capital_risk",
+   "extra": {
+    "precedent": "Zirtual 2015; x.ai (Bizzabo 2021); Clara Labs (TopFunnel 2019)",
+    "metric": "outcome",
+    "multiple_or_rate": "shutdown; tuck-in acquisitions",
+    "date": "2015-2021",
+    "still_applies": "partly: pre-LLM; cost-structure lesson still holds",
+    "buyer_type": "strategic acquirers (event software, recruiting software)"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-8",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "Delivery-risk precedent favours an outside builder but not unconditionally: MIT NANDA (2025) found externally sourced or partnered AI tools succeed about two-thirds of the time vs one-third for internal builds; Gartner expects over 40% of agentic AI projects to be cancelled by end-2027.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-27",
+    "valuation-precedent-E-28"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "There is a real argument for buyers to hire a builder-manager rather than build in-house, but about one in three partnered deployments still fail, so the pilot should expect at least one of three clients to stall on value and design the renewal test around a measured outcome.",
+   "driver": "problem_demand",
+   "extra": {
+    "precedent": "MIT NANDA GenAI Divide; Gartner agentic forecast",
+    "metric": "deployment success",
+    "multiple_or_rate": "~67% partnered vs ~33% internal; >40% agentic cancelled by 2027 (forecast)",
+    "date": "2025",
+    "still_applies": "partly: enterprise samples, not 10-500 person firms",
+    "buyer_type": "enterprises"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-9",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "Timing precedent: US business AI use sat at 17-20% (Census BTOS, Dec 2025-May 2026), rising among firms with 20+ employees but flat among smaller ones; 73% of small businesses say they need help to implement AI while 14% have it in core operations (Goldman Sachs, n=1,256).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-29",
+    "valuation-precedent-E-30"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The window is open and early, and it is opening fastest in the 20+ employee band the brief names as the buyer; firms under 20 staff are a slower market for a managed retainer.",
+   "driver": "market_timing",
+   "extra": {
+    "precedent": "Census BTOS; Goldman Sachs 10KSB",
+    "metric": "AI adoption share",
+    "multiple_or_rate": "19.8% of US firms (2026-05-03)",
+    "date": "2026",
+    "still_applies": "yes",
+    "buyer_type": "US businesses"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-10",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "Funding precedent: venture capital in this category flows to AI-enabled services roll-ups (General Catalyst, Titan $74M) and large enterprise builders (Distyl $175M), not to small agent agencies; Tribe AI bootstrapped five years before a $3.25M raise. The milestone is not one a funder would recognise or needs to; it is an operating milestone for a bootstrapped firm.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-E-33"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Capital risk is about the founder's time and the EA business's cash, not about a raise; the relevant 'buyer' precedent is that roll-up acquirers pay for recurring managed books, which links back to F2.",
+   "driver": "capital_risk",
+   "extra": {
+    "precedent": "General Catalyst roll-ups; Distyl; Tribe AI",
+    "metric": "round size",
+    "multiple_or_rate": "$3.25M (Tribe, after 5 yrs bootstrapped) to $175M (Distyl)",
+    "date": "2024-2025",
+    "still_applies": "yes",
+    "buyer_type": "VC roll-up platforms"
+   }
+  },
+  {
+   "id": "valuation-precedent-F-11",
+   "persona": "valuation-precedent",
+   "phase": 2,
+   "statement": "Reference-class ladder and base rate: no published rate exists for the named peer set (n effectively 0) or for AI automation agencies; the narrowest rung with n >= 30 that measures part of the milestone is small-agency client retention (n=418). Blended with an inferred 45-55% chance that an established firm with a warm client base signs 3 paying clients for a new offer in 6 months, and a 0.6-0.75 chance of meeting a 50% managed-portion margin, the proposed base rate is 25% (range 15-40%), basis blended, leaning down on the retention rung and up on the acquisition guess.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "valuation-precedent-E-1",
+    "valuation-precedent-E-20",
+    "valuation-precedent-E-21",
+    "valuation-precedent-E-31",
+    "valuation-precedent-E-35",
+    "valuation-precedent-E-6"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The chair should treat 25% as a soft blended anchor and widen the band; the single best way to firm it up is T1: Hamilton Raye's own conversion of bootcamp or EA clients into paid follow-on builds.",
+   "driver": "problem_demand",
+   "extra": {
+    "precedent": "see ladder",
+    "metric": "P(3 paying clients in 6 months AND >=2 renew by 12 months AND >=50% managed margin)",
+    "multiple_or_rate": "0.25 blended",
+    "date": "2026-12-21",
+    "still_applies": "partly",
+    "buyer_type": "n/a",
+    "reference_class_ladder": [
+     {
+      "rung": 0,
+      "reference_class": "New products launched by established firms (any industry, products not services)",
+      "rate": 0.61,
+      "n": 453,
+      "period": "PDMA 2012 survey; Cooper NewProd 1980s (n~200, 59.4%)",
+      "outcome_measured": "launched product judged a commercial success by its own firm",
+      "source_ids": [
+       "valuation-precedent-E-31"
+      ],
+      "use": "context",
+      "why": "Not services, not this decade, self-defined success; shows established firms' new offers succeed more often than the '90% fail' folklore, nothing more"
+     },
+     {
+      "rung": 1,
+      "reference_class": "IT managed service providers (the closest operating model) trying to monetize AI and automation services, 2025-2026",
+      "rate": 0.13,
+      "n": 1000,
+      "period": "survey released 2026-04-14",
+      "outcome_measured": "generating 'meaningful revenue' from AI/automation services (undefined; stricter than 3 clients)",
+      "source_ids": [
+       "valuation-precedent-E-1",
+       "valuation-precedent-E-2"
+      ],
+      "use": "context",
+      "why": "Right model, right period, n >= 1,000, but outcome is stricter and undefined, and the denominator includes MSPs not trying; leans down. UK/Ireland GTIA data (35% earn 11-25% of revenue from AI services) points the other way (E-32)"
+     },
+     {
+      "rung": 2,
+      "reference_class": "Small US marketing agencies (1-10 staff) keeping a client: monthly retention 88.4%, 8.6-month average life",
+      "rate": 0.47,
+      "n": 418,
+      "period": "First Page Sage study, undated recent",
+      "outcome_measured": "converted to P(>=2 of 3 clients renew past a 6-month term) via calc E-35",
+      "source_ids": [
+       "valuation-precedent-E-20",
+       "valuation-precedent-E-35"
+      ],
+      "use": "base_rate",
+      "why": "Measures the renewal half of the milestone for small service firms on retainers; n=418 agencies; includes project clients so leans down; pairs with retainer-only data (E-21, 0.95) to give a range"
+     },
+     {
+      "rung": 3,
+      "reference_class": "AI automation agencies 2023-2026 reaching 3-5 retained clients",
+      "rate": null,
+      "n": null,
+      "period": "2023-2026",
+      "outcome_measured": "none published; only self-reports (E-16, E-17, E-18)",
+      "source_ids": [
+       "valuation-precedent-E-16",
+       "valuation-precedent-E-17",
+       "valuation-precedent-E-18"
+      ],
+      "use": "rejected",
+      "why": "No denominator exists; anecdotes are survivor- and course-seller-biased in both directions"
+     },
+     {
+      "rung": 4,
+      "reference_class": "Named peer set: bootstrapped US EA/VA/ops firms under $10M launching a build-then-manage agent retainer, 2023-2026",
+      "rate": null,
+      "n": 0,
+      "period": "2023-2026",
+      "outcome_measured": "3 paying clients in 6 months, 2 renewing by 12",
+      "source_ids": [
+       "valuation-precedent-E-11",
+       "valuation-precedent-E-12",
+       "valuation-precedent-E-13",
+       "valuation-precedent-E-14"
+      ],
+      "use": "rejected",
+      "why": "No firm in the peer set found selling managed agents as a line; the large EA/VA firms chose AI-augmented human assistants instead. n effectively 0"
+     }
+    ],
+    "recommended_rung": 2,
+    "leans": "down on retention (rung 2 includes project clients and AI-agency anecdotes point lower), up on acquisition (warm EA base is better than the cold MSP denominator in rung 1)"
+   }
+  }
+ ],
+ "gaps": [
+  {
+   "id": "valuation-precedent-G-1",
+   "expected": "A published denominator for AI automation agencies (2023-2026) reaching 3-5 retained clients or surviving 12 months",
+   "why_expected": "Category is large and heavily discussed; course sellers and directories claim thousands of agencies",
+   "searched": [
+    "web search: AI agency surveys, shutdown post-mortems, 'few get five'",
+    "Digital Applied 250-agency survey (marketing agencies, not AI agencies)"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "valuation-precedent-G-2",
+   "expected": "Any EA/VA/assistant firm publicly selling a 'we build and manage your AI agents' line with price and client counts",
+   "why_expected": "Brief asks who else does this; BELAY, Athena, Wing, Boldly, Prialto, Time etc are obvious candidates",
+   "searched": [
+    "web search: BELAY, Athena, Wing, Boldly, Prialto, Time etc, AgentSync, 'agent manager' EA firm"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "valuation-precedent-G-3",
+   "expected": "Full Kaseya 2026 State of the MSP and ChannelInsider 'AIMSP' articles (definition of 'meaningful revenue', any pricing)",
+   "why_expected": "Load-bearing for F1",
+   "searched": [
+    "WebFetch kaseya.com and channelinsider.com: blocked by session network (host not resolvable)"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "valuation-precedent-G-4",
+   "expected": "Hamilton Raye's own conversion history: how many bootcamp or EA clients bought a follow-on skill build or retainer, within what time, and how many renewed",
+   "why_expected": "This is the narrowest and best reference class for the milestone (T1)",
+   "searched": [
+    "documents 01-04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Count of bootcamp/EA clients offered a paid build or retainer since mid-2026, how many bought, how many renewed"
+  },
+  {
+   "id": "valuation-precedent-G-5",
+   "expected": "Rate at which established small service firms' new service lines reach first paying customers (service-launch base rate)",
+   "why_expected": "Would be the rung between PDMA product data and the peer set",
+   "searched": [
+    "Hinge Research High Growth Study",
+    "PDMA / Cooper"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "valuation-precedent-H-1",
+   "phase": 2,
+   "from": "valuation-precedent",
+   "to": "financial",
+   "item": "Peer margin and retention benchmarks (F3 peer_benchmarks) and component price anchors (F6): per-agent $250-500, managed ops $2,000-9,850, hybrid EA $3,000-3,600",
+   "why": "Unit economics and pricing architecture should be scored against these; the 50% margin clause is at best-in-class MSP level",
+   "status": "open"
+  },
+  {
+   "id": "valuation-precedent-H-2",
+   "phase": 2,
+   "from": "valuation-precedent",
+   "to": "market-competitive",
+   "item": "Named precedents for the competitor map: BELAY, Athena, Wing, AgentSync, Moneypenny, Sourcepass (Pax8 MIP), InsideA, RevPartners, Designjoy, Morningside AI",
+   "why": "Seat brief asks for 5-10 build-and-manage firms incl. failures; these are sourced in this file",
+   "status": "open"
+  },
+  {
+   "id": "valuation-precedent-H-3",
+   "phase": 2,
+   "from": "valuation-precedent",
+   "to": "options-tradeoffs",
+   "item": "Base rate per option: hybrid EA+agents (option 4) has direct EA-category precedent; pure managed agents (option 3) has none in EA and weak MSP monetization (13%); productized flat retainers have the best retention precedent",
+   "why": "Options should carry their own precedent strength",
+   "status": "open"
+  },
+  {
+   "id": "valuation-precedent-H-4",
+   "phase": 2,
+   "from": "valuation-precedent",
+   "to": "evidence-auditor",
+   "item": "Verify Kaseya 13%/48% (n, definition), First Page Sage 88.4%/8.6 months, Focus Digital revised churn, and the self-reported $80K/<30% agency figures; all read from search snippets because WebFetch was blocked",
+   "why": "These carry F1, F3, F5 and the base-rate calc",
+   "status": "open"
+  },
+  {
+   "id": "valuation-precedent-H-5",
+   "phase": 2,
+   "from": "valuation-precedent",
+   "to": "chair",
+   "item": "Proposed base rate 25% blended (range 15-40%); consider splitting the milestone so the margin clause is reported separately, and request the principal's own conversion data (G-4) at Tier 0-1",
+   "why": "Scoring step 1; the blend rests on Inferred inputs",
+   "status": "open"
+  }
+ ],
+ "conflicts": [],
+ "base_rate_proposal": {
+  "rate": 25,
+  "range": [
+   15,
+   40
+  ],
+  "basis": "blended",
+  "reference_class": "Small US service firms on monthly retainers (rung 2, n=418 agencies) for renewal, blended with inferred acquisition and margin odds for an established EA firm launching a managed AI-agent line",
+  "n": 418,
+  "period": "2025-2026",
+  "outcome_measured": "3 paying clients within 6 months, at least 2 renewing past first term within 12 months, managed-portion contribution margin >= 50%",
+  "calc": "P = P(3 signed in 6 mo) x P(>=2 of 3 renew) x P(margin >= 50%) = 0.50 x 0.70 x 0.70 = 0.245 -> 25%. Inputs: acquisition 0.45-0.55 inferred (no published rate; above MSP 13% 'meaningful revenue' (E-1) because 3 clients is a lower bar and the firm has a warm base, below PDMA 61% (E-31) because services/new category); renewal 0.47-0.95 from E-35 midpoint 0.70; margin 0.6-0.75 inferred from E-6 (best-in-class managed GM ~50%) and E-5 (vendor claims 70%+ on resold agents). Low end 0.45x0.47x0.6=0.13; high end 0.55x0.95x0.75=0.39.",
+  "leans": "neutral overall: down on retention rung (includes project clients; AI-agency anecdotes lower), up on acquisition (warm client base)",
+  "without_margin_clause": "about 35% (0.50 x 0.70)",
+  "alternative_if_blend_rejected": "neutral prior 50% with +5 band per skills/scoring, since no rung measures the whole milestone",
+  "ladder_finding": "valuation-precedent-F-11",
+  "source_ids": [
+   "valuation-precedent-E-1",
+   "valuation-precedent-E-6",
+   "valuation-precedent-E-20",
+   "valuation-precedent-E-21",
+   "valuation-precedent-E-31",
+   "valuation-precedent-E-35"
+  ],
+  "milestone_comment": "The milestone is a reasonable operating test for a bootstrapped firm; funders would not use it (F10). Suggest reporting the margin clause separately, measured on the managed fee only, since precedent puts 50% at best-in-class (F3)."
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "persona_id": "technical-feasibility",
+ "competence": "Moderate",
+ "competence_rationale": "Platform behavior is from vendor documentation (T3, current as fetched 2026-12-21) and several features are in preview; no client-org management case or firm cost data was available, so capacity and access findings rest on inference.",
+ "evidence": [
+  {
+   "id": "technical-feasibility-E-1",
+   "claim": "Hamilton Raye's client accounts are their own Claude and Notion orgs, outside the firm's control; once a skill is handed over the firm does not maintain it unless a retainer says so.",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/02-exec-bootcamp-pricing.md, Skill Building Plan",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-2",
+   "claim": "Hamilton Raye already builds and runs scheduled multi-connector agents for named executives (nightly inbox triage, daily briefing, transcript capture, CRM recaps). Build hours, run cost and error rates per skill are not recorded.",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/04-ai-at-hamilton-raye-and-agent-library.md",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-3",
+   "claim": "Cloud scheduled tasks (formerly routines) are in research preview, run on Anthropic infrastructure so work with laptop closed, and belong to an individual claude.ai account: not shared with teammates, and every connector action appears as that user. Owners can turn the feature off org-wide (existing tasks then stop).",
+   "source_tier": "T3",
+   "reliability": "A",
+   "locator": "https://code.claude.com/docs/en/routines (fetched 2026-12-21)",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-4",
+   "claim": "Cloud scheduled task History shows each run as Succeeded, Failed or Cancelled; Succeeded means the session ended without a reported failure, not that the work was done, and blocked requests or missing connector tools appear only in the transcript. No failure notification for cloud tasks is documented (notifications documented only for Desktop local tasks). Limit 100 scheduled runs per hour per account. Runs start in auto mode.",
+   "source_tier": "T3",
+   "reliability": "A",
+   "locator": "https://code.claude.com/docs/en/routines; https://claude.com/docs/third-party/claude-desktop/scheduled-tasks",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-5",
+   "claim": "Local Desktop/Cowork scheduled tasks need the computer awake and app open; cloud Cowork tasks run remotely but Run Cowork in the cloud is off by default on Enterprise and labelled beta; folder-bound tasks stay local. Team and Enterprise owners can stream Cowork events (tool calls, file access, approval decisions) via OpenTelemetry; this does not replace audit logging.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://support.claude.com/en/articles/13854387; https://claude.com/docs/cowork/monitoring",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-6",
+   "claim": "Claude org plugin marketplaces (Team/Enterprise) are admin-managed from private/internal Git repos: inventory, sync status, required plugins, members cannot edit managed plugins. Rollout stage of Team vs Enterprise and private-repo sources is uncertain in the sources.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://claude.com/docs/plugins/admin; https://support.claude.com/en/articles/13837433",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-7",
+   "claim": "Claude audit-log export is Enterprise only (180-day window); the Compliance API is Enterprise only, Primary Owner enables it, and covers Cowork and Claude Code activity and can read session transcripts. Whether Team plans have equivalent audit trails was not found. Connector-level events on standard Enterprise are unconfirmed.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://support.claude.com/en/articles/9970975-access-audit-logs; https://platform.claude.com/docs/en/api/compliance/activities/list",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-8",
+   "claim": "Claude Microsoft 365 connector needs a one-time Entra Global Administrator consent for the tenant; reconnecting does not add new permissions (admin must rerun consent); SharePoint cannot be limited to specific sites (tenant-wide search); location and network restrictions are not supported; admins can block Purview sensitivity labels and set each write tool to Always allow, Needs approval or Blocked.",
+   "source_tier": "T3",
+   "reliability": "A",
+   "locator": "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector; https://support.claude.com/en/articles/12684923",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-9",
+   "claim": "Microsoft Copilot Studio agents appear in the Microsoft 365 admin center agent registry; Purview provides audit, DLP and eDiscovery for agents, Sentinel alerting, and Agent 365 is a paid governance layer. Exact licensing tiers and GA status unconfirmed.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://learn.microsoft.com/microsoft-agent-365/admin/manage-agents; https://www.microsoft.com/power-platform/blog/it-pro/security-and-governance-for-agents/",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-10",
+   "claim": "Copilot Studio list pricing: $200 per 25,000-credit pack per month (billed annually) or $0.01 per credit pay-as-you-go, pooled at tenant level; credits are paid by the client tenant. Rollover terms conflict across Microsoft pages.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.microsoft.com/licensing/guidance/Copilot-Credits; https://azure.microsoft.com/pricing/details/copilot-studio/",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-11",
+   "claim": "Microsoft GDAP lets a partner hold time-bound, role-scoped admin access to a client tenant that the client's Global Admin approves; expired relationships need re-approval; DAP is being retired. GDAP is for Microsoft admin roles, not for running a client user's Claude or Copilot agents.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://learn.microsoft.com/partner-center/gdap-introduction",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-12",
+   "claim": "Notion Custom Agents are billed on Notion credits (add-on to Business and Enterprise since May 4, 2026); every run is logged with trigger, credits, model and status; admins get 80% and 100% credit alerts; agents pause when credits run out; triggers include schedule, Notion and Slack events. Sources conflict on whose credits are used.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.notion.com/help/buy-and-track-notion-credits-for-custom-agents; https://www.notion.com/help/custom-agents",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-13",
+   "claim": "Anthropic gives at least 60 days notice before retiring public models; multiple Claude models were retired or scheduled to retire in 2026 (specific dates and replacements conflict across snippets).",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-14",
+   "claim": "Agency practice for Zapier, Make and n8n: silent failures are the main risk (expired tokens, renamed fields); Zapier default is to stop silently; production flows need explicit error branches and alerts. No source found on monitoring when the client owns the account and the agency only has access.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://community.zapier.com/error-handling-122/error-handling-for-agencies-43446; https://community.n8n.io/t/never-let-your-automations-silently-fail-the-error-handling-pattern-i-use-for-every-deployed-workflow/292351",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "technical-feasibility-E-15",
+   "claim": "No measured human-to-agent oversight ratio exists. Practitioner anecdotes range from about 4 agents (Tunguz, clarification-heavy) to 10-15 for productive engineers writing detailed specs; a 1:50-100 ratio is cited for routine tasks without a primary study; one vendor says to count exceptions, not agents.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://tomtunguz.com/how-many-agents-can-you-manage/; https://forkast.news/?p=130912; https://stealthagents.com/research/ai-agent-exception-handling-workload-statistics-2026",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "technical-feasibility",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "technical-feasibility-F-1",
+   "persona": "technical-feasibility",
+   "phase": 2,
+   "statement": "The hard part is not building agents (the firm already runs about 15 in its own org) but operating them inside client-owned accounts: Claude cloud scheduled tasks belong to one individual claude.ai account and act as that person, so an agent run by a firm builder in a client org is tied to a seat, a login and a connector set the client controls and the firm cannot see across clients. The managed layer is therefore feasible only where the firm is a named, seated member of the client's org (or the client's own user owns the task), which makes access a contract term, not a technical detail.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "technical-feasibility-E-1",
+    "technical-feasibility-E-2",
+    "technical-feasibility-E-3"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Every managed-agent price and margin assumption rests on getting persistent, auditable seat-level access in the client org; no access, no management. Make access (a dedicated service seat per agent or builder, offboarding rules, who owns the task) a pilot gate, not something sorted out after signing.",
+   "driver": "team_execution",
+   "extra": {
+    "component": "Access and ownership model for managed agents",
+    "maturity": "demonstrated",
+    "demonstrated_at": "Own org only (about 15 internal skills); no client-org management shown",
+    "dependency": "Client admin must grant seats, connectors and keep the plan tier; owner offboarding breaks tasks",
+    "attested": "not claimed",
+    "critical_path": true
+   }
+  },
+  {
+   "id": "technical-feasibility-F-2",
+   "persona": "technical-feasibility",
+   "phase": 2,
+   "statement": "Monitoring is the weakest native capability. Cloud scheduled tasks show only Succeeded/Failed/Cancelled per run, 'Succeeded' does not mean the work was done, and no failure notification for cloud tasks is documented. A firm managing many agents across client orgs would have to build its own watchdog: a canary heartbeat each run (a row written to a firm-owned Notion or sheet, or an HTTP ping), a daily check that expected runs happened, and sampled transcript review. Silent failure (expired connector token, blocked network host, missing connector tool) is the main risk and shows only in transcripts.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "technical-feasibility-E-3",
+    "technical-feasibility-E-4",
+    "technical-feasibility-E-14"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Monitoring has to be built by the firm and priced in; it is also the part of the offer that is genuinely managed-service work. A fleet view across clients is not native to any Claude surface found, so it is a firm-owned build (cost not estimated).",
+   "driver": "economics",
+   "extra": {
+    "component": "Failure detection for scheduled agents",
+    "maturity": "demonstrated",
+    "demonstrated_at": "Native run history per task; no cross-client fleet view found",
+    "dependency": "Anthropic research-preview features; behavior may change",
+    "attested": "not claimed",
+    "critical_path": true
+   }
+  },
+  {
+   "id": "technical-feasibility-F-3",
+   "persona": "technical-feasibility",
+   "phase": 2,
+   "statement": "Change management (model retirements, connector changes, plan changes) is manageable but recurring work: Anthropic gives at least 60 days notice before retiring public models and several models retired in 2026, and Microsoft connector permissions do not update on reconnect (an admin must rerun consent). Scheduled tasks and the connector surface are themselves in research preview, so API and behavior may change. Each client agent needs a regression test (a golden input and expected output) and a quarterly review.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "technical-feasibility-E-3",
+    "technical-feasibility-E-8",
+    "technical-feasibility-E-13"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "This is the recurring labor that justifies a monthly management fee, and it scales with number of agents times number of platform changes per year; it argues for a small, standardized agent library per client rather than bespoke agents.",
+   "driver": "economics",
+   "extra": {
+    "component": "Change management for model and connector updates",
+    "maturity": "proven at scale (deprecation policy); preview (scheduled tasks)",
+    "demonstrated_at": "Anthropic 60-day notice policy; preview features carry no such commitment",
+    "dependency": "Anthropic and client admin",
+    "attested": "attested",
+    "critical_path": false
+   }
+  },
+  {
+   "id": "technical-feasibility-F-4",
+   "persona": "technical-feasibility",
+   "phase": 2,
+   "statement": "Audit logs depend on the client's plan: Claude audit export and Compliance API are Enterprise only, so on Team plans the firm's evidence of what an agent did is the per-run session transcript and the firm's own run log plus the connected service's own audit log (Google, Microsoft, Notion). An IT-restricted client will expect more than that; the firm should keep a firm-owned run ledger and not promise audit coverage it cannot attest.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "technical-feasibility-E-5",
+    "technical-feasibility-E-7"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Do not sell audit or compliance claims; sell a run log and an incident process. A client that requires Enterprise-grade audit is an Enterprise-plan client with its own IT, which is outside the likely first-buyer size band.",
+   "driver": "team_execution",
+   "extra": {
+    "component": "Audit logging and run evidence",
+    "maturity": "established (Enterprise); not found for Team",
+    "demonstrated_at": "Plan tier set by client",
+    "dependency": "Client plan choice",
+    "attested": "attested (Enterprise only)",
+    "critical_path": false
+   }
+  },
+  {
+   "id": "technical-feasibility-F-5",
+   "persona": "technical-feasibility",
+   "phase": 2,
+   "statement": "Microsoft 365 and IT-restricted clients are the hardest segment. The Claude M365 connector needs a Global Admin consent, cannot scope SharePoint to specific sites, and cannot restrict by location; Microsoft-native options (Copilot Studio, Agent 365, Purview audit) are better governed but live in the client tenant, bill the client in credits ($200 per 25,000 credits or $0.01 per credit), and need the firm to hold GDAP or guest access. A two-person firm cannot also become a Microsoft tenant administrator and Copilot Studio specialist.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "technical-feasibility-E-8",
+    "technical-feasibility-E-9",
+    "technical-feasibility-E-10",
+    "technical-feasibility-E-11"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Pick a lane: first clients on Google Workspace or Notion with no IT department, where the owner can grant access in a day. Treat M365 clients as a later, separately priced path or decline them in the pilot.",
+   "driver": "market_timing",
+   "extra": {
+    "component": "Microsoft 365 / IT-restricted client path",
+    "maturity": "established (Microsoft governance); thin for outside builders",
+    "demonstrated_at": "Client IT approval; Entra consent; licensing tier unconfirmed",
+    "dependency": "Client tenant admin",
+    "attested": "attested by Microsoft docs",
+    "critical_path": false
+   }
+  },
+  {
+   "id": "technical-feasibility-F-6",
+   "persona": "technical-feasibility",
+   "phase": 2,
+   "statement": "Realistic oversight capacity for a human manager is unmeasured. Evidence points to single-digit to low-teens agents per person when each agent needs review or clarification, and much higher only for fully routine, low-stakes work; the right unit is exceptions per week, not agent count. As an inference (not measured), one EA-style manager could oversee about 6-10 agents across 2-3 clients at a standard of daily glance plus weekly review, or about 15 if agents are drawn from a standard library and heartbeat-monitored; the pilot should measure minutes per agent per week.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "technical-feasibility-E-15",
+    "technical-feasibility-E-2"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The pilot must record minutes of management per agent per month; that single number decides the margin on any per-agent price. Until measured, the capacity figure is a planning assumption only.",
+   "driver": "economics",
+   "extra": {
+    "component": "Manager-to-agent ratio",
+    "maturity": "theoretical (no measured ratio)",
+    "demonstrated_at": "None",
+    "dependency": "None",
+    "attested": "not claimed",
+    "critical_path": true
+   }
+  },
+  {
+   "id": "technical-feasibility-F-7",
+   "persona": "technical-feasibility",
+   "phase": 2,
+   "statement": "Tooling choice should follow who owns the run: Claude scheduled tasks (individual account, preview) suit the firm's own agents and pilot clients with one named owner; a private plugin marketplace is the right way to distribute the firm's skill library to client orgs but is admin-managed by the client and its availability by plan is unclear; Notion Custom Agents give per-run logs, credit dashboards and alerts natively and fit Notion-based clients; n8n, Make and Zapier give the best retries and error branches but add a second platform, a connector-credential burden and an agency-owned account to secure. Using more than two platforms for a two-person team is a maintenance risk.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "technical-feasibility-E-3",
+    "technical-feasibility-E-6",
+    "technical-feasibility-E-12",
+    "technical-feasibility-E-14"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Standardize on one or two platforms for the pilot (Claude plus the client's system of record) and use a firm-hosted n8n instance only if monitoring needs outgrow native tools; firm-hosted means the firm holds client credentials, which changes liability and security posture.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "component": "Platform and tooling choice",
+    "maturity": "mixed: preview to established",
+    "demonstrated_at": "Anthropic, Notion, Microsoft, n8n vendors",
+    "dependency": "Each vendor can change terms; no single platform covers all clients",
+    "attested": "not claimed",
+    "critical_path": false
+   }
+  },
+  {
+   "id": "technical-feasibility-F-8",
+   "persona": "technical-feasibility",
+   "phase": 2,
+   "statement": "Access model: client-owned accounts are the better default. Firm-hosted agents (the firm's Claude org connected to client data) concentrate every client's credentials and data in one account, defeat the confidentiality rule between clients, and create a single point of failure; the cost is that the firm cannot see runs unless seated in the client org. A hybrid is workable: agents live in the client org, the firm holds a named service seat, and each run writes a heartbeat and summary (no client content) to a firm-owned log.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "technical-feasibility-E-1",
+    "technical-feasibility-E-3",
+    "technical-feasibility-E-7"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Choose client-owned with a service seat. Write the access, offboarding and credential-rotation terms into the first agreement; this is a contract and security design decision for the founder and regulatory seat.",
+   "driver": "team_execution",
+   "extra": {
+    "component": "Access model decision",
+    "maturity": "design choice (inferred, not tested by the firm)",
+    "demonstrated_at": "Client admin cooperation",
+    "dependency": "Client",
+    "attested": "not claimed",
+    "critical_path": true
+   }
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  {
+   "id": "technical-feasibility-G-1",
+   "expected": "A documented way for a partner or contractor to run and monitor scheduled tasks in a client's Claude org without using a personal seat (delegated or service-account model)",
+   "why_expected": "MSP-style management needs it",
+   "searched": [
+    "Claude scheduled tasks ownership docs",
+    "Claude Team Enterprise admin docs",
+    "audit logs"
+   ],
+   "principal_could_fill": true,
+   "fill_by": "Ask the Claude account team or test with one pilot client: does a service seat work and what does the owner see?"
+  },
+  {
+   "id": "technical-feasibility-G-2",
+   "expected": "Native failure notifications for cloud scheduled tasks",
+   "why_expected": "Needed for unattended operation",
+   "searched": [
+    "Claude cloud scheduled task notifications"
+   ],
+   "principal_could_fill": true,
+   "fill_by": "Check the firm's own routines in the claude.ai UI for notification settings; test one forced failure"
+  },
+  {
+   "id": "technical-feasibility-G-3",
+   "expected": "Build hours, run cost and error rate per existing internal skill",
+   "why_expected": "Needed to size management minutes per agent",
+   "searched": [
+    "documents 01-04"
+   ],
+   "principal_could_fill": true,
+   "fill_by": "Amanda or AC: 5 recent skills with hours to build, hours to fix per month, any silent failures"
+  },
+  {
+   "id": "technical-feasibility-G-4",
+   "expected": "Whether Team-plan clients have any audit log or compliance export",
+   "why_expected": "Most likely first clients are Team plan",
+   "searched": [
+    "Claude audit logs support page"
+   ],
+   "principal_could_fill": false,
+   "fill_by": "Verify with Anthropic support"
+  },
+  {
+   "id": "technical-feasibility-G-5",
+   "expected": "A published case of a small firm managing agents inside client-owned Claude or Copilot accounts",
+   "why_expected": "Shows the model works",
+   "searched": [
+    "agency client-owned automation monitoring"
+   ],
+   "principal_could_fill": false,
+   "fill_by": "Market-competitive seat may have one; none found here"
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "technical-feasibility-H-1",
+   "phase": 2,
+   "from": "technical-feasibility",
+   "to": "financial",
+   "item": "Management minutes per agent per month is the margin driver; use 30-60 min/agent/month as a placeholder range (inferred, unverified) until the pilot measures it. Add a firm-built watchdog cost (build time) and per-client credits (Notion, Copilot) as pass-through.",
+   "why": "Sets cost of the monthly management fee"
+  },
+  {
+   "id": "technical-feasibility-H-2",
+   "phase": 2,
+   "from": "technical-feasibility",
+   "to": "regulatory-policy",
+   "item": "Firm holds a service seat and connector access in client orgs: liability, data-processing terms, credential handling, offboarding, and incident notice terms.",
+   "why": "Access model creates security and contract obligations"
+  },
+  {
+   "id": "technical-feasibility-H-3",
+   "phase": 2,
+   "from": "technical-feasibility",
+   "to": "options-tradeoffs",
+   "item": "Pilot must test: service-seat access in a client Claude org, a heartbeat watchdog, one forced failure and one connector change, and record minutes per agent. Choose a Google or Notion client, not M365.",
+   "why": "These are the three technical unknowns"
+  },
+  {
+   "id": "technical-feasibility-H-4",
+   "phase": 2,
+   "from": "technical-feasibility",
+   "to": "pre-mortem",
+   "item": "Early signals: a silent failure found by the client first; a builder seat revoked; a preview feature change that breaks a scheduled task; a client who downgrades plan.",
+   "why": "Failure modes of managed agents"
+  }
+ ]
+}

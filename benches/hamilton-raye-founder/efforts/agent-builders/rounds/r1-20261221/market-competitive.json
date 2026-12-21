@@ -1,0 +1,1153 @@
+{
+ "persona_id": "market-competitive",
+ "competence": "Moderate",
+ "competence_rationale": "Many named rivals with vendor-published prices, but every page was read through search summaries (fetch blocked) and the EA-firm absence claim rests on a limited search.",
+ "evidence": [
+  {
+   "id": "market-competitive-E-1",
+   "claim": "Hamilton Raye draft retainer tiers: Sustain $2,500/mo, Build $4,500/mo, Transform $6,500/mo; maintenance-only $500-1,000/mo; a la carte skill build $500-1,500; doc 01 lists Alpenglow, CJ Wray, MondayAgents, XRAY, fractional CAIO comparables pulled 2026-10-26",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/01-post-bootcamp-retainer.md, 'Recommended tiers' and 'Published pricing'",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-2",
+   "claim": "Hamilton Raye already builds and runs scheduled multi-connector agents internally (chief-of-staff briefing, nightly inbox triage for one executive, transcript task capture, CRM recaps, contract and proposal drafters); build hours and run cost not recorded",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/04-ai-at-hamilton-raye-and-agent-library.md",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-3",
+   "claim": "O365HQ (IT Partner LLC, US Microsoft partner since 2006) sells Managed AI Agent Operations for Copilot Studio/Foundry agents at $950/month fixed, 30-day term, no lock-in, monthly ops report and change log, 1-business-hour first response; building new agents is a separate engagement; page says platform details validated as of Aug 2026",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://o365hq.com/services/managed-ai-agent-operations (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-4",
+   "claim": "O365HQ Fractional Chief AI Officer retainer $1,950/month, no long-term contract",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://o365hq.com/services/fractional-chief-ai-officer-vcaio-retainer (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-5",
+   "claim": "INSIDEA managed AI operations retainer 'Maintain' from $2,000/month scoped to agents in production (quality monitoring, drift detection, cost tracking, prompt tuning, eval updates, Slack on-call); model/API costs billed to client directly; ongoing 12+ months; agents page cites fixed-fee production builds from $24,500 per agent; managed RevOps retainers also from $2,000/month",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://insidea.com/ai/managed-operations ; https://insidea.com/ai/agents ; https://insidea.com/revops/pricing (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-6",
+   "claim": "Alpenglow AI (Colorado Springs) builds and runs AI automations for small businesses: $1,200 setup per system then $250/month per system, month to month, client keeps the system on cancel; missed-call text-back $750 one-time",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://aiagentsdirectory.com/agency/alpenglow-ai (directory listing, undated) (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-7",
+   "claim": "MondayAgents (third party, not monday.com) sells $2,499/month subscription, unlimited automations delivered in 5-7 days, pause or cancel anytime",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://mondayagents.gumroad.com/l/aiagents (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-8",
+   "claim": "Unitary builds, hosts and runs 'Virtual Agents' for high-volume operations as a managed service with human-in-the-loop review; per-task pricing that decreases with scale, no upfront cost; no published rate",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://unitary.ai/platform ; https://unitary.ai/pricing (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-9",
+   "claim": "Quisitive (Microsoft partner) sells Managed AI Services in packages (Advisory & Cost Control; Fully Managed with 24x7 incident response, monitoring, agent libraries, Airo workspace); price by quote; Clutch shows projects $40,000-200,000+",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://quisitive.com/artificial-intelligence-solutions/ai-operations-services ; https://clutch.co/profile/quisitive-0 (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-10",
+   "claim": "Pax8 announced a Managed Intelligence Provider (MIP) program and Managed Intelligence Services for MSPs at Beyond 2026 on June 8, 2026, GA planned July 2026; Agent Store solutions carry standardized pricing billed through Pax8 Marketplace; 2025 Pax8 report proposed per-agent, per-action, per-workflow, per-outcome value metrics; no list prices found",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.channelinsider.com/channel-business/channel-analysis/pax8-marketplace-mip-program-ai-services/ ; https://www.pax8.com/blog/?p=5768 (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-11",
+   "claim": "RingLogix (white-label MSP voice) says partners price a single AI voice agent at roughly $250-500/month retail on $75-150/month cost, 70%+ margin",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.ringlogix.com/blog/ai-voice-pricing-for-msps-whats-actually-working (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-12",
+   "claim": "Kaseya 2026 State of the MSP report (Apr 14, 2026, 1,000+ MSPs): 48% rank AI and automation as clients' top need for 2026, ahead of security (42%) and backup (36%); only 13% generate meaningful revenue from AI/automation services",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.kaseya.com/press-release/ai-emerges-as-the-key-to-scaling-msp-operations-as-growth-gets-harder/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-13",
+   "claim": "Microsoft Agent 365 (agent governance) $15/user/month standalone, GA May 1, 2026 with Microsoft 365 E7 at $99/user/month; Copilot Business $21/user/month list ($18 promo through Dec 31, 2026); Microsoft 365 Copilot enterprise $30/user/month",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.directionsonmicrosoft.com/m365-e7-to-launch-may-1-for-99-per-user-per-month/ ; https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/act-now-lock-in-current-pricing-on-microsoft-365-copilot/ba-p/4502628 (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-14",
+   "claim": "Microsoft Copilot Cowork: delegated multi-step background work grounded in mail, meetings and files, approval checkpoints before sending email, recurring scheduled tasks and event-triggered tasks (Teams, Outlook, meetings), calendar cleanup and meeting prep examples; GA with usage-based billing per Microsoft Tech Community",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done ; https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/co-work-in-progress/ba-p/4511672 (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-15",
+   "claim": "Anthropic Claude Cowork: scheduled recurring tasks on all paid plans (Pro, Max, Team, Enterprise) running remotely; admins can create private plugin marketplaces with control of plugins, connectors and skills (Feb 24, 2026); Claude Team standard seat about $20/user/month annual ($25 monthly), premium $100",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork ; https://claude.com/blog/cowork-plugins-across-enterprise ; https://coworker.ai/blog/claude-team-pricing (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-16",
+   "claim": "Google bundled Gemini into Workspace plans (Business Starter $7, Standard $14, Plus $22 per user/month annual); Gemini Enterprise agent platform Business $21/seat, Standard $30/seat; ChatGPT Business about $20-25/seat",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://coworker.ai/blog/gemini-enterprise-pricing ; https://www.tech-insider.org/chatgpt-vs-claude-vs-gemini-enterprise-2026/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-17",
+   "claim": "Notion Custom Agents run on Notion credits on Business/Enterprise plans (add-on from May 4, 2026; third-party guides report bundled per-member credits from Oct-Nov 2026, extra credits about $10 per 1,000); agents pause when credits run out",
+   "source_tier": "T2",
+   "reliability": "C",
+   "locator": "https://www.notion.com/help/custom-agent-pricing ; https://matthiasfrank.de/en/notion-ai-pricing/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-18",
+   "claim": "Lindy AI assistant plans about $49.99-199.99/month (Plus/Pro/Max; reports conflict on per-seat vs per-account and Plus at $29.99 vs $49.99); Fyxer about $30/user/month; Reclaim Business $15/seat/month with delegated access for assistants; Catch AI EA $99/month",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://zapier.com/blog/lindy-pricing/ ; https://www.eesel.ai/blog/fyxer-ai-pricing ; https://dupple.com/learn/best-ai-tools-for-executive-assistants ; https://www.catchagent.ai/blog/solutions/executive-assistant-services (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-19",
+   "claim": "BELAY states every BELAY assistant is a person and BELAY is not an AI assistant platform, though assistants use AI tools; pricing unpublished, third-party estimates about $1,600-3,500/month",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://competitors.belaysolutions.com/competitor/ai-assistant/ ; https://www.hireinsouth.com/post/belay-pricing (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-20",
+   "claim": "Boldly (US W-2 EAs) 40 hours/month about $2,600 (some listings $2,520), 60/80/100 hours $3,900/$5,200/$6,500; 40-hour monthly floor; no AI-agent product found",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://pricingsaas.com/companies/boldly ; https://boldly.com/blog/how-much-does-an-executive-assistant-cost/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-21",
+   "claim": "Athena: dedicated full-time offshore EA about $3,000/month on 12-month commitment or $3,600/month without; each assistant gets enterprise ChatGPT and Athena playbook library",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.usecarly.com/blog/athena-alternatives/ ; https://www.usecarly.com/blog/athena-virtual-assistant-review/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-22",
+   "claim": "Prialto: managed human virtual assistants; site says 70% of its PAs use AI daily; SOC 2 Type 2 announced Apr 2026; fractional plan reported about $1,500-1,600/month; no AI-agent product announcement found in 2026",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.prialto.com ; https://www.lindy.ai/blog/prialto-virtual-assistant (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-23",
+   "claim": "Wing Assistant: human VA plans reported at $699/month part-time and $999/month full-time (other listings conflict); no separately priced AI automation product found",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://pricingsaas.com/companies/wingassistant ; https://hackceleration.com/labs/wing-assistant-pricing (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-24",
+   "claim": "Magic (getmagic.com): human VA $360/week (40 hrs), EA $540/week (40 hrs) billed every four weeks; separate 'Magic Agent' plan at $99/week with a 24/7 AI agent, human assistants for what the AI cannot do, setup included, no long-term contract",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://getmagic.com/ai-agent-lp/ ; https://getmagic.com/blog/magic-vs-wing/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-25",
+   "claim": "Time etc human VA plans reported at $390/10 hrs, $760/20 hrs, $1,480/40 hrs, $2,160/60 hrs per month; a competitor describes Time etc as also offering an AI executive assistant and agent builder (unconfirmed)",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.usecarly.com/blog/virtual-assistant-pricing/ ; https://www.wishup.co/blog/time-etc-vs-belay/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-26",
+   "claim": "Wishup Prime $1,299 part-time / $1,999 full-time per month incl. training in 150+ AI and no-code tools; MyOutDesk managed outsourcing $1,988/month",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.wishup.co/blog/myoutdesk-pricing/ ; https://www.usecarly.com/blog/virtual-assistant-pricing/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-27",
+   "claim": "ASAP State of the Profession 2026: 76.9% of administrative professionals report using AI in their work in 2026, up from 26.0% in 2024",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.asaporg.com/wp-content/uploads/2026/03/ASAP-State-of-the-Profession-2026.pdf (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-28",
+   "claim": "Office Dynamics 2026 survey of 300 executive and administrative assistants: drafting emails top AI use (80%), writing documents 69%; AI top training priority",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://officedynamics.com/ai-is-top-training-priority-for-admins-in-2026/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-29",
+   "claim": "Intercom Fin AI agent priced $0.99 per resolution (launched at $1.90, later cut); Salesforce Agentforce cited from $2 per conversation; BPO trade press reports per-resolution $0.99-2.00 and a shift from FTE billing to outcome/gainshare",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-pricing ; https://www.bworldonline.com/spotlight/2026/05/13/749301/call-centers-philippines-the-death-of-hourly-billing-and-the-rise-of-outcome-based-pricing/ ; https://www.bcg.com/publications/2026/india-how-can-bpo-providers-compete-in-the-post-agentic-world (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-30",
+   "claim": "Digital-worker vendors: 11x Growth plan from $3,750/month billed annually; Artisan (Ava AI SDR) tiers reported $250-2,500/month, estimates conflict",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.11x.ai/guides/artisan-pricing ; https://www.artisan.co/blog/11x-pricing-and-reviews (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-31",
+   "claim": "AI automation agency pricing guides (Aug-Nov 2026): care plan for 2-5 workflows $750-1,500/month; light maintenance retainer $1,000-3,500/month, full-service $4,000-12,000/month; single workflow setup $1,500-5,000 plus $500-1,500/month; some agencies price maintenance as a % of build",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://taskip.net/ai-automation-agency-pricing/ ; https://betonai.net/ai-automation-retainers-2026/ ; https://dev.to/jahanzaibai/what-do-ai-automation-services-actually-cost-the-2026-pricing-reality-595k (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-32",
+   "claim": "Upwork productized gigs: 'run your entire workflow with my AI agent team' $800-1,500/month; 'AI Executive Scheduling Agent - Microsoft 365' and n8n monthly monitoring/maintenance gigs listed (prices not visible)",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.upwork.com/services/product/development-it-i-will-run-your-entire-workflow-with-my-ai-agent-team-8001-500-month-2036211842049541046 ; https://www.upwork.com/services/product/admin-customer-support-ai-executive-scheduling-agent-microsoft-365-2053721205208692773 (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-33",
+   "claim": "Fractional COO Collective and CustomGPT.ai (press release Dec 16, 2026): fractional COOs can license AI agents built on the association's methods and deploy them with their own clients",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://customgpt.ai/fractional-coo-collective-press-release/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-34",
+   "claim": "x.ai (Amy scheduling assistant) sold to Bizzabo in 2021 and the standalone tool was shut down; Clara Labs (human-in-the-loop AI scheduling, raised $7M Series A) acquired by TopFunnel in 2019, product now runs autonomously",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.usecarly.com/blog/clara-labs/ ; https://globalventuring.com/blog/2019/08/14/topfunnel-sucks-in-clara-labs/ (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-35",
+   "claim": "General Catalyst allocated $1.5B (late 2023) to AI-enabled services roll-ups; portfolio company Titan raised $74M and acquired IT MSP RFA (Aug 2025); Thrive Holdings buys accounting and IT services firms, 70+ businesses, OpenAI researchers embedded",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.generalcatalyst.com/stories/the-future-of-services ; https://peinsights.substack.com/p/thrive-and-general-catalyst-embrace ; https://thenextweb.com/news/thrive-holdings-2bn-12bn-valuation-softbank-ai-rollup (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-36",
+   "claim": "Census: 5.52 million US employer firms with 1-499 employees in 2022 (bands 1-19 and 20-499); no 10-499 count retrieved",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://www.census.gov/library/stories/2025/05/small-business-week.html (read via web-search summary; page itself not opened, WebFetch blocked in this session)",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "market-competitive-E-37",
+   "claim": "Price ladder a 10-500 person company sees for executive admin support (Dec 2026): AI seat $15-30/user/mo; AI EA software $15-200/mo; offshore managed human EA $999-2,000/mo; Magic Agent ~$429/mo; US fractional EA 40 hrs ~$2,600/mo; dedicated EA $3,000-3,600/mo; managed-agent operations $250/system to $950-2,000+/mo plus build",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "derived",
+   "retrieved": "2026-12-21T02:00Z",
+   "recorded_by": "market-competitive",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Inputs market-competitive-E-13, market-competitive-E-15, market-competitive-E-16, market-competitive-E-18, market-competitive-E-23, market-competitive-E-26, market-competitive-E-24, market-competitive-E-20, market-competitive-E-21, market-competitive-E-6, market-competitive-E-3, market-competitive-E-5. Magic Agent $99/week x 52/12 = $429/month. Ranges are min-max of the cited list prices; no discounting assumed."
+  }
+ ],
+ "findings": [
+  {
+   "id": "market-competitive-F-1",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "Build-then-manage with a separate monthly 'operate' fee is already a priced, productized offer in adjacent fields: Microsoft partners (O365HQ $950/mo operate-only, build extra; Quisitive packaged managed AI), AI/RevOps agencies (INSIDEA from $2,000/mo plus builds from $24,500 per agent; MondayAgents $2,499/mo unlimited), small automation shops (Alpenglow $1,200 setup + $250/mo per system), and managed virtual agents for operations (Unitary, per task). The idea is not new as a business model; what is unoccupied is the executive-admin niche.",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "market-competitive-E-3",
+    "market-competitive-E-5",
+    "market-competitive-E-7",
+    "market-competitive-E-6",
+    "market-competitive-E-9",
+    "market-competitive-E-8",
+    "market-competitive-E-1"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The founder's pitch must not claim category creation; it competes on domain (executive admin) and on who runs it, and can borrow a proven structure: one-time build fee plus a per-agent or flat operate fee.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "segment": "managed AI/automation operations",
+    "method": "vendor-published",
+    "trend": "gaining"
+   }
+  },
+  {
+   "id": "market-competitive-F-2",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "None of the large EA/VA firms checked (BELAY, Boldly, Prialto, Athena, Wing, Time etc, Wishup, MyOutDesk) sells building and managing custom agents for a client as a named product; they sell humans who use AI, and BELAY says outright it is not an AI platform. The closest moves are Magic's 'Magic Agent' ($99/week: an AI agent with human fallback, generic not custom) and the Fractional COO Collective licensing agents to its members (Dec 16, 2026).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "market-competitive-E-19",
+    "market-competitive-E-20",
+    "market-competitive-E-22",
+    "market-competitive-E-21",
+    "market-competitive-E-23",
+    "market-competitive-E-25",
+    "market-competitive-E-26",
+    "market-competitive-E-24",
+    "market-competitive-E-33"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Within the EA channel the founder would be early, which is both the opening and a warning: the large EA firms have not done it, either because they have not got to it or because buyers have not asked. This is an absence claim from a limited search and needs the buyer test to settle which.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "segment": "EA/VA firms",
+    "method": "vendor-published",
+    "trend": "holding",
+    "barrier_real": "untested"
+   }
+  },
+  {
+   "id": "market-competitive-F-3",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "The buyer already sees a price ladder for executive admin help: AI seats $15-30 per user per month, AI EA software $15-200/mo, offshore managed EAs $999-2,000/mo, Magic Agent about $429/mo, a US fractional EA for 40 hours about $2,600/mo, a dedicated EA $3,000-3,600/mo, and managed-agent operations from $250 per system to $950-2,000+/mo plus build. The draft retainer tiers ($2,500/$4,500/$6,500) sit at or above the price of a 40-hour US human EA and above every published managed-operations price found.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "market-competitive-E-37",
+    "market-competitive-E-1",
+    "market-competitive-E-20",
+    "market-competitive-E-3",
+    "market-competitive-E-5",
+    "market-competitive-E-6",
+    "market-competitive-E-13",
+    "market-competitive-E-18"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "At $2,500+ the buyer will compare the offer with hiring more EA hours, not with software. The founder needs either a lower operate price per agent (in the $250-1,000 band) or a bundle that includes human EA time so the comparison is favourable.",
+   "driver": "economics",
+   "extra": {
+    "segment": "executive admin support, all forms",
+    "method": "vendor-published"
+   }
+  },
+  {
+   "id": "market-competitive-F-4",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "Platform vendors now ship the 'build' layer to end users: Microsoft Copilot Cowork (GA, scheduled and event-triggered background tasks with approval checkpoints, usage-billed), Claude Cowork scheduled tasks on every paid plan plus private plugin marketplaces, Notion Custom Agents on credits, Agent 365 governance at $15/user. A client's own EA can now build simple recurring agents without a vendor.",
+   "confidence": "High",
+   "evidence_strength": "Strong",
+   "evidence_ids": [
+    "market-competitive-E-14",
+    "market-competitive-E-15",
+    "market-competitive-E-17",
+    "market-competitive-E-13"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Simple agents (briefings, inbox triage, meeting prep) are becoming a feature of tools the client already pays for, so a per-agent build fee for these will erode within the horizon. What remains sellable is design from EA know-how, ownership when things break, and human review, which argues for pricing the management, not the build.",
+   "driver": "market_timing",
+   "extra": {
+    "segment": "platform first-party",
+    "method": "vendor-published",
+    "trend": "gaining",
+    "rival": "Microsoft, Anthropic, Google, Notion"
+   }
+  },
+  {
+   "id": "market-competitive-F-5",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "IT managed service providers are the best-placed rival for the same wallet: they already hold monthly managed-service contracts with 10-500 person companies, 48% say AI/automation is their clients' top need for 2026 while only 13% earn meaningful revenue from it (Kaseya, Apr 2026), and Pax8 launched a program (June 2026) to turn them into 'Managed Intelligence Providers' with agent pricing billed through its marketplace.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "market-competitive-E-12",
+    "market-competitive-E-10",
+    "market-competitive-E-3",
+    "market-competitive-E-11",
+    "market-competitive-E-13"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Within 12 months the client's MSP may pitch managed agents in the same conversation; most MSPs lack executive-workflow knowledge, so they are also the most natural referral or delivery partner. The founder should decide early whether MSPs are competitors or a channel.",
+   "driver": "market_timing",
+   "extra": {
+    "segment": "IT MSPs",
+    "method": "vendor-published",
+    "trend": "gaining",
+    "rival": "local IT MSPs via Pax8/Microsoft"
+   }
+  },
+  {
+   "id": "market-competitive-F-6",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "Pricing units in the field: per system/agent per month ($250 Alpenglow; $250-500 retail per voice agent at MSPs), flat operate retainer ($950-2,000+), unlimited-build subscription ($2,499), per task (Unitary), per outcome ($0.99 per resolution Fin; ~$2 per conversation Agentforce), per user (Agent 365 $15). Outcome pricing is proven only where the outcome is countable (a resolved ticket).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "market-competitive-E-6",
+    "market-competitive-E-11",
+    "market-competitive-E-3",
+    "market-competitive-E-5",
+    "market-competitive-E-7",
+    "market-competitive-E-8",
+    "market-competitive-E-29",
+    "market-competitive-E-13",
+    "market-competitive-E-31"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Executive-admin outcomes (a well-run week, a triaged inbox) are hard to count, so per-agent or flat operate pricing fits better than outcome pricing for a first offer.",
+   "driver": "economics",
+   "extra": {
+    "method": "vendor-published"
+   }
+  },
+  {
+   "id": "market-competitive-F-7",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "'Our EA just uses ChatGPT/Copilot/Claude' is now the default alternative: ASAP reports 76.9% of administrative professionals use AI at work in 2026 versus 26.0% in 2024, and big EA firms equip assistants with enterprise ChatGPT (Athena) or AI tools (BELAY, Prialto).",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "market-competitive-E-27",
+    "market-competitive-E-28",
+    "market-competitive-E-21",
+    "market-competitive-E-22"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The buyer's own EA is both the free substitute and the likely champion or blocker; the offer should be framed as making that EA more capable, not replacing them.",
+   "driver": "problem_demand",
+   "extra": {
+    "segment": "in-house EA with AI",
+    "method": "vendor-published",
+    "trend": "gaining"
+   }
+  },
+  {
+   "id": "market-competitive-F-8",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "The two human-in-the-loop AI scheduling pioneers did not scale standalone: x.ai's Amy was shut down after a 2021 sale to Bizzabo, Clara Labs was acquired by TopFunnel in 2019 and has since moved to fully autonomous.",
+   "confidence": "Low",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "market-competitive-E-34"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Human review layered on AI agents carries a cost that previous ventures could not price profitably; the founder's margin model must show the human review hours per agent.",
+   "driver": "economics",
+   "extra": {
+    "segment": "AI EA, prior attempts",
+    "method": "vendor-published",
+    "trend": "losing"
+   }
+  },
+  {
+   "id": "market-competitive-F-9",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "Well-funded AI-enabled services roll-ups (General Catalyst $1.5B program, Titan buying IT MSP RFA; Thrive Holdings with 70+ accounting/IT firms) are buying services firms and running them on agents; none found in EA/admin yet.",
+   "confidence": "Low",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "market-competitive-E-35"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "An emerging rival class and a possible exit path; not a 12-month threat in EA on current evidence.",
+   "driver": "market_timing",
+   "extra": {
+    "segment": "AI services roll-ups",
+    "method": "vendor-published",
+    "trend": "gaining"
+   }
+  },
+  {
+   "id": "market-competitive-F-10",
+   "persona": "market-competitive",
+   "phase": 2,
+   "statement": "The reachable market for the assumed milestone (3 paying clients in 6 months) is the founder's existing EA clients and bootcamp alumni, not a national market; national denominators (5.52M US employer firms under 500 staff, 2022) do not bound anything here. The size of that warm list was not supplied.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "market-competitive-E-36",
+    "market-competitive-E-2"
+   ],
+   "status": "open",
+   "contested_by": [],
+   "so_what": "Market size is not the constraint on this milestone; conversion of the warm list is. The founder's count of active EA clients and alumni is the real denominator.",
+   "driver": "problem_demand",
+   "extra": {
+    "method": "bottom-up"
+   }
+  }
+ ],
+ "gaps": [
+  {
+   "id": "market-competitive-G-1",
+   "expected": "Direct reads of each rival's pricing page",
+   "why_expected": "Pricing pages are public",
+   "searched": [
+    "WebFetch on o365hq.com, channelinsider.com, unitary.ai: host not resolvable in this session"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "market-competitive-G-2",
+   "expected": "Published pricing for BELAY, Howie, Carly, Espa, Sierra, Quisitive, HSO, Pax8 MIP",
+   "why_expected": "Named rivals in the arena",
+   "searched": [
+    "web search: vendor names + pricing 2026"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "market-competitive-G-3",
+   "expected": "An EA/VA firm with a published build-and-manage agent offer and price",
+   "why_expected": "Closest analogue to the idea",
+   "searched": [
+    "web search: EA agency builds custom AI agents managed monthly; BELAY/Boldly/Prialto/Athena/Wing/Time etc/Magic AI"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Names of any EA firms seen at ASAP or peer events offering this"
+  },
+  {
+   "id": "market-competitive-G-4",
+   "expected": "Count of Hamilton Raye active EA clients and bootcamp alumni companies",
+   "why_expected": "Bottom-up reachable market for the milestone",
+   "searched": [
+    "brief.md, documents 01-04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Count of active EA clients and alumni companies, and which already use Copilot, Claude or Notion agents"
+  },
+  {
+   "id": "market-competitive-G-5",
+   "expected": "Census SUSB 2022 firm count for 10-499 employees",
+   "why_expected": "National denominator",
+   "searched": [
+    "census.gov SUSB 2022 search"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "market-competitive-H-1",
+   "phase": 2,
+   "from": "market-competitive",
+   "to": "adversary",
+   "item": "Rival set to choose from: (1) the client's IT MSP via Pax8 MIP/Agent 365; (2) Microsoft Copilot Cowork or Claude Cowork used by the client's own EA; (3) Magic Agent $99/week; (4) INSIDEA-type managed AI ops retainer; (5) Boldly/BELAY adding agents to their EA plans.",
+   "why": "Named rivals with why each is dangerous are in the competitor_map",
+   "status": "open"
+  },
+  {
+   "id": "market-competitive-H-2",
+   "phase": 2,
+   "from": "market-competitive",
+   "to": "financial",
+   "item": "Pricing comparables: operate-only $950/mo (O365HQ), $2,000+/mo (INSIDEA), $250/mo per system + $1,200 setup (Alpenglow), $2,499/mo unlimited (MondayAgents), builds from $24,500/agent (INSIDEA); human EA anchors $2,600/40 hrs (Boldly).",
+   "why": "Draft tiers sit above managed-ops comparables",
+   "status": "open"
+  },
+  {
+   "id": "market-competitive-H-3",
+   "phase": 2,
+   "from": "market-competitive",
+   "to": "product-positioning",
+   "item": "Draft tiers at $2,500+ will be compared with a 40-hour US EA, not software; test positioning as 'your EA plus agents we run' vs 'agents as a service'.",
+   "why": "Price ladder in F-3",
+   "status": "open"
+  },
+  {
+   "id": "market-competitive-H-4",
+   "phase": 2,
+   "from": "market-competitive",
+   "to": "key-partner",
+   "item": "Copilot Cowork, Claude Cowork scheduled tasks and private plugin marketplaces, Notion Custom Agents: check how far each goes toward self-serve managed agents within 12 months.",
+   "why": "F-4 platform threat",
+   "status": "open"
+  },
+  {
+   "id": "market-competitive-H-5",
+   "phase": 2,
+   "from": "market-competitive",
+   "to": "channel-partner",
+   "item": "IT MSPs (Kaseya 48% demand vs 13% revenue; Pax8 MIP) as referral or delivery partners for executive-workflow agents.",
+   "why": "F-5",
+   "status": "open"
+  },
+  {
+   "id": "market-competitive-H-6",
+   "phase": 2,
+   "from": "market-competitive",
+   "to": "valuation-precedent",
+   "item": "Precedents: x.ai (shut 2021), Clara Labs (acquired 2019), General Catalyst/Titan and Thrive Holdings roll-ups, Fractional COO Collective agent licensing (Dec 2026).",
+   "why": "Comparables and consolidators",
+   "status": "open"
+  }
+ ],
+ "competitor_map": [
+  {
+   "name": "O365HQ (IT Partner LLC)",
+   "type": "adjacent",
+   "industry": "IT / Microsoft partner",
+   "builds": "Copilot Studio and Foundry agents (e.g. IT help desk agent)",
+   "manages_after": true,
+   "pricing_model": "flat monthly operate fee; builds priced separately",
+   "published_pricing": "Managed AI Agent Operations $950/mo, 30-day, no lock-in; fractional CAIO $1,950/mo",
+   "target_buyer": "Microsoft 365 SMBs",
+   "why_dangerous": "Exactly the build-then-operate split, cheap, on the platform most clients use",
+   "source_ids": [
+    "market-competitive-E-3",
+    "market-competitive-E-4"
+   ],
+   "url": "https://o365hq.com/services/managed-ai-agent-operations",
+   "date": "page validated Aug 2026"
+  },
+  {
+   "name": "INSIDEA",
+   "type": "adjacent",
+   "industry": "HubSpot/RevOps and AI agency",
+   "builds": "AI agents, RevOps automations",
+   "manages_after": true,
+   "pricing_model": "fixed-fee build per agent + monthly managed ops retainer",
+   "published_pricing": "Managed AI ops from $2,000/mo; production agent builds from $24,500/agent; managed RevOps from $2,000/mo",
+   "target_buyer": "SMB to mid-market revenue teams",
+   "why_dangerous": "Full build-and-run stack with published prices; could add an exec-admin package",
+   "source_ids": [
+    "market-competitive-E-5"
+   ],
+   "url": "https://insidea.com/ai/managed-operations",
+   "date": "undated, retrieved 2026-12-21"
+  },
+  {
+   "name": "Alpenglow AI",
+   "type": "adjacent",
+   "industry": "AI automation agency (local SMB)",
+   "builds": "small-business automations (e.g. missed-call text-back)",
+   "manages_after": true,
+   "pricing_model": "setup per system + monthly per system",
+   "published_pricing": "$1,200 setup + $250/mo per system; $750 one-time items",
+   "target_buyer": "local small businesses",
+   "why_dangerous": "Sets a low per-system anchor",
+   "source_ids": [
+    "market-competitive-E-6",
+    "market-competitive-E-1"
+   ],
+   "url": "https://aiagentsdirectory.com/agency/alpenglow-ai",
+   "date": "undated; also in doc 01 Oct 26 2026"
+  },
+  {
+   "name": "MondayAgents",
+   "type": "adjacent",
+   "industry": "productized automation subscription",
+   "builds": "automations on request",
+   "manages_after": true,
+   "pricing_model": "unlimited-request subscription",
+   "published_pricing": "$2,499/mo, 5-7 day delivery, cancel anytime",
+   "target_buyer": "SMBs",
+   "why_dangerous": "Design-subscription model anchors 'unlimited' at $2,499",
+   "source_ids": [
+    "market-competitive-E-7",
+    "market-competitive-E-1"
+   ],
+   "url": "https://mondayagents.gumroad.com/l/aiagents",
+   "date": "undated"
+  },
+  {
+   "name": "Quisitive (Airo)",
+   "type": "adjacent",
+   "industry": "Microsoft partner / managed AI",
+   "builds": "enterprise AI and agents on Azure",
+   "manages_after": true,
+   "pricing_model": "tiered managed packages by quote",
+   "published_pricing": "none; projects $40k-200k+ (Clutch)",
+   "target_buyer": "mid-market and enterprise",
+   "why_dangerous": "Upmarket; shows managed AI is a recognised service line",
+   "source_ids": [
+    "market-competitive-E-9"
+   ],
+   "url": "https://quisitive.com/artificial-intelligence-solutions/ai-operations-services",
+   "date": "Airo launched Oct 2025"
+  },
+  {
+   "name": "Unitary",
+   "type": "adjacent",
+   "industry": "managed virtual agents for operations (BPO-like)",
+   "builds": "virtual agents for high-volume ops",
+   "manages_after": true,
+   "pricing_model": "per task, declining with scale, human-in-the-loop",
+   "published_pricing": "none published",
+   "target_buyer": "ops-heavy companies",
+   "why_dangerous": "Agent-as-a-service with human review, the model the founder describes",
+   "source_ids": [
+    "market-competitive-E-8"
+   ],
+   "url": "https://unitary.ai/platform",
+   "date": "retrieved 2026-12-21"
+  },
+  {
+   "name": "Pax8 MIP program + local IT MSPs",
+   "type": "emerging",
+   "industry": "IT MSP channel",
+   "builds": "agents from Pax8 Agent Store and Microsoft",
+   "manages_after": true,
+   "pricing_model": "per agent/action/workflow/outcome proposed; marketplace billing; voice agents $250-500/mo retail",
+   "published_pricing": "no MIP list price; RingLogix voice agent $250-500/mo",
+   "target_buyer": "10-500 person companies already on managed IT",
+   "why_dangerous": "Owns the monthly relationship and the Microsoft tenant; 48% of MSPs see AI as clients' top need",
+   "source_ids": [
+    "market-competitive-E-10",
+    "market-competitive-E-12",
+    "market-competitive-E-11"
+   ],
+   "url": "https://www.channelinsider.com/channel-business/channel-analysis/pax8-marketplace-mip-program-ai-services/",
+   "date": "June 8, 2026"
+  },
+  {
+   "name": "Magic (getmagic.com) Magic Agent",
+   "type": "direct",
+   "industry": "VA firm",
+   "builds": "generic 24/7 AI agent with human assistants behind it",
+   "manages_after": true,
+   "pricing_model": "flat weekly",
+   "published_pricing": "Magic Agent $99/week (~$429/mo); human EA $540/week",
+   "target_buyer": "small businesses and founders",
+   "why_dangerous": "Closest EA-firm hybrid at a far lower price",
+   "source_ids": [
+    "market-competitive-E-24"
+   ],
+   "url": "https://getmagic.com/ai-agent-lp/",
+   "date": "undated, retrieved 2026-12-21"
+  },
+  {
+   "name": "BELAY",
+   "type": "direct",
+   "industry": "US VA/EA firm",
+   "builds": "none (humans using AI tools)",
+   "manages_after": false,
+   "pricing_model": "monthly hour blocks",
+   "published_pricing": "unpublished; estimates $1,600-3,500/mo",
+   "target_buyer": "US SMB executives",
+   "why_dangerous": "Brand with the same buyer; could add an agent tier",
+   "source_ids": [
+    "market-competitive-E-19"
+   ],
+   "url": "https://competitors.belaysolutions.com/competitor/ai-assistant/",
+   "date": "2026"
+  },
+  {
+   "name": "Boldly",
+   "type": "direct",
+   "industry": "US W-2 fractional EA firm",
+   "builds": "none found",
+   "manages_after": false,
+   "pricing_model": "monthly hour blocks",
+   "published_pricing": "~$2,600/40 hrs; $3,900/60; $5,200/80; $6,500/100",
+   "target_buyer": "executives at SMB and mid-market",
+   "why_dangerous": "Same price band as draft tiers, sells a human",
+   "source_ids": [
+    "market-competitive-E-20"
+   ],
+   "url": "https://pricingsaas.com/companies/boldly",
+   "date": "May 2026 snapshot"
+  },
+  {
+   "name": "Athena",
+   "type": "direct",
+   "industry": "offshore dedicated EA",
+   "builds": "none; assistants get enterprise ChatGPT and playbooks",
+   "manages_after": false,
+   "pricing_model": "monthly full-time",
+   "published_pricing": "$3,000/mo (12-mo) or $3,600/mo",
+   "target_buyer": "founders and executives",
+   "why_dangerous": "Markets 'human + AI' to the same exec",
+   "source_ids": [
+    "market-competitive-E-21"
+   ],
+   "url": "https://www.usecarly.com/blog/athena-alternatives/",
+   "date": "2026"
+  },
+  {
+   "name": "Prialto / Wing / Wishup / MyOutDesk / Time etc",
+   "type": "direct",
+   "industry": "managed VA firms",
+   "builds": "none found (Time etc agent builder unconfirmed)",
+   "manages_after": false,
+   "pricing_model": "monthly hours",
+   "published_pricing": "Wing $699-999/mo; Wishup $1,299-1,999/mo; MyOutDesk $1,988/mo; Prialto ~$1,500-1,600/mo; Time etc $390-2,160/mo",
+   "target_buyer": "SMB executives",
+   "why_dangerous": "Low-cost human anchor the buyer compares with",
+   "source_ids": [
+    "market-competitive-E-22",
+    "market-competitive-E-23",
+    "market-competitive-E-26",
+    "market-competitive-E-25"
+   ],
+   "url": "https://pricingsaas.com/companies/wingassistant",
+   "date": "2026"
+  },
+  {
+   "name": "Microsoft Copilot Cowork / Agent 365",
+   "type": "in-house",
+   "industry": "platform first-party",
+   "builds": "user-built scheduled and event-triggered agents",
+   "manages_after": false,
+   "pricing_model": "per user + usage",
+   "published_pricing": "Copilot Business $21 ($18 promo); M365 Copilot $30; Agent 365 $15; E7 $99 per user/mo; Cowork usage-billed",
+   "target_buyer": "every Microsoft 365 customer",
+   "why_dangerous": "Free-ish substitute already licensed; governance included",
+   "source_ids": [
+    "market-competitive-E-13",
+    "market-competitive-E-14"
+   ],
+   "url": "https://microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done",
+   "date": "Mar-May 2026"
+  },
+  {
+   "name": "Anthropic Claude Cowork",
+   "type": "in-house",
+   "industry": "platform first-party",
+   "builds": "scheduled tasks, plugins, skills, private plugin marketplaces",
+   "manages_after": false,
+   "pricing_model": "per seat",
+   "published_pricing": "Team ~$20-25/seat, premium $100",
+   "target_buyer": "teams 5-150",
+   "why_dangerous": "Same stack Hamilton Raye builds on; client can self-serve",
+   "source_ids": [
+    "market-competitive-E-15"
+   ],
+   "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "date": "Feb 2026"
+  },
+  {
+   "name": "Google Gemini / Notion Custom Agents / ChatGPT Business",
+   "type": "in-house",
+   "industry": "platform first-party",
+   "builds": "workspace agents",
+   "manages_after": false,
+   "pricing_model": "bundled seats + credits",
+   "published_pricing": "Workspace $7-22/user; Gemini Enterprise $21-30/seat; Notion credits (~$10/1,000 extra); ChatGPT Business ~$20-25",
+   "target_buyer": "all",
+   "why_dangerous": "Agents bundled into tools clients already pay for",
+   "source_ids": [
+    "market-competitive-E-16",
+    "market-competitive-E-17"
+   ],
+   "url": "https://www.notion.com/help/custom-agent-pricing",
+   "date": "2026"
+  },
+  {
+   "name": "AI EA software (Lindy, Fyxer, Reclaim, Catch, Howie, Espa)",
+   "type": "adjacent",
+   "industry": "AI executive assistant software",
+   "builds": "self-serve AI assistant",
+   "manages_after": false,
+   "pricing_model": "per seat / per assistant",
+   "published_pricing": "Lindy ~$50-200/mo; Fyxer ~$30/user; Reclaim $15/seat; Catch $99/mo; Howie, Espa unpublished",
+   "target_buyer": "executives directly",
+   "why_dangerous": "Cheapest packaged alternative for inbox and calendar",
+   "source_ids": [
+    "market-competitive-E-18"
+   ],
+   "url": "https://zapier.com/blog/lindy-pricing/",
+   "date": "Apr-Dec 2026"
+  },
+  {
+   "name": "Digital-worker vendors (11x, Artisan)",
+   "type": "adjacent",
+   "industry": "AI SDR / digital workers",
+   "builds": "vendor-run AI 'employees'",
+   "manages_after": true,
+   "pricing_model": "per worker per month, annual",
+   "published_pricing": "11x from $3,750/mo annual; Artisan $250-2,500/mo reported",
+   "target_buyer": "sales teams",
+   "why_dangerous": "Normalises paying monthly for an AI worker; not in admin",
+   "source_ids": [
+    "market-competitive-E-30"
+   ],
+   "url": "https://www.11x.ai/guides/artisan-pricing",
+   "date": "2026"
+  },
+  {
+   "name": "BPO/CX agentic outcome pricing (Intercom Fin, Agentforce, BPOs)",
+   "type": "adjacent",
+   "industry": "customer service / BPO",
+   "builds": "support agents",
+   "manages_after": true,
+   "pricing_model": "per resolution / per conversation / gainshare",
+   "published_pricing": "Fin $0.99/resolution; Agentforce ~$2/conversation",
+   "target_buyer": "support orgs",
+   "why_dangerous": "Precedent for outcome pricing; shows where pricing is heading",
+   "source_ids": [
+    "market-competitive-E-29"
+   ],
+   "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-pricing",
+   "date": "2026"
+  },
+  {
+   "name": "Freelance productized gigs (Upwork)",
+   "type": "adjacent",
+   "industry": "freelance",
+   "builds": "agent workflows, scheduling agents, n8n upkeep",
+   "manages_after": true,
+   "pricing_model": "monthly gig",
+   "published_pricing": "'AI agent team runs your workflow' $800-1,500/mo",
+   "target_buyer": "small businesses",
+   "why_dangerous": "Low-price floor",
+   "source_ids": [
+    "market-competitive-E-32"
+   ],
+   "url": "https://www.upwork.com/services/product/development-it-i-will-run-your-entire-workflow-with-my-ai-agent-team-8001-500-month-2036211842049541046",
+   "date": "2026"
+  },
+  {
+   "name": "Fractional COO Collective + CustomGPT.ai",
+   "type": "emerging",
+   "industry": "fractional executives",
+   "builds": "licensed agents on association methods",
+   "manages_after": "unclear",
+   "pricing_model": "licence (not published)",
+   "published_pricing": "none",
+   "target_buyer": "fractional COOs' clients",
+   "why_dangerous": "A peer fractional-services network packaging know-how into agents, Dec 2026",
+   "source_ids": [
+    "market-competitive-E-33"
+   ],
+   "url": "https://customgpt.ai/fractional-coo-collective-press-release/",
+   "date": "Dec 16, 2026"
+  },
+  {
+   "name": "AI services roll-ups (General Catalyst/Titan, Thrive Holdings)",
+   "type": "emerging",
+   "industry": "PE/VC-backed services",
+   "builds": "AI-run services firms (IT MSP, accounting)",
+   "manages_after": true,
+   "pricing_model": "service contracts",
+   "published_pricing": "n/a",
+   "target_buyer": "SMB",
+   "why_dangerous": "Capital to buy an EA firm and copy the model; also a possible acquirer",
+   "source_ids": [
+    "market-competitive-E-35"
+   ],
+   "url": "https://www.generalcatalyst.com/stories/the-future-of-services",
+   "date": "2025-2026"
+  }
+ ]
+}

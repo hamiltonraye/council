@@ -1,0 +1,1299 @@
+{
+ "persona_id": "financial",
+ "competence": "Moderate",
+ "competence_rationale": "Comparables are public pricing pages (mostly T3, several unverifiable from this session); the cost side is modeled (D) because no firm cost or hours data was supplied.",
+ "evidence": [
+  {
+   "id": "financial-E-1",
+   "claim": "Draft retainer tiers Sustain $2,500/mo, Build $4,500/mo, Transform $6,500/mo; add-on credit $1,000-1,250; maintenance-only plan $500-1,000/mo flat covering up to ~10 active skills; a la carte skill build $500-1,500 per skill (internal). All marked placeholders; margin unknown because hours per credit and builder cost are not set.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/01-post-bootcamp-retainer.md, 'Recommended tiers', 'Market comparables', 'Open'",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-2",
+   "claim": "Doc 01 lists published comparables pulled 2026-10-26: Alpenglow AI $750 audit credited, $1,200 setup per system, $250/mo per system maintenance; CJ Wray $150 discovery, care plans $350/$500/$950 mo (secondary); MondayAgents $2,499/mo unlimited; XRAY $250/hr or $15,000/mo; fractional CAIO $10,000-30,000/mo.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/01-post-bootcamp-retainer.md, 'Published pricing pulled Oct 26 2026'",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-3",
+   "claim": "EA billing is hourly today with a flat-rate move in progress; the firm's own page warns public hours-saved claims could prompt clients to ask for fewer hours.",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/03-ea-bootcamp-pricing.md, 'Billing context'; brief.md 'Principal's numbers'",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-4",
+   "claim": "The firm already builds and runs scheduled multi-connector agents (briefing, nightly inbox triage, travel tracker, transcript capture, CRM recaps); build hours, run cost and error rates per skill are not recorded.",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/04-ai-at-hamilton-raye-and-agent-library.md",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-5",
+   "claim": "Client accounts are the client's own Claude and Notion orgs, outside the firm's control; handed-over skills are not maintained unless a retainer says so; client-specific skills never reused; 'built twice becomes a reusable skill'.",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/02-exec-bootcamp-pricing.md, 'Skill Building Plan'",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-6",
+   "claim": "Claude Team: Standard seat $20/user/mo annual or $25 monthly; Premium seat $100 annual or $125 monthly; minimum 2 members.",
+   "source_tier": "T3",
+   "reliability": "A",
+   "locator": "https://support.claude.com/en/articles/9266767-what-is-the-claude-team-plan (via search 2026-12-21; live page not fetched)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-7",
+   "claim": "ChatGPT Business: Standard seat $20/user/mo annual or $25 monthly; Premium seat $100 annual or $125 monthly; minimum 2 seats.",
+   "source_tier": "T3",
+   "reliability": "A",
+   "locator": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview (via search 2026-12-21)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-8",
+   "claim": "Microsoft 365 Copilot Business add-on $21/user/mo (promo $18 through 2026-12-31) for orgs up to 300 users; Microsoft 365 Copilot enterprise add-on $30/user/mo annual.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/12/02/microsoft-365-copilot-business-the-future-of-work-for-small-businesses/ ; https://www.microsoft.com/en-us/microsoft-365-copilot/pricing (via search)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-9",
+   "claim": "Copilot Studio billed in Copilot Credits: pay-as-you-go $0.01/credit; prepaid pack $200/mo for 25,000 credits; a grounded response ~12 credits, with reasoning 112+.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.microsoft.com/licensing/guidance/Copilot-Credits ; https://www.cloudzero.com/blog/copilot-studio-pricing/ (via search)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-10",
+   "claim": "Claude Sonnet 5 API: $2 per million input tokens, $10 per million output tokens (standard since the introductory period ended 2026-08-31); cached reads ~90% off input.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://platform.claude.com/docs/en/about-claude/pricing (via search summary; live page not fetched)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-11",
+   "claim": "Claude Managed Agents: tokens at API rates plus $0.08 per session-hour of runtime.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.truefoundry.com/blog/claude-managed-agents-pricing ; https://wavespeed.ai/blog/posts/claude-managed-agents-pricing-2026/ (secondary)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-12",
+   "claim": "BLS OES May 2023, Executive Secretaries and Executive Administrative Assistants (43-6011): mean $35.42/hr, median $33.80/hr, mean annual $73,680.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://www.bls.gov/oes/2023/may/oes436011.htm (via search; bls.gov not reachable from this session, newer release unconfirmed)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-13",
+   "claim": "BLS ECEC June 2026: private-industry compensation $46.89/hr worked, wages $32.82 = 70.0% of employer cost (benefits ~30%).",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://www.bls.gov/opub/ted/2026/compensation-costs-for-private-industry-workers-averaged-46-89-per-hour-worked-in-june-2026.htm (via search)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-14",
+   "claim": "Hamilton Raye public job postings: Dedicated Executive Assistant part-time $28-32/hr; full-time $35-40/hr; 401(k), PTO, medical at 30+ hrs/week. Posting dates not shown.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://jobs.gusto.com/postings/hamilton-raye-dedicated-executive-assistant-52558ce1-4117-4061-a490-aa96032ebf68 ; https://jobs.gusto.com/postings/hamilton-raye-dedicated-executive-assistant-cb2afec7-662f-4fdc-b92a-dbcb8a98db6b (via search)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-15",
+   "claim": "BELAY does not publish prices; reviews report ~$40-50/hr (one source $46/hr for-profit), 90-day minimum.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.hireinsouth.com/post/belay-pricing ; https://www.wishup.co/blog/belay-virtual-assistant-pricing/ (competitor-authored)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-16",
+   "claim": "Flat-plan VA comparables: Time etc $390/10h, $760/20h, $1,480/40h, $2,160/60h ($36-39/hr); Prialto flat from $1,500/mo, $250 setup waived on a 1-year agreement, 90-day minimum.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.wishup.co/blog/time-etc-pricing/ ; https://prialto.com/faq (via search)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-17",
+   "claim": "XRAY (US automation consultancy): Hourly $250/hr in prepaid blocks (4h $1,000; 10h $2,500); Monthly $15,000/mo, 3-month minimum, $12,500 Solution Design credited to build; Maintenance $2,500/mo on an annual term; median Monthly client total $62,500.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.xray.tech/pricing ; https://www.xray.tech/questions/what-s-included-in-a-15-000-a-month-automation-retainer ; https://www.xray.tech/questions/what-does-it-cost-to-maintain-automations-after-they-re-built (via search)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-18",
+   "claim": "Alpenglow AI: $750 Clarity Audit credited toward setup (directory listing); $175/hr average rate (DesignRush). The $1,200 per-system setup and $250/mo per-system maintenance in doc 01 were not found in any public source reachable today.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://aiagentsdirectory.com/agency/alpenglow-ai ; https://www.designrush.com/agency/profile/alpenglow-ai",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-19",
+   "claim": "MondayAgents (not affiliated with monday.com): $2,499/mo subscription, unlimited automations, simple workflows in 5-7 days, cancel anytime.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://mondayagents.gumroad.com/l/aiagents",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-20",
+   "claim": "AI automation agency guides 2026: hybrid setup + monthly retainer is the most common structure; SMB setup $2,000-8,000 and retainer $1,500-4,000/mo; per-workflow setup $3,000-10,000.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://taskip.net/ai-automation-agency-pricing/ ; https://digitalagencynetwork.com/ai-agency-pricing/ ; https://dev.to/jahanzaibai/what-do-ai-automation-services-actually-cost-the-2026-pricing-reality-595k",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-21",
+   "claim": "Managed AI agent price bands 2026: managed SaaS agent $300-1,000/mo; agency-built agent $1,000-5,000/mo; managed operations (monitoring, evals, prompt versions) $3,000-20,000/mo; RevOps retainer $9,850-27,000/mo with $5,000 onboarding.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://superdupr.com/blog/how-much-does-an-ai-agent-cost ; https://gigabit.agency/insights/ai-agent-cost/ (via search; pages not reachable)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-22",
+   "claim": "Intercom Fin AI agent: $0.99 per outcome (chat/email), $1.99 voice; launched at a per-resolution price; human-handled resolution estimated $10-15.",
+   "source_tier": "T3",
+   "reliability": "A",
+   "locator": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-pricing ; https://fin.ai/en/pricing",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-23",
+   "claim": "Managed IT (MSP) pricing 2026: typically $100-200 per user per month; standard managed $110-175, security bundles $200-275.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.ninjaone.com/blog/managed-services-pricing-strategies ; https://www.n-able.com/blog/msp-pricing-guide",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-24",
+   "claim": "Microsoft CSP reseller margins on Microsoft 365 estimated 10-20%; MSP total margin with bundled services 25-40%; margin comes from wholesale discount, not markup.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://redresscompliance.com/microsoft-csp-partner-margins.html ; https://konabayev.com/blog/microsoft-csp-program-guide/",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-25",
+   "claim": "Lindy AI (agent platform): Plus $29.99, Pro $99.99, Max $199.99 per user/mo with credit allowances; heavy recurring tasks can burn thousands of credits.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://zapier.com/blog/lindy-pricing/ ; https://www.eesel.ai/blog/lindy-ai-pricing",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-26",
+   "claim": "St. Louis Fed / Bick-Blandin-Deming tracker: generative AI saved ~1.97% of work hours for Office and Administrative Support occupations in Q2 2026 (self-reported).",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://fred.stlouisfed.org/data/RPSGENAITSOCC17",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-27",
+   "claim": "SPI Research 2025: average project margin ~37.7%; billable utilization 66.4% vs 75% target.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.certinia.com/blog/analyzing-the-2026-spi-research-professional-services-maturity-benchmark-report/ ; https://www.teamwork.com/resources/spi-ai-benchmark/",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-28",
+   "claim": "Fractional Chief AI Officer: Kompella reported at $10,000/mo for one day a week (secondary); GoFractional $8,400-14,000/mo at $150-250/hr.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://sagnikbhattacharya.com/blog/fractional-chief-ai-officer ; https://www.gofractional.com/insights/rates/chief-ai-officer",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-29",
+   "claim": "Lilach Bullock's own pages give small-business AI retainers of GBP 1,000-6,000/mo (and GBP 400-1,000 for light retainers); the USD $1,200-7,500 range cited in doc 01 was not found.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.lilachbullock.com/how-much-does-an-ai-consultant-cost-2026/ (via search)",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "financial-E-30",
+   "claim": "Loaded cost per delivered agent-manager hour (estimate): $45 low / $60 mid / $80 high.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Wage $28-40/hr (E-14) cross-checked with BLS 43-6011 median $33.80 (E-12). Loading: wages = 70% of compensation (E-13) gives x1.43; part-time staff with thinner benefits x1.2. Loaded $34-57/hr. Divide by delivery utilization 0.75 (SPI average 66%, target 75%, E-27): $45-76; round to $45/60/80. Firm's own loaded cost is a day-one gap."
+  },
+  {
+   "id": "financial-E-31",
+   "claim": "Loaded cost per delivered builder hour (estimate): $75 low / $100 mid / $130 high.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Assumes a technical builder at $45-70/hr wage (no public wage data gathered; estimate) x1.25-1.43 loading / 0.75 utilization = $75-133. Amanda building first: opportunity cost is higher (bootcamp facilitation is the alternative use of her hours, doc 02); not priced here. Gap."
+  },
+  {
+   "id": "financial-E-32",
+   "claim": "Delivery hours per agent per month (estimate): Managed (monitoring, fixes, connector/model updates, monthly note) 1.5-3h, mid 2.25h; Reviewed (Managed plus an EA agent manager reviewing outputs ~10-15 min per working day) 4-7h, mid 5.5h; Maintenance-only (break-fix on request) 0.75-1h.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Monitoring 0.5-1h + fixes/updates amortized 0.5-1.5h + note 0.5h = 1.5-3h. Review: 10-15 min x 21 working days = 3.5-5.25h added to ~1-2h managed base. No T1 run or incident data (doc 04 records none)."
+  },
+  {
+   "id": "financial-E-33",
+   "claim": "Model/API run cost per agent per month (estimate): $5-50; mid $25.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Sonnet 5 at $2/$10 per M tokens (E-10). Light daily briefing: 30 runs x (60k in + 5k out) = 1.8M in ($3.60) + 0.15M out ($1.50) = ~$5. Heavy nightly inbox triage: 30 x (300k in + 30k out) = 9M ($18) + 0.9M ($9) = ~$27; plus Managed Agents runtime 30 x 0.5h x $0.08 = $1.20 (E-11); headroom for retries/Opus calls to $50. Only applies where the firm, not the client's seat, pays for runs."
+  },
+  {
+   "id": "financial-E-34",
+   "claim": "Build and discovery hours (estimate): discovery/audit 8-14h; Small agent (library skill adapted, 1-2 connectors, read-only) 8-12h; Medium (multi-connector, scheduled, drafts) 15-25h; Large (writes to systems of record, approval steps, custom logic) 35-60h.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Discovery: two 90-min interviews + workflow map + roadmap write-up + readout. Build sizes from doc 02's three build kinds and the agent types in doc 04; includes test, handover doc, client-account install. No T1 hours recorded (G-003)."
+  },
+  {
+   "id": "financial-E-35",
+   "claim": "Component contribution margins at the recommended prices (low/mid/high cost cases).",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "CM = (price - hours x cost/hr - run cost)/price. Discovery $2,500, 11h x $75/100/130: 67/56/43%. Build S $2,000 10h: 62/50/35%. M $5,000 20h: 70/60/48%. L $10,000 45h: 66/55/42%. Managed $450/agent, 2.25h x $45/60/80 + $25: 72/64/54%; at 3h + $50: 59/49/36%. Reviewed $1,200, 5.5h + $25: 77/70/61%; at 7h + $50: 70/61/49%. Maintenance-only $200/agent, 0.875h: 80/74/65%. Inputs E-30..E-34."
+  },
+  {
+   "id": "financial-E-36",
+   "claim": "Doc 01 maintenance-only plan ($500-1,000/mo for up to ~10 skills) is at or below cost if all 10 slots are used.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "10 skills x 0.875h (E-32) x $45/60/80 (E-30) = $394/525/700 cost. At $500: CM 21/-5/-40%. At $1,000: 61/48/30%. Break-even maintenance time at $500 and $60/hr = 0.83h per skill per month."
+  },
+  {
+   "id": "financial-E-37",
+   "claim": "Doc 01 a la carte build $500-1,500 per skill covers only 5-15 builder hours at the mid $100/hr cost, below the 15-25h estimated for a Medium agent.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "$500/$100 = 5h; $1,500/$100 = 15h at zero margin (E-1, E-31, E-34)."
+  },
+  {
+   "id": "financial-E-38",
+   "claim": "One full-time agent manager carries ~60 Managed agents or ~25 Reviewed agents (about 15-20 clients at 3-4 Managed agents, or 6-8 clients at 3-4 Reviewed agents); revenue capacity ~$27,000-30,000/mo vs ~$7,800/mo for an EA billing 120h at an assumed $65/hr.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Productive hours 173 x 0.8 = 138/mo. 138/2.25 = 61 Managed; 138/5.5 = 25 Reviewed. 61 x $450 = $27,450; 25 x $1,200 = $30,000. EA comparison uses an assumed $65/hr bill rate (firm's rate unknown, G-001). Range: at 3h/agent 46 agents; at 7h 20 agents."
+  },
+  {
+   "id": "financial-E-39",
+   "claim": "Cannibalization model: an EA client buying 60h/mo whose agents absorb 10-25% of tasks loses the firm $330-1,125/mo revenue and $42-405/mo gross profit at $55-75/hr; three Managed agents at $450 add $1,350 revenue and ~$870 contribution.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Hours lost = 60 x 10-25% = 6-15h. Revenue lost = hours x $55/65/75 (assumed bill rates, G-001). GP lost = hours x (rate - $48 loaded EA cost, E-30 pre-utilization mid). Agents: 3 x ($450 - (2.25h x $60 + $25)) = $870. Under hourly billing the client keeps the time saved unless agents are billed; under a flat bundle the firm keeps it."
+  },
+  {
+   "id": "financial-E-40",
+   "claim": "Package costs and margins (low/mid/high): Agent Care $1,200/mo (3 Managed agents) cost $401/510/655, CM 67/57/45%; Managed Agents $3,000/mo cost $950/1,225/1,585, CM 68/59/47%; EA + Agents $6,000/mo cost $2,355/2,893/3,533, CM 61/52/41%.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "Agent Care: 3 x 2.25h + 0.5h check-in at mgr $45/60/80 + $75 run. Managed Agents: 4 Managed x 2.25h + 1 Reviewed 5.5h + 0.5h check-in at mgr rate, + 2h change work at builder $75/100/130, + $125 run. EA + Agents: 40 EA hours x loaded $40/48/57 + 4 Managed x 2.25h at mgr rate + one Small build per quarter (10h x builder rate / 3) + $100 run. Inputs E-30..E-34."
+  },
+  {
+   "id": "financial-E-41",
+   "claim": "Pilot to milestone (3 clients in 6 months) at recommended prices: ~$37,500 one-time (3 x $2,500 discovery + 3 x two Medium builds) plus ~$9,000/mo recurring at three Managed Agents clients; needs ~150 builder hours (~25h/month over 6 months) mostly from Amanda.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "model",
+   "retrieved": "2026-12-21T02:30Z",
+   "recorded_by": "financial",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "One-time 3 x ($2,500 + 2 x $5,000) = $37,500. Hours 3 x (11 + 2 x 20) = 153h. Builder cost at $100 = $15,300 (opportunity cost of founder time if Amanda builds). Recurring 3 x $3,000 = $9,000 MRR, contribution ~$5,300 at mid (E-40)."
+  }
+ ],
+ "findings": [
+  {
+   "id": "financial-F-1",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "The market prices build-then-manage as a one-time setup (often with a paid, credited discovery) plus a recurring management fee; the firm's offer should use the same three-part shape (discovery, build, monthly management) rather than credits alone.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-17",
+    "E-18",
+    "E-20",
+    "E-21",
+    "E-23",
+    "E-2"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Buyers already recognise the shape, so the pricing argument is about levels, not structure; doc 01's credit-only tiers hide the management fee that is the recurring revenue.",
+   "driver": "economics",
+   "extra": {
+    "unit": "engagement",
+    "period": "2026",
+    "basis": "reported"
+   }
+  },
+  {
+   "id": "financial-F-2",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "The firm's draft a la carte price of $500-1,500 per skill sits well below the $2,000-8,000 setup band agencies publish and covers only 5-15 builder hours at an estimated $100/hr; Medium and Large agents need $3,500-6,000 and $8,000-15,000.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-1",
+    "E-20",
+    "E-17",
+    "E-37",
+    "E-34",
+    "E-31"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "At current a la carte prices builds lose money unless they are library skills reused with little change; size-based build fees fix that.",
+   "driver": "economics",
+   "extra": {
+    "unit": "agent build",
+    "period": "one-time",
+    "basis": "modeled",
+    "plan_vs_history": "plan $500-1,500/skill; market $2,000-8,000 setup; gap 2-5x"
+   }
+  },
+  {
+   "id": "financial-F-3",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "The draft maintenance-only plan ($500-1,000/mo flat for up to ~10 skills) is at or below cost at the $500 end if the slots are used; price maintenance per agent ($150-250, $500/mo minimum) instead.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-1",
+    "E-36",
+    "E-32",
+    "E-30"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "A flat plan with ten slots is the easiest place to lose margin quietly as clients add agents.",
+   "driver": "economics",
+   "extra": {
+    "unit": "agent-month",
+    "period": "monthly",
+    "basis": "modeled",
+    "plan_vs_history": "plan $50-100/skill-month; modeled cost $39-70/skill-month at 0.875h"
+   }
+  },
+  {
+   "id": "financial-F-4",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "Client-side platform seats (Claude Team $20-25, Premium $100-125; ChatGPT Business same; Copilot Business $21, M365 Copilot $30 per user per month) should be bought by the client in its own account and passed through at zero markup; firm-paid model usage is small ($5-50 per agent per month) and belongs inside the management fee up to a cap, with overage at cost plus 15%.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-6",
+    "E-7",
+    "E-8",
+    "E-9",
+    "E-10",
+    "E-33",
+    "E-5",
+    "E-24"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Reselling seats earns 10-20% at best (CSP precedent) and puts the firm on the hook for data and licence terms; the margin is in management, not in seats.",
+   "driver": "economics",
+   "extra": {
+    "unit": "user-month / agent-month",
+    "period": "monthly",
+    "basis": "reported"
+   }
+  },
+  {
+   "id": "financial-F-5",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "Recommended monthly management: Managed $350-600 per agent (headline $450), Reviewed by an EA agent manager $900-1,500 per agent (headline $1,200), Maintenance-only $150-250 per agent with a $500 minimum; contribution 50-70% at mid cost assumptions.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-35",
+    "E-32",
+    "E-30",
+    "E-18",
+    "E-2",
+    "E-17",
+    "E-21"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Per-agent management with a human-review tier is how an EA firm's know-how gets paid for monthly; the Reviewed tier is the differentiator rivals without EAs cannot staff.",
+   "driver": "economics",
+   "extra": {
+    "unit": "agent-month",
+    "period": "monthly",
+    "basis": "modeled"
+   }
+  },
+  {
+   "id": "financial-F-6",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "The single assumption that breaks the model is delivery hours per agent per month: at 3h instead of 2.25h a $450 Managed agent falls to 36-59% contribution, and at $300 it falls to 3-38%; the firm has no recorded hours or incident rates for the agents it already runs.",
+   "confidence": "High",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-32",
+    "E-35",
+    "E-4"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The pilot must time-track every agent from day one; pricing below $400 per Managed agent is unsafe until it does.",
+   "driver": "economics",
+   "extra": {
+    "unit": "agent-month",
+    "period": "monthly",
+    "basis": "modeled"
+   }
+  },
+  {
+   "id": "financial-F-7",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "Loaded cost per delivered agent-manager hour is about $45-80 on the firm's own posted EA wages ($28-40/hr) and BLS loading (wages = 70% of compensation); builder cost is an estimate of $75-130 and Amanda's own time is unpriced.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-14",
+    "E-12",
+    "E-13",
+    "E-27",
+    "E-30",
+    "E-31"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Every margin in this file rests on these two numbers; the firm's actual loaded cost and builder rate are the first thing to confirm.",
+   "driver": "economics",
+   "extra": {
+    "unit": "hour",
+    "period": "2026",
+    "basis": "normalized"
+   }
+  },
+  {
+   "id": "financial-F-8",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "One full-time agent manager can carry about 60 Managed or 25 Reviewed agents (15-20 or 6-8 clients), roughly $27,000-30,000/mo of revenue capacity against ~$7,800/mo for an EA billing hours; the leverage is real only if hours per agent hold.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-38",
+    "E-32"
+   ],
+   "status": "open",
+   "contested_by": [],
+   "so_what": "This is the case for changing how the firm operates, and it is entirely modeled; a 3-client pilot will not test carrying capacity, only hours per agent.",
+   "driver": "economics",
+   "extra": {
+    "unit": "agent manager FTE",
+    "period": "monthly",
+    "basis": "modeled"
+   }
+  },
+  {
+   "id": "financial-F-9",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "Cannibalization is net positive only when agents are billed: displacing 10-25% of a 60-hour hourly client costs $330-1,125/mo revenue and $42-405 gross profit, while three Managed agents add $1,350 and ~$870 contribution; under pure hourly billing the client keeps the time saved, so agents should launch inside flat-rate bundles.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-39",
+    "E-3",
+    "E-26"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The flat-rate move and the agent offer should be the same decision; measured AI time savings for admin work are still small (about 2% of hours in Q2 2026), so near-term cannibalization is likely modest.",
+   "driver": "economics",
+   "extra": {
+    "unit": "client-month",
+    "period": "monthly",
+    "basis": "modeled"
+   }
+  },
+  {
+   "id": "financial-F-10",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "Outcome-based pricing has a precedent (Intercom Fin at $0.99 per resolution) but admin agents lack a countable, client-verified outcome; use it at most as a service credit (e.g. 10% back if scheduled runs miss more than 5% in a month), not as the price, in year one.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "E-22",
+    "E-3"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Avoids publishing an hours-saved number that doc 03 already warns against while billing is hourly.",
+   "driver": "economics",
+   "extra": {
+    "unit": "outcome",
+    "period": "monthly",
+    "basis": "reported"
+   }
+  },
+  {
+   "id": "financial-F-11",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "Three packages fit the evidence: Agent Care $1,200/mo (up to 3 agents managed, for alumni and existing builds), Managed Agents $3,000/mo (up to 4 Managed + 1 Reviewed agent + 2h changes; discovery $2,500 credited; builds by size), and EA + Agents $6,000/mo (40 EA hours + 4 Managed agents with the EA as agent manager + one Small build per quarter); modeled contribution 45-67%, 47-68% and 41-61%.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-40",
+    "E-35",
+    "E-1",
+    "E-16",
+    "E-17",
+    "E-19"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Gives the principal sellable prices that bracket doc 01's $2,500-6,500 tiers and tie the agent offer to the flat-rate EA plan.",
+   "driver": "economics",
+   "extra": {
+    "unit": "client-month",
+    "period": "monthly",
+    "basis": "modeled"
+   }
+  },
+  {
+   "id": "financial-F-12",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "Reaching the assumed milestone (3 clients in 6 months) at these prices brings ~$37,500 one-time and ~$9,000/mo recurring (~$5,300 contribution) but needs ~150 builder hours, about 25 hours a month of founder time alongside bootcamp facilitation; cash outlay is small, time is the capital at risk.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-41",
+    "E-1"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The constraint on the milestone is Amanda's hours, not money; $9,000 MRR does not yet fund a dedicated builder.",
+   "driver": "capital_risk",
+   "extra": {
+    "unit": "venture",
+    "period": "6 months",
+    "basis": "modeled"
+   }
+  },
+  {
+   "id": "financial-F-13",
+   "persona": "financial",
+   "phase": 2,
+   "statement": "Term structure should follow the VA and automation precedents: 3-month minimum on management, 5% off for 6-month and 10% off (or discovery waived) for 12-month prepaid terms; overage and change requests at $175-200/hr or at the build-size price.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-15",
+    "E-16",
+    "E-17",
+    "E-28",
+    "E-1"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Minimums protect the build cost recovery; discounting the term rather than the price keeps the per-agent rate card intact.",
+   "driver": "economics",
+   "extra": {
+    "unit": "contract",
+    "period": "term",
+    "basis": "reported"
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "financial-C-1",
+   "description": "Doc 01 cites 'small business AI consultant retainer $1,200-7,500/mo (Lilach Bullock 2026)'; the source's own pages give GBP 1,000-6,000 (and GBP 400-1,000 light retainers), with no USD $1,200-7,500 range found.",
+   "evidence_ids": [
+    "E-2",
+    "E-29"
+   ],
+   "values": [
+    {
+     "source_tier": "T1",
+     "value": "$1,200-7,500/mo"
+    },
+    {
+     "source_tier": "T3",
+     "value": "GBP 1,000-6,000/mo"
+    }
+   ],
+   "confidence_real": "Low",
+   "likely_cause": "definition",
+   "public_disclosure_relevant": false,
+   "raised_by": "financial",
+   "resolution": null,
+   "resolved_by": null,
+   "ruling_id": null
+  },
+  {
+   "id": "financial-C-2",
+   "description": "Doc 01 lists Alpenglow AI at $1,200 setup per system and $250/mo per system maintenance; public sources reachable today confirm only the $750 credited audit and a $175/hr average.",
+   "evidence_ids": [
+    "E-2",
+    "E-18"
+   ],
+   "values": [
+    {
+     "source_tier": "T1",
+     "value": "$1,200 setup, $250/mo per system"
+    },
+    {
+     "source_tier": "T3",
+     "value": "$750 audit confirmed; setup and maintenance not found"
+    }
+   ],
+   "confidence_real": "Low",
+   "likely_cause": "unknown",
+   "public_disclosure_relevant": false,
+   "raised_by": "financial",
+   "resolution": null,
+   "resolved_by": null,
+   "ruling_id": null
+  }
+ ],
+ "gaps": [
+  {
+   "id": "financial-G-1",
+   "expected": "A published per-agent or per-workflow monthly management price from a US EA or VA firm offering AI agents",
+   "why_expected": "The idea's closest peers would be VA firms adding managed AI",
+   "searched": [
+    "WebSearch: managed AI agents per agent per month",
+    "BELAY, Time etc, Prialto pricing searches"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "financial-G-2",
+   "expected": "CJ Wray discovery and care-plan prices ($150; $350/$500/$950)",
+   "why_expected": "Cited in doc 01 as published pricing",
+   "searched": [
+    "WebSearch CJ Wray care plan pricing"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "The URL or screenshot behind doc 01's CJ Wray figures"
+  },
+  {
+   "id": "financial-G-3",
+   "expected": "Firm's loaded cost per hour for EAs and for a builder, and Amanda's own hourly opportunity cost",
+   "why_expected": "Every contribution margin depends on it (see G-003 at intake)",
+   "searched": [
+    "documents 01-04",
+    "public Hamilton Raye job postings"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Payroll cost per EA hour incl. benefits; intended builder pay; hours Amanda can give per month"
+  },
+  {
+   "id": "financial-G-4",
+   "expected": "Run logs, hours spent and incident counts for the firm's existing agents (e.g. nightly inbox triage)",
+   "why_expected": "The firm already runs agents (doc 04); that is the only T1 source for hours per agent per month",
+   "searched": [
+    "document 04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "One month of time tracked on maintaining 3-5 internal agents and how often each broke"
+  },
+  {
+   "id": "financial-G-5",
+   "expected": "Primary pages for BLS OES current release, offstagelabs.com and gigabit.agency pricing",
+   "why_expected": "Primary wage data and named agency price sheets",
+   "searched": [
+    "WebFetch bls.gov, offstagelabs.com, gigabit.agency: host not reachable from this session"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "financial-H-1",
+   "phase": 2,
+   "from": "financial",
+   "to": "options-tradeoffs",
+   "item": "Use the Managed Agents package ($2,500 credited discovery, builds by size, $3,000/mo) as the pilot price, with a founding-client discount of at most 20% in exchange for time-tracking, a case study and a 6-month term.",
+   "why": "The pilot must test the price, not a giveaway, and must produce hours-per-agent data (the model's breaking assumption).",
+   "status": "open"
+  },
+  {
+   "id": "financial-H-2",
+   "from": "financial",
+   "to": "employee",
+   "phase": 2,
+   "item": "Agent-manager carrying capacity of ~60 Managed or ~25 Reviewed agents at $45-80 loaded per hour; check whether EAs at $28-40/hr will take the role and what pay step it needs.",
+   "why": "Capacity and pay set the margin and the cannibalization story.",
+   "status": "open"
+  },
+  {
+   "id": "financial-H-3",
+   "from": "financial",
+   "to": "technical-feasibility",
+   "phase": 2,
+   "item": "Validate 1.5-3 hours per Managed agent per month and $5-50 run cost; what monitoring tooling exists across client-owned Claude/ChatGPT/Copilot accounts.",
+   "why": "Hours per agent is the single assumption that breaks the unit economics.",
+   "status": "open"
+  },
+  {
+   "id": "financial-H-4",
+   "from": "financial",
+   "to": "customer-buyer",
+   "phase": 2,
+   "item": "Test willingness to pay $450 per managed agent and $3,000/mo for a 5-agent package versus doc 01's $2,500-6,500 credit tiers.",
+   "why": "No price has been put to a buyer; economics driver stays at 'modeled'.",
+   "status": "open"
+  },
+  {
+   "id": "financial-H-5",
+   "from": "financial",
+   "to": "regulatory-policy",
+   "phase": 2,
+   "item": "Service-credit SLA (10% credit if >5% of scheduled runs miss) and zero-markup pass-through of client-owned seats: check liability and platform terms.",
+   "why": "Pricing recommendation assumes the client owns accounts and the firm does not resell licences.",
+   "status": "open"
+  }
+ ],
+ "pricing_architecture": [
+  {
+   "component": "Paid discovery / agent audit",
+   "recommended_price": "$1,500-3,500 (headline $2,500), credited to the build if signed within 30 days",
+   "unit": "per client engagement",
+   "includes": "two interviews, workflow map, ranked agent roadmap with sizes and prices",
+   "delivery_hours_D": "8-14 builder hours",
+   "loaded_cost_per_hour": "$75-130 (E-31, estimate)",
+   "contribution_margin": "43-67% at $2,500 (mid 56%)",
+   "comparables": [
+    "Alpenglow $750 audit credited (E-18)",
+    "XRAY $12,500 Solution Design credited (E-17)",
+    "CJ Wray $150 (doc 01, unverified, G-2)"
+   ],
+   "evidence_ids": [
+    "E-18",
+    "E-17",
+    "E-34",
+    "E-35"
+   ],
+   "notes": "Waive or discount for existing EA clients only as a credit, never free; it qualifies the buyer."
+  },
+  {
+   "component": "Build fee, Small agent",
+   "recommended_price": "$1,500-2,500 (headline $2,000); library skill adapted",
+   "unit": "per agent",
+   "includes": "1-2 connectors, read-only or drafts, install in client account, handover note",
+   "delivery_hours_D": "8-12",
+   "loaded_cost_per_hour": "$75-130",
+   "contribution_margin": "35-62% (mid 50%)",
+   "comparables": [
+    "firm a la carte $500-1,500 (E-1)",
+    "agency SMB setup $2,000-8,000 (E-20)"
+   ],
+   "evidence_ids": [
+    "E-1",
+    "E-20",
+    "E-34",
+    "E-35"
+   ],
+   "notes": "Margin rises with reuse of the Tier 1 library (doc 02)."
+  },
+  {
+   "component": "Build fee, Medium agent",
+   "recommended_price": "$3,500-6,000 (headline $5,000)",
+   "unit": "per agent",
+   "includes": "multi-connector, scheduled, drafts for approval (e.g. inbox triage, travel tracker)",
+   "delivery_hours_D": "15-25",
+   "loaded_cost_per_hour": "$75-130",
+   "contribution_margin": "44-70% (mid 60% at $5,000)",
+   "comparables": [
+    "agency per-workflow setup $3,000-10,000 (E-20)",
+    "XRAY $250/hr (E-17)"
+   ],
+   "evidence_ids": [
+    "E-20",
+    "E-17",
+    "E-34",
+    "E-35"
+   ],
+   "notes": ""
+  },
+  {
+   "component": "Build fee, Large agent",
+   "recommended_price": "$8,000-15,000 (headline $10,000)",
+   "unit": "per agent",
+   "includes": "writes to systems of record (accounting, CRM, contracts), approval steps, custom logic",
+   "delivery_hours_D": "35-60",
+   "loaded_cost_per_hour": "$75-130",
+   "contribution_margin": "42-70% (mid 55% at $10,000)",
+   "comparables": [
+    "agency mid-market setup $5,000-20,000 (E-20)"
+   ],
+   "evidence_ids": [
+    "E-20",
+    "E-34",
+    "E-35"
+   ],
+   "notes": "Quote after discovery only."
+  },
+  {
+   "component": "Monthly management, Managed tier",
+   "recommended_price": "$350-600 per agent per month (headline $450)",
+   "unit": "agent-month",
+   "includes": "run monitoring, fixes, connector and model updates, monthly note; firm-paid run cost up to $50",
+   "delivery_hours_D": "1.5-3 (mid 2.25)",
+   "loaded_cost_per_hour": "$45-80 agent manager (E-30)",
+   "contribution_margin": "54-72% at $450 and 2.25h; 36-59% at 3h",
+   "comparables": [
+    "Alpenglow $250/mo per system (doc 01, unverified)",
+    "CJ Wray care plans $350-950 (doc 01, unverified)",
+    "managed SaaS agent $300-1,000 (E-21)",
+    "MSP $100-200 per user (E-23)"
+   ],
+   "evidence_ids": [
+    "E-32",
+    "E-30",
+    "E-35",
+    "E-21",
+    "E-23",
+    "E-2"
+   ],
+   "notes": "Do not go below $400 until hours per agent are measured."
+  },
+  {
+   "component": "Monthly management, Reviewed tier (EA agent manager in the loop)",
+   "recommended_price": "$900-1,500 per agent per month (headline $1,200)",
+   "unit": "agent-month",
+   "includes": "Managed tier plus an EA reviewing or approving outputs each working day",
+   "delivery_hours_D": "4-7 (mid 5.5)",
+   "loaded_cost_per_hour": "$45-80",
+   "contribution_margin": "61-77% at $1,200 and 5.5h; 49-70% at 7h",
+   "comparables": [
+    "agency-built agent $1,000-5,000/mo (E-21)",
+    "EA hours $36-50/hr market (E-15, E-16)"
+   ],
+   "evidence_ids": [
+    "E-32",
+    "E-30",
+    "E-35",
+    "E-21",
+    "E-15",
+    "E-16"
+   ],
+   "notes": "The EA-native differentiator; equivalent to ~$170-220 per review hour."
+  },
+  {
+   "component": "Maintenance-only",
+   "recommended_price": "$150-250 per agent per month, $500 minimum",
+   "unit": "agent-month",
+   "includes": "break-fix on request, no daily monitoring, no new builds",
+   "delivery_hours_D": "0.75-1",
+   "loaded_cost_per_hour": "$45-80",
+   "contribution_margin": "47-86% (mid ~74% at $200)",
+   "comparables": [
+    "doc 01 $500-1,000 flat for ~10 skills (E-1)",
+    "XRAY Maintenance $2,500/mo annual (E-17)"
+   ],
+   "evidence_ids": [
+    "E-1",
+    "E-17",
+    "E-36"
+   ],
+   "notes": "Replace doc 01's flat 10-slot plan (negative at $500 mid case, E-36)."
+  },
+  {
+   "component": "Platform seats (Claude, ChatGPT, Copilot)",
+   "recommended_price": "Pass-through, client buys directly, 0% markup",
+   "unit": "user-month",
+   "includes": "Claude Team $20-25 / Premium $100-125; ChatGPT Business $20-25 / Premium $100-125; Copilot Business $21 ($18 promo to 2026-12-31); M365 Copilot $30",
+   "delivery_hours_D": "0 (setup time sits in build)",
+   "loaded_cost_per_hour": "n/a",
+   "contribution_margin": "0% by design",
+   "comparables": [
+    "CSP reseller margin 10-20% (E-24)"
+   ],
+   "evidence_ids": [
+    "E-6",
+    "E-7",
+    "E-8",
+    "E-24",
+    "E-5"
+   ],
+   "notes": "Client-owned accounts match doc 02's governance rule."
+  },
+  {
+   "component": "Model/API usage and runtime paid by the firm",
+   "recommended_price": "Included up to $50 per agent per month; overage at cost + 15%",
+   "unit": "agent-month",
+   "includes": "Sonnet 5 $2/$10 per M tokens; Managed Agents $0.08/session-hour; Copilot Studio $0.01/credit",
+   "delivery_hours_D": "0",
+   "loaded_cost_per_hour": "n/a",
+   "contribution_margin": "~13% on overage; cost absorbed in management fee otherwise",
+   "comparables": [
+    "Copilot Studio packs $200/25,000 credits (E-9)",
+    "Lindy $30-200 per user (E-25)"
+   ],
+   "evidence_ids": [
+    "E-10",
+    "E-11",
+    "E-9",
+    "E-33",
+    "E-25"
+   ],
+   "notes": "Typical $5-50 per agent; cap protects against heavy-loop agents."
+  },
+  {
+   "component": "Seats / additional executives served by one agent",
+   "recommended_price": "+$100-200 per additional executive per month on a Managed agent; +$300-500 on a Reviewed agent",
+   "unit": "executive-month",
+   "includes": "extra profile, preferences, review load",
+   "delivery_hours_D": "0.5-1 (Managed), 2-3 (Reviewed)",
+   "loaded_cost_per_hour": "$45-80",
+   "contribution_margin": "~50-70% (D)",
+   "comparables": [
+    "MSP $100-200 per user (E-23)"
+   ],
+   "evidence_ids": [
+    "E-23",
+    "E-32"
+   ],
+   "notes": "Estimate; no direct comparable found."
+  },
+  {
+   "component": "Overage and change requests",
+   "recommended_price": "$175-200 per hour, or the build-size price for anything that is a new agent",
+   "unit": "hour",
+   "includes": "changes beyond the included 2h per month",
+   "delivery_hours_D": "as billed",
+   "loaded_cost_per_hour": "$75-130",
+   "contribution_margin": "35-63%",
+   "comparables": [
+    "XRAY $250/hr (E-17)",
+    "Alpenglow $175/hr average (E-18)",
+    "doc 01: overage at full rate"
+   ],
+   "evidence_ids": [
+    "E-17",
+    "E-18",
+    "E-1"
+   ],
+   "notes": ""
+  },
+  {
+   "component": "Outcome or value-based option",
+   "recommended_price": "Not as the price in year one; offer a 10% service credit if more than 5% of scheduled runs miss in a month",
+   "unit": "agent-month",
+   "includes": "",
+   "delivery_hours_D": "n/a",
+   "loaded_cost_per_hour": "n/a",
+   "contribution_margin": "reduces CM by up to 10 points in a bad month",
+   "comparables": [
+    "Intercom Fin $0.99 per outcome (E-22)"
+   ],
+   "evidence_ids": [
+    "E-22",
+    "E-3"
+   ],
+   "notes": "Revisit per-item pricing (per brief, per invoice processed) once volumes are logged."
+  },
+  {
+   "component": "Hybrid EA + agents flat bundle",
+   "recommended_price": "$5,500-6,500 per month (headline $6,000) for 40 EA hours + up to 4 Managed agents + one Small build per quarter",
+   "unit": "client-month",
+   "includes": "EA acts as agent manager; one invoice",
+   "delivery_hours_D": "40 EA + 9 manager + ~3.3 builder per month",
+   "loaded_cost_per_hour": "EA $40-57, manager $45-80, builder $75-130",
+   "contribution_margin": "41-61% (mid 52%)",
+   "comparables": [
+    "Prialto flat $1,500 (E-16)",
+    "US EA agency retainers $3,000-7,500 (search)",
+    "doc 01 Transform $6,500 (E-1)"
+   ],
+   "evidence_ids": [
+    "E-40",
+    "E-16",
+    "E-1",
+    "E-3"
+   ],
+   "notes": "Ties to the flat-rate move; the firm's EA bill rate is unknown (G-001)."
+  },
+  {
+   "component": "Term discounts and minimums",
+   "recommended_price": "3-month minimum; 6-month 5% off; 12-month 10% off or discovery waived; pay monthly in advance",
+   "unit": "contract",
+   "includes": "one-month capped rollover of change hours (doc 01)",
+   "delivery_hours_D": "n/a",
+   "loaded_cost_per_hour": "n/a",
+   "contribution_margin": "5-10 points lower on discounted terms",
+   "comparables": [
+    "BELAY 90-day minimum (E-15)",
+    "Prialto setup waived on 1-year (E-16)",
+    "XRAY 3-month minimum, annual maintenance (E-17)"
+   ],
+   "evidence_ids": [
+    "E-15",
+    "E-16",
+    "E-17"
+   ],
+   "notes": ""
+  }
+ ],
+ "packages": [
+  {
+   "name": "Agent Care",
+   "price": "$1,200/mo, 3-month minimum",
+   "for": "bootcamp alumni and clients with agents already built",
+   "includes": "up to 3 agents on the Managed tier, monthly check-in, run cost to $50/agent; extra agents $350/mo; builds priced separately by size",
+   "modeled_cost_month": "$401 / $510 / $655 (low/mid/high)",
+   "contribution_margin": "67% / 57% / 45%",
+   "evidence_ids": [
+    "E-40"
+   ]
+  },
+  {
+   "name": "Managed Agents",
+   "price": "$3,000/mo, 6-month term (annual 10% off), plus $2,500 discovery credited and builds by size (S $2,000, M $5,000, L $10,000+)",
+   "for": "new companies of 10-500 people and existing EA clients wanting agents without more EA hours",
+   "includes": "up to 4 Managed agents + 1 Reviewed agent, 2 change hours a month, monthly report",
+   "modeled_cost_month": "$950 / $1,225 / $1,585",
+   "contribution_margin": "68% / 59% / 47%",
+   "evidence_ids": [
+    "E-40",
+    "E-35"
+   ]
+  },
+  {
+   "name": "EA + Agents",
+   "price": "$6,000/mo flat, 6-month term; first agent set built at $5,000 one-time or waived on 12 months",
+   "for": "existing hourly EA clients moving to flat rate",
+   "includes": "40 EA hours, the EA as agent manager for up to 4 Managed agents, one Small build per quarter",
+   "modeled_cost_month": "$2,355 / $2,893 / $3,533",
+   "contribution_margin": "61% / 52% / 41%",
+   "evidence_ids": [
+    "E-40",
+    "E-39"
+   ]
+  }
+ ]
+}

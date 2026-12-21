@@ -1,0 +1,364 @@
+{
+ "persona_id": "product-positioning",
+ "competence": "Low",
+ "competence_rationale": "The offer has no buyers yet and no buyer words were supplied; all public evidence is vendor or affiliate marketing (T3, reliability C-D). The comparison table is built from rival pricing, and which phrase a buyer repeats is inference throughout.",
+ "evidence": [
+  {
+   "id": "product-positioning-E-1",
+   "claim": "AI chief-of-staff offers found: one founder-focused vendor page $2,000 one-time setup then $500/month, month-to-month (testimonial still placeholder); a Go High Level build from $2,500 one-time; Carly from $35/month; a listing for an embedded AI chief-of-staff function across an exec team at $15,000/month; a human EA cited at $50,000-80,000 a year",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://chiefof-website.pages.dev/founders ; https://tsai-site.vercel.app/ai-chief-of-staff ; https://usecarly.com/blog/best-ai-chief-of-staff/ ; https://www.asianefficiency.com/technology/an-ai-executive-assistant-for-every-employee-the-team-wide-advantage-most-companies-miss/ (read via web-search summary; vendor and affiliate pages, Apr-Oct 2026; each figure single-source)",
+   "retrieved": "2026-12-21T12:00Z",
+   "recorded_by": "product-positioning",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "product-positioning-E-2",
+   "claim": "'Managed AI agents' is vendor marketing language with no settled definition; one agency defines 'managed' as a human team staying accountable for the agent working continuously; Pax8 frames it as providers building and running agents for clients, shifting AI from one-time projects to repeatable services",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://noctua-growth.netlify.app/blog/what-are-managed-ai-agents/ ; https://www.pax8.com/blog/how-to-build-a-purpose-built-ai-agent/ ; https://www.techradar.com/pro/managed-intelligence-providers-are-the-next-phase-in-ai-evolution-heres-what-smbs-need-to-know (web-search summary)",
+   "retrieved": "2026-12-21T12:00Z",
+   "recorded_by": "product-positioning",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "product-positioning-E-3",
+   "claim": "No 2026 per-month price found for a human-plus-AI executive assistant bundle; Athena (Sidekick) and Boldly (Copilot) are described as attempts to hold premium pricing by pairing human judgment with AI, with no figures; Athena $3,000/month on 12-month term ($3,600 without), Boldly 40 hrs $2,520-2,600",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://sacra.com/chat/h/c10358d4-4298-4bdf-907a-e7aa3853b03e/ ; https://www.athena.com/pricing ; https://www.usecarly.com/blog/athena-alternatives/ (web-search summary; Sacra page is an AI-generated summary)",
+   "retrieved": "2026-12-21T12:00Z",
+   "recorded_by": "product-positioning",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "product-positioning-E-4",
+   "claim": "Skeptic's anecdote: a client paid $12,000/month to an agency for 'ongoing maintenance' on a workflow untouched for 11 months, replaced for $600/month; guides say a maintenance retainer is justified only when the improvement list keeps growing or the AI replies to customers unsupervised",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://chat.skool.com/ai-automation-society/found-a-client-paying-12kmonth-to-an-agency-for-ongoing-maintenance-the-workflow-hadnt-been-touched-in-11-months-took-over-for-600month ; https://sagnikbhattacharya.com/blog/ai-consulting-retainer-worth-it (anecdote from a competitor; no primary Reddit thread found)",
+   "retrieved": "2026-12-21T12:00Z",
+   "recorded_by": "product-positioning",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "product-positioning-E-5",
+   "claim": "Microsoft SMB data: 45% of SMB leaders say expanding team capacity with digital labor is a top priority in the next 12-18 months; Salesforce: more than half of SMBs lack in-house technical depth to set up agents; no survey found that tests which term buyers prefer (hire, digital employee, AI agent)",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/2025-WTI-SMB-Infographic.pdf ; https://salesforce.com/news/stories/smb-ai-trends (web-search summary; sample sizes and dates need checking)",
+   "retrieved": "2026-12-21T12:00Z",
+   "recorded_by": "product-positioning",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "product-positioning-F-1",
+   "persona": "product-positioning",
+   "phase": 1,
+   "statement": "'Administrative builders and managers' is the founder's description of the supplier's role, not of the buyer's outcome. A CEO or COO at a 10-500 person company would not say it back, and when they translate it they land on 'an AI consultant' or 'an IT contractor', whose public price points are $1,000-12,000 a month for agency retainers (market-competitive-E-31) and $950-2,000 a month for operate-only managed AI (market-competitive-E-3, E-5). It also hides the one thing Hamilton Raye has that those rivals lack, which is executive-admin domain knowledge and people. Rests on inference from how adjacent offers are described; no buyer words were supplied.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "market-competitive-E-31",
+    "market-competitive-E-3",
+    "market-competitive-E-5",
+    "product-positioning-E-2"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Retire it as external copy. Keep it as the internal operating model. Using it in a pitch invites a consultant-style scope-and-hours comparison and a 'why not our IT provider' question.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "buyer_type": "CEO/COO, 10-500 staff",
+    "dimension": "brand",
+    "vs": "AI consultant / IT managed service provider",
+    "paid_for": "untested"
+   }
+  },
+  {
+   "id": "product-positioning-F-2",
+   "persona": "product-positioning",
+   "phase": 1,
+   "statement": "'Managed agents' is a vendor and IT-channel term with no agreed meaning (Pax8, agencies, Cloudways all use it differently). A buyer who hears it asks 'is this IT support for AI?' and compares it with an MSP operate fee ($950-2,000 a month) or a per-agent fee ($250-500 a month), not with an EA. It also says nothing about executive admin, so the offer loses its domain. It is accurate for the delivery layer and for the invoice line.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "product-positioning-E-2",
+    "market-competitive-E-3",
+    "market-competitive-E-6",
+    "market-competitive-E-11"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Use 'managed agents' only as the billing and scope unit (per agent per month), never as the headline. As a headline it anchors the price at $250-1,000 a month and pulls the Pax8-enabled local MSP into the conversation.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "buyer_type": "CEO/COO, 10-500 staff",
+    "dimension": "price",
+    "vs": "IT MSP managed AI ops; per-agent automation agencies",
+    "paid_for": "untested"
+   }
+  },
+  {
+   "id": "product-positioning-F-3",
+   "persona": "product-positioning",
+   "phase": 1,
+   "statement": "'AI chief of staff' is already a crowded software and productized-service label, with prices from $35 a month, to $500 a month plus $2,000 setup, to $15,000 a month for an embedded function (E-1). A CEO hears either a $20-50 software seat or a senior hire, so the price anchors split and neither fits a $2,500-6,500 offer. It also over-promises scope: a chief of staff is strategic and cross-functional, while the firm's proven agents are executive admin (briefings, inbox, travel, transcripts, recaps; market-competitive-E-2). Of the five framings this is the one most likely to trigger a software price comparison.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "product-positioning-E-1",
+    "market-competitive-E-2",
+    "market-competitive-E-37"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Avoid as the category name. It could work as a named tier for a single executive later, once scope really does reach chief-of-staff work.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "buyer_type": "CEO/COO, 10-500 staff",
+    "dimension": "brand",
+    "vs": "AI chief-of-staff software and productized services",
+    "paid_for": "untested"
+   }
+  },
+  {
+   "id": "product-positioning-F-4",
+   "persona": "product-positioning",
+   "phase": 1,
+   "statement": "'EA + agents' (equally 'digital EA team') is the framing a buyer repeats most easily because it is one sentence and names a thing they already know. It also forces the direct comparison the council expected: buyers will weigh it against a human EA at $2,600 for 40 hours at Boldly (market-competitive-E-20) or $3,000-3,600 a month at Athena (E-3), and against Magic's $99-a-week agent plan (market-competitive-E-24). That comparison is favourable only if the agents are priced as an increment to an EA plan the client already buys, and unfavourable if sold standalone at $2,500+. The weakness is that every EA firm now says its EAs use AI (76.9% of admin professionals use AI, market-competitive-E-27; Athena, BELAY, Prialto), so 'EA + AI' alone is not a difference. The wedge is 'agents we built and maintain', made visible: named agents, a run log, a monthly change report.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "product-positioning-E-3",
+    "market-competitive-E-20",
+    "market-competitive-E-24",
+    "market-competitive-E-27",
+    "market-competitive-F-3",
+    "market-competitive-F-7"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "This is the right comparison to invite for existing EA clients: anchored on the EA plan they pay, the agents are a delta of a few hundred to about a thousand dollars a month and the pitch is hours returned. It is the wrong frame for a new company with no EA, where it reads as an expensive EA.",
+   "driver": "problem_demand",
+   "extra": {
+    "buyer_type": "CEO/COO; existing EA client",
+    "dimension": "price",
+    "vs": "human EA $2,520-3,600/mo; Magic Agent ~$429/mo",
+    "paid_for": "untested"
+   }
+  },
+  {
+   "id": "product-positioning-F-5",
+   "persona": "product-positioning",
+   "phase": 1,
+   "statement": "No framing has buyer-side proof. Buyer words in the supplied documents are absent (docs 01-04 carry the founder's and AC's language, not client language), no survey tests terms like 'digital employee' versus 'AI agent' (E-5), and the best public hint is demand for added capacity (45% of SMB leaders) and a technical-skills gap (more than half lack depth). Every statement about which phrase a buyer 'says back' above is inferred, and should be tested with the firm's own clients before any name is fixed.",
+   "confidence": "High",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "product-positioning-E-5"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The naming question is cheaply testable at pilot time: show 5-8 existing EA clients and bootcamp alumni two one-line descriptions and record which they paraphrase unprompted and what price they name.",
+   "driver": "problem_demand",
+   "extra": {
+    "buyer_type": "CEO/COO",
+    "dimension": "brand",
+    "vs": "n/a",
+    "paid_for": "untested"
+   }
+  },
+  {
+   "id": "product-positioning-F-6",
+   "persona": "product-positioning",
+   "phase": 1,
+   "statement": "The 'managed' half of the offer is the part buyers doubt. Competitor commentary treats ongoing maintenance retainers as worth paying only if the list of improvements keeps growing or the agent acts unsupervised, and cites a case of $12,000 a month for an untouched workflow replaced for $600 (E-4, an anecdote from a rival). Executive-admin agents (briefing, inbox, travel) do change with tools and models, which supports a run-and-improve story, but the buyer must see work done each month.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "product-positioning-E-4",
+    "market-competitive-F-4"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Put a monthly deliverable in the offer (change log, hours returned, new or adjusted agent) so the buyer can see what the management fee buys. This is also the defence against the 'untouched workflow' objection.",
+   "driver": "economics",
+   "extra": {
+    "buyer_type": "CEO/COO",
+    "dimension": "service",
+    "vs": "cheaper take-over maintainers",
+    "paid_for": "untested"
+   }
+  },
+  {
+   "id": "product-positioning-F-7",
+   "persona": "product-positioning",
+   "phase": 1,
+   "statement": "Recommended category and name. External name: 'EA + agents', with the working label 'your EA team, plus agents we build and run'. Category sentence for the buyer: 'executive support, staffed with people and AI agents, for one flat monthly fee'. Delivery and billing name: 'managed agents' (per agent or per workflow per month). Retire 'administrative builders and managers' externally. One-sentence positioning: 'Hamilton Raye runs your executives' daily admin with an EA and a set of AI agents we have already built and run for ourselves, and we keep them working for one flat monthly fee.' Confidence is limited by the absence of any buyer test.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "product-positioning-E-1",
+    "product-positioning-E-2",
+    "product-positioning-E-3",
+    "market-competitive-F-3",
+    "market-competitive-F-5",
+    "market-competitive-E-2"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "For existing EA clients: sell as a flat-rate EA plan plus agents (option 4). For bootcamp alumni: sell the same agents as a per-agent monthly care fee after the build (option 2/3). The name change is free; the pricing anchors follow from it.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "buyer_type": "existing EA client; bootcamp alumnus",
+    "dimension": "brand",
+    "vs": "human EA; AI automation agency; IT MSP",
+    "paid_for": "untested"
+   }
+  }
+ ],
+ "gaps": [
+  {
+   "id": "product-positioning-G-1",
+   "expected": "Buyer-language evidence: discovery-call transcripts, proposal feedback or bootcamp alumni comments in which clients describe what they want in their own words",
+   "why_expected": "The firm runs discovery calls and bootcamps; the seat brief starts with customer notes",
+   "searched": [
+    "documents/01-04 (founder and AC language only)",
+    "web search for reviews and forum threads on managed agents"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Three to five client or alumni quotes (anonymised) on what they asked for or what they believed they were buying; the discovery-call recaps in the CRM.",
+   "tier": "1",
+   "tier_rationale": null
+  },
+  {
+   "id": "product-positioning-G-2",
+   "expected": "Published price for a human-plus-AI EA bundle from Athena, Boldly or Prialto",
+   "why_expected": "Both firms advertise AI-assisted EAs",
+   "searched": [
+    "Athena and Boldly pricing pages via search",
+    "hybrid EA pricing search"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "product-positioning-G-3",
+   "expected": "Primary buyer threads (Reddit, Clutch, G2) about AI agencies' ongoing retainers",
+   "why_expected": "Seat brief names these as the place buyer words live",
+   "searched": [
+    "one search for Reddit threads returned blogs and a Skool post, not Reddit"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "product-positioning-G-4",
+   "expected": "A survey testing buyer preference between 'digital employee', 'AI agent', 'managed agents' and 'AI assistant'",
+   "why_expected": "Needed to settle naming without a test",
+   "searched": [
+    "one search on SMB terminology"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "product-positioning-H-1",
+   "phase": 1,
+   "from": "product-positioning",
+   "to": "customer-buyer",
+   "item": "Test 'EA + agents' against 'managed agents' and 'AI chief of staff' from the buyer's chair: which would the buyer repeat to a colleague, and what number do they name for each?",
+   "why": "Findings 1-4 are inferred; the buyer seat holds the only chance of a first-person reaction before the pilot",
+   "status": "open"
+  },
+  {
+   "id": "product-positioning-H-2",
+   "phase": 1,
+   "from": "product-positioning",
+   "to": "financial",
+   "item": "Price the offer as an increment on the flat EA plan (agents per EA) as well as standalone per-agent care fees; show the human-review hours per agent behind each",
+   "why": "The framing recommended in F-4 and F-7 only works if the increment is a fraction of the EA plan",
+   "status": "open"
+  },
+  {
+   "id": "product-positioning-H-3",
+   "phase": 1,
+   "from": "market-competitive",
+   "to": "product-positioning",
+   "item": "Draft tiers at $2,500+ will be compared with a 40-hour US EA, not software; test positioning as 'your EA plus agents we run' vs 'agents as a service'.",
+   "why": "Price ladder in market-competitive F-3",
+   "status": "answered"
+  }
+ ],
+ "handoff_answers": [
+  {
+   "handoff_id": "market-competitive-H-3",
+   "status": "answered",
+   "answer": "Yes, the buyer will compare against a human EA when the offer is framed as 'EA + agents' or 'digital EA team', and that frame is the one a buyer repeats easiest (F-4). It is favourable only as an increment on an EA plan the client already pays (existing EA clients), and unfavourable standalone at $2,500+ for a company with no EA. 'Agents as a service' (managed agents) triggers an MSP or per-agent comparison at $250-2,000 a month (F-2) and loses the executive-admin domain. Recommendation: lead with 'EA + agents' for existing EA clients, price it as an increment, and keep 'managed agents' as the billing unit (F-7). Inferred; untested with buyers (G-1, F-5).",
+   "finding_ids": [
+    "product-positioning-F-2",
+    "product-positioning-F-4",
+    "product-positioning-F-7"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "framing": "administrative builders and managers",
+   "buyer_says_back": "unlikely: sounds like an AI consultant",
+   "price_comparison_triggered": "AI agency retainers $1,000-12,000/mo",
+   "verdict": "retire externally"
+  },
+  {
+   "framing": "managed agents",
+   "buyer_says_back": "possible, but means IT support for AI",
+   "price_comparison_triggered": "MSP operate fee $950-2,000/mo; $250-500 per agent",
+   "verdict": "billing unit only"
+  },
+  {
+   "framing": "AI chief of staff",
+   "buyer_says_back": "yes, but crowded and broad",
+   "price_comparison_triggered": "software seat $35/mo to senior hire; $500/mo + $2,000 setup",
+   "verdict": "avoid for now"
+  },
+  {
+   "framing": "EA + agents",
+   "buyer_says_back": "yes, in one sentence",
+   "price_comparison_triggered": "human EA $2,520-3,600/mo; Magic Agent ~$429/mo",
+   "verdict": "lead framing, priced as an increment on the EA plan"
+  },
+  {
+   "framing": "digital EA team",
+   "buyer_says_back": "likely; reads as a staffing product",
+   "price_comparison_triggered": "human EA and offshore VA plans $999-3,600/mo",
+   "verdict": "acceptable variant, but 'digital' undersells the human"
+  }
+ ],
+ "recommendation": {
+  "category": "EA + agents (executive support staffed with people and AI agents)",
+  "billing_unit": "managed agents, per agent or workflow per month",
+  "retire_externally": "administrative builders and managers",
+  "positioning": "Hamilton Raye runs your executives' daily admin with an EA and a set of AI agents we have already built and run for ourselves, and we keep them working for one flat monthly fee."
+ }
+}

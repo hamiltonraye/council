@@ -1,0 +1,782 @@
+{
+ "persona_id": "options-tradeoffs",
+ "competence": "Moderate",
+ "competence_rationale": "The option set had to be inferred and widened from the brief; other analysts filled most cost cells, but the firm's own hours, warm-list size and flat-rate price are missing, so the pilot thresholds rest on modeled costs.",
+ "evidence": [
+  {
+   "id": "options-tradeoffs-E-1",
+   "claim": "Doc 03 says public hours-saved claims could prompt hourly clients to ask for fewer hours and tells the firm to hold off on any hours-saved number given hourly billing and the flat-rate move.",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/03-ea-bootcamp-pricing.md, 'Billing context'",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "options-tradeoffs-E-2",
+   "claim": "Doc 02: client accounts are the client's own Claude and Notion orgs, outside the firm's control; a handed-over skill is not maintained unless a retainer says so; Tier 1 library = meeting prep brief, pre-meeting dossier, recurring report builder, inbox triage and draft; 'built twice becomes a reusable skill'.",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/02-exec-bootcamp-pricing.md, 'Skill Building Plan'",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "options-tradeoffs-E-3",
+   "claim": "Doc 01: decided that the buyer is the company, Amanda builds first then a dedicated team builder; AC asked for t-shirt sizes over credits and discovery in the offer; named risks include capacity (Amanda is also lead facilitator), market-based not cost-based prices, maintenance debt and overlap with the EA retainer; adoption stalls about 4-8 weeks after a workshop (secondary, flagged verify).",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/01-post-bootcamp-retainer.md, 'Decided', 'AC's input', 'Risks', 'Adoption research'",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "options-tradeoffs-E-4",
+   "claim": "Doc 04: the firm already runs scheduled multi-connector agents internally (chief-of-staff briefing, nightly inbox triage for one executive, transcript capture, travel tracker); build hours, run cost and error rates per skill are not recorded.",
+   "source_tier": "T1",
+   "reliability": "B",
+   "locator": "documents/04-ai-at-hamilton-raye-and-agent-library.md",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "options-tradeoffs-E-5",
+   "claim": "Rework (deal-closing library) reports that structured paid pilots with pre-negotiated conversion terms became full deals 68% of the time versus 23% for free pilots with vague metrics; sample not named.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://resources.rework.com/fr/libraries/deal-closing/pilot-programs (via search summary)",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "options-tradeoffs-E-6",
+   "claim": "Practitioner pilot-pricing guidance: charge for the pilot up front and credit it 100% toward the full contract if the buyer proceeds within a set window; one unverified sales playbook sets pilot fee at 15-20% of expected annual contract value.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://www.pravinkumar.co/blog/how-to-price-a-pilot-so-it-becomes-a-contract-2026 ; https://autonomy-sales.pages.dev/deck-sales-process.html ; https://pear.vc/how-to-run-pilots (via search summary)",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "options-tradeoffs-E-7",
+   "claim": "Pilot-to-production rates for AI vary widely by definition: Zapier/Centiment (May 2026, n=835, US firms 100+ staff) 84% had at least one pilot never deployed; Deloitte 2026 (secondary) only 25% moved 40%+ of pilots to production; IDC (secondary) 4 of 33 pilots reach production.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://zapier.com/blog/ai-pilot-survey/ ; https://www.artificialintelligence-news.com/news/why-most-enterprise-agent-pilots-never-reach-deployment/ (via search summary)",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "options-tradeoffs-E-8",
+   "claim": "Concierge testing (delivering the service by hand to a few paying customers before automating) is a documented pre-pilot method; no published conversion benchmarks found.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://kromatic.com/real-startup-book/3-generative-product-research/concierge-test/ ; https://learningloop.io/plays/concierge (via search summary)",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "options-tradeoffs-E-9",
+   "claim": "Pilot economics (derived): 3 pilot clients x 3 library-based agents = 9 agents. Build ~8-12h per Small agent (financial-E-34) -> ~90h, plus discovery ~10h x 3 = 30h -> ~120h founder/builder time over ~10 weeks (~12h/week). Agent-manager time 9 agents x 2.25-5.5h/mo x 3 mo = 61-149h at $45-80 loaded (financial-E-30) = ~$2,700-11,900. Pilot revenue at proposed prices: 3 x $2,500 setup = $7,500 + monthly (2 x $1,500 + 1 x $2,400) x 3 = $16,200 -> ~$23,700. Client-paid platform seats passed through (financial-F-4).",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "derived",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "inputs financial-E-30, financial-E-32, financial-E-34, financial-F-4; prices proposed by this seat (pilot_design); assumes Small/library agents only and a 3-month run; Amanda's opportunity cost (bootcamp facilitation) not priced"
+  },
+  {
+   "id": "options-tradeoffs-E-10",
+   "claim": "Timeline (derived): today 2026-12-21; the assumed milestone (3 paying clients in 6 months) falls about 2027-06-21; a pre-sale 2027-01-05 to 2027-01-29, build 2027-02-01 to 2027-02-26, 90-day run from about 2027-03-01 with the go/stop decision about 2027-05-28 leaves ~3 weeks of slack before the milestone date.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "derived",
+   "retrieved": "2026-12-21T03:10Z",
+   "recorded_by": "options-tradeoffs",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "calendar arithmetic from brief.md 'Success' and round date"
+  }
+ ],
+ "findings": [
+  {
+   "id": "options-tradeoffs-F-1",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "The brief's four options are not the real choice set: options 2 and 3 are two price shapes for the same build-then-manage service, and the axis that actually separates outcomes is the first buyer (existing EA clients, bootcamp alumni, or new companies) and the billing unit (credits, per managed agent, or bundled into a flat EA plan). The real set is eight: O0 do nothing; O1 Agent Care only (manage what exists); O2 credit retainer as drafted; O3 standalone managed agents for new companies; O4 hybrid EA + agents; O5 managed agents as the upgrade path inside the flat-rate plan for existing EA clients; O6 partner or white-label (MSP or licensed library); O7 pre-sale / concierge as the gate before any of O1-O5.",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "options-tradeoffs-E-3",
+    "financial-F-1",
+    "financial-F-11",
+    "market-competitive-F-1",
+    "market-competitive-F-3"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Framing the choice by buyer and unit lets one 90-day pilot test three options at once instead of committing to a tier sheet.",
+   "driver": "problem_demand",
+   "extra": {
+    "option": "frame",
+    "criterion": "all",
+    "reversibility": "n/a",
+    "needs_to_be_true": "the principal accepts that O7 is a gate, not an alternative; testable now",
+    "test": "see pilot_design"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-2",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "Doing nothing is not free but is cheap to defer for one quarter: AI is already the default alternative to an EA (76.9% of admins use AI, market-competitive-F-7), platforms now ship self-serve scheduled agents (market-competitive-F-4) and IT MSPs are being tooled to sell managed agents (market-competitive-F-5), yet measured time savings in admin work are still small (~2% of hours, financial-E-26). The cost of a 3-6 month delay is position and learning, not revenue; the cost of a 12-18 month delay is that MSPs and client EAs fill the space.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "market-competitive-F-4",
+    "market-competitive-F-5",
+    "market-competitive-F-7",
+    "financial-E-26",
+    "options-tradeoffs-E-1"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Delay is defensible only with an end trigger; there is no evidence that waiting improves the information, while a cheap pilot does.",
+   "driver": "market_timing",
+   "extra": {
+    "option": "O0",
+    "criterion": "cost of delay",
+    "reversibility": "reversible; window roughly 12-18 months before MSP/Pax8 and Cowork maturity narrow it (inference)",
+    "needs_to_be_true": "hourly EA demand holds through 2027; testable only by watching client hours",
+    "test": "none; O0 reveals nothing"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-3",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "O5 (managed agents as the upgrade path inside the flat-rate plan for existing EA clients) has the lowest acquisition cost, the only direct precedent in the EA category (Magic Agent, Athena's AI-equipped EAs; valuation-precedent-F-4), and is the only option where agents add rather than cut revenue: on hourly billing agents shrink the bill, on a flat plan three managed agents add about $1,350 a month and ~$870 contribution (financial-F-9). It depends on the flat-rate plan existing and being priced, which it is not yet.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "financial-F-9",
+    "valuation-precedent-F-4",
+    "market-competitive-E-24",
+    "options-tradeoffs-E-1"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "O5 is the strongest candidate for the first sale, and the flat-rate price is the principal's missing input that gates it.",
+   "driver": "economics",
+   "extra": {
+    "option": "O5",
+    "criterion": "acquisition cost; cannibalization",
+    "reversibility": "costly to reverse once existing EA contracts are rebundled (relationship risk); reversible if sold as an add-on line on a 90-day term",
+    "needs_to_be_true": "existing EA clients will move to flat rate and pay an agent add-on; the EA can run agents within the bundle; testable in the pilot",
+    "test": "offer the add-on to 2 existing EA clients; decides if both sign the 6-month term at >=90% of list"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-4",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "O3 (standalone managed agents sold to new companies) is the option with the most competition and least precedent: MSPs already hold the monthly contract (market-competitive-F-5), agencies publish lower operate-only prices ($950/mo O365HQ, $250/system Alpenglow; market-competitive-F-1), no EA firm sells it (market-competitive-F-2), and AI agencies show short retainer lives once the build is done (valuation-precedent-F-5). It is also the option whose success would most change the firm, so it is worth one pilot slot, not the launch.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "market-competitive-F-1",
+    "market-competitive-F-2",
+    "market-competitive-F-5",
+    "valuation-precedent-F-5"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Test O3 with one alumnus or new company in the pilot; treat a conversion as a strong signal and a miss as expected.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "option": "O3",
+    "criterion": "competition; retention",
+    "reversibility": "reversible at pilot scale; costly once a builder is hired for it",
+    "needs_to_be_true": "a non-EA client values EA-designed agents enough to pay $2,400-3,000/mo vs $950 operate-only rivals; testable in the pilot",
+    "test": "one pilot slot at $2,400/mo; decides if the client renews into a 6-month term"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-5",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "O2 (the credit retainer as drafted at $2,500/$4,500/$6,500) is the weakest shape of the four in the brief: credits hide the management fee that is the recurring revenue (financial-F-1), the drafted a la carte and maintenance prices sit at or below cost (financial-F-2, financial-F-3), build-focused retainers churn once the build is done (valuation-precedent-F-5), and the senior team already asked for t-shirt sizes over credits.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "financial-F-1",
+    "financial-F-2",
+    "financial-F-3",
+    "valuation-precedent-F-5",
+    "options-tradeoffs-E-3"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Retire the credit tiers as the lead offer; keep build sizes as the one-time component inside O1/O3/O5.",
+   "driver": "economics",
+   "extra": {
+    "option": "O2",
+    "criterion": "margin; retention",
+    "reversibility": "reversible (not launched)",
+    "needs_to_be_true": "bootcamp buyers want ongoing build capacity more than managed outcomes; not tested",
+    "test": "none needed separately; O1 and O5 cover its buyers"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-6",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "The assumption that breaks every option is delivery hours per agent per month (and Amanda's build hours), and it can be partly measured for free before any client is asked: the firm already runs scheduled agents for named executives (doc 04) but has never logged time, fixes or failures on them. Thirty days of logging the firm's own internal agents is a zero-cost step zero.",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "options-tradeoffs-E-4",
+    "financial-F-6",
+    "financial-E-32"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Start the time log on 2027-01-05 on the internal agents; it gives a first read on the 2.25h (Managed) and 5.5h (Reviewed) assumptions before pricing is shown to anyone.",
+   "driver": "economics",
+   "extra": {
+    "option": "all",
+    "criterion": "margin",
+    "reversibility": "reversible",
+    "needs_to_be_true": "internal agents resemble client agents closely enough to be a proxy; partly testable",
+    "test": "30-day log of 5 internal agents; decides: median <=3h/agent/month keeps the price sheet; >4.5h reprices before pre-sale"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-7",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "The cheapest test that separates the options is a two-step gate: (1) a 3-4 week pre-sale to 8-12 warm contacts with a $2,500 founding setup fee credited to the build, and (2) a 90-day paid pilot with three slots (two existing EA clients on the O5 add-on, one alumnus or new company on O3), run on library agents the firm already has. It costs roughly 120 hours of founder/builder time and $2,700-11,900 of agent-manager time, returns ~$23,700 if all three slots fill, commits nothing that cannot be undone, and reports by about 2027-05-28, inside the assumed 6-month milestone.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "options-tradeoffs-E-9",
+    "options-tradeoffs-E-10",
+    "options-tradeoffs-E-6",
+    "financial-F-11",
+    "financial-F-12"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The pilot answers go/no-go, the first buyer and the price in one pass; costs are dominated by founder hours, which is the real capital at risk.",
+   "driver": "problem_demand",
+   "extra": {
+    "option": "O7 then O1/O3/O5",
+    "criterion": "cost to learn",
+    "reversibility": "reversible; 90-day terms, client keeps agents in its own org (doc 02)",
+    "needs_to_be_true": "the warm list has at least 8-12 reachable buyers (gap); Amanda can give ~12h/week Feb-Mar 2027 (gap)",
+    "test": "see pilot_design go/stop thresholds"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-8",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "The pilot should be paid at a real price, not free: the only data on paid vs free pilots (weak, T3) says structured paid pilots with pre-agreed conversion terms convert about 3x as often (68% vs 23%), and the financial seat's limit of at most 20% founding discount keeps the price itself under test.",
+   "confidence": "Low",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "options-tradeoffs-E-5",
+    "options-tradeoffs-E-6",
+    "financial-H-1"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Price the pilot at list minus 20% at most, collect setup up front, credit it to the 6-month term, and agree the conversion terms before day one.",
+   "driver": "economics",
+   "extra": {
+    "option": "O7",
+    "criterion": "signal quality",
+    "reversibility": "reversible",
+    "needs_to_be_true": "warm clients will pay to pilot; testable in the pre-sale",
+    "test": "pre-sale deposits: >=2 paid of <=12 asks in 21 days"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-9",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "Reversibility orders the sequence: everything in the pilot can be undone in 90 days, but three moves cannot be cheaply reversed and should wait until after the go decision: rebundling existing EA contracts into a flat plan with agents, changing an EA's role and pay to 'agent manager', and hiring a dedicated builder (Zirtual's 2015 collapse after a staffing-model change is the cautionary precedent).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "valuation-precedent-F-7",
+    "options-tradeoffs-E-3",
+    "financial-H-2"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Run the pilot inside existing contracts as an add-on; make the structural changes only after the day-90 thresholds are met.",
+   "driver": "capital_risk",
+   "extra": {
+    "option": "O4/O5",
+    "criterion": "reversibility",
+    "reversibility": "irreversible-ish after a hire or contract rebundle; window closes at signature",
+    "needs_to_be_true": "n/a",
+    "test": "day-90 go decision"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-10",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "O6 (partner or white-label: the client's IT MSP handles tenant, security and licensing while the firm designs and manages executive-workflow agents, or the firm licenses its library to fractional EAs as the Fractional COO Collective now does) keeps the most doors open but cannot be tested cheaply in 90 days and adds a dependency; it is the fallback if O3 fails on distribution rather than on demand.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "market-competitive-F-5",
+    "market-competitive-E-33",
+    "valuation-precedent-F-1"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Hold O6 as a round-2 option; ask the channel-partner seat whether one MSP referral conversation fits inside the pilot window.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "option": "O6",
+    "criterion": "distribution",
+    "reversibility": "reversible before signing a partner agreement",
+    "needs_to_be_true": "an MSP will refer executive-workflow work rather than build it; testable with 1-2 conversations",
+    "test": "one MSP conversation during pre-sale; decides if a referral or co-sell is offered"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-11",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "O1 (Agent Care: manage what already exists, ~$1,200/mo for 3 agents) is the smallest version and the cleanest test of the core belief 'companies pay monthly for someone to manage agents, not just build them'; but its buyers (alumni with built skills, existing skill-build clients) may be few, and doc 02 already says handed-over skills are unmaintained unless a retainer says so, so each existing hand-over is a natural ask.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "financial-F-11",
+    "options-tradeoffs-E-2",
+    "options-tradeoffs-E-3"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Include Agent Care in the pre-sale ask list for every client the firm has already handed skills to; a yes is direct evidence for the management belief.",
+   "driver": "problem_demand",
+   "extra": {
+    "option": "O1",
+    "criterion": "tests core belief cheaply",
+    "reversibility": "reversible",
+    "needs_to_be_true": "enough handed-over skills exist in client orgs (count unknown, gap); testable in pre-sale",
+    "test": "pre-sale: >=1 Agent Care yes from prior skill-build or bootcamp clients"
+   }
+  },
+  {
+   "id": "options-tradeoffs-F-12",
+   "persona": "options-tradeoffs",
+   "phase": 2,
+   "statement": "Per-option base-rate read (answering valuation-precedent's handoff): O5/O4 have direct EA-category precedent (AI-equipped human assistants at Athena, Magic Agent with human fallback) and the warmest buyer, so they carry the highest odds of the first 3 clients; O3 has precedent only outside EA (MSPs, AI agencies) where monetization is thin (13% of MSPs) and retainer lives are short; O1 has small-shop precedent (Alpenglow, MSP per-agent resale). Relative order of odds to the milestone, inferred: O5 > O1 > O4 > O3 > O2.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "valuation-precedent-F-1",
+    "valuation-precedent-F-4",
+    "valuation-precedent-F-6",
+    "market-competitive-F-2"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The chair can weight the base rate toward the O5-led path if the principal chooses it; O3 alone would sit below the proposed 25%.",
+   "driver": "problem_demand",
+   "extra": {
+    "option": "frame",
+    "criterion": "base rate",
+    "reversibility": "n/a",
+    "needs_to_be_true": "n/a",
+    "test": "pilot"
+   }
+  }
+ ],
+ "gaps": [
+  {
+   "id": "options-tradeoffs-G-1",
+   "expected": "Size of the warm list: number of active EA clients, bootcamp alumni, and clients already handed skills",
+   "why_expected": "The pre-sale needs 8-12 reachable buyers; the milestone is reached from this list (market-competitive-F-10)",
+   "searched": [
+    "documents 01-04",
+    "brief.md"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Counts by group (names stay with the principal)",
+   "tier": "1",
+   "tier_rationale": "Sets whether the pre-sale can run at all."
+  },
+  {
+   "id": "options-tradeoffs-G-2",
+   "expected": "The planned flat-rate EA plan price and hours",
+   "why_expected": "O5 is an add-on to that plan; its price sets the add-on's relative cost",
+   "searched": [
+    "documents/03",
+    "brief.md"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Planned flat-rate price(s) and included hours",
+   "tier": "1",
+   "tier_rationale": "Gates the leading option."
+  },
+  {
+   "id": "options-tradeoffs-G-3",
+   "expected": "Founder hours available per week Jan-May 2027 and the bootcamp calendar",
+   "why_expected": "The pilot needs ~12h/week of builder time; doc 01 names Amanda's capacity as the first risk",
+   "searched": [
+    "documents 01-03"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Hours per week and bootcamp dates in H1 2027",
+   "tier": "1",
+   "tier_rationale": null
+  },
+  {
+   "id": "options-tradeoffs-G-4",
+   "expected": "Time and failure logs for the firm's internal agents",
+   "why_expected": "They are the only in-house proxy for delivery hours per agent",
+   "searched": [
+    "documents/04"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Start a 30-day log (step zero)",
+   "tier": "2",
+   "tier_rationale": null
+  },
+  {
+   "id": "options-tradeoffs-G-5",
+   "expected": "A verified study of paid vs free pilot conversion in services",
+   "why_expected": "Would set the pilot discount and terms on firmer ground",
+   "searched": [
+    "WebSearch: paid pilots convert higher than free pilots",
+    "WebSearch: paid pilot credited toward contract",
+    "WebSearch: concierge MVP paid pilot conversion"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "options-tradeoffs-G-6",
+   "expected": "Which option the senior team (AC) favours beyond the Oct 26 tier input",
+   "why_expected": "AC's role changes under O4/O5; the seat brief asks what the co-decider favours",
+   "searched": [
+    "documents/01 'AC's input'"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "AC's view on the O5 add-on and the agent-manager role",
+   "tier": "2",
+   "tier_rationale": null
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "options-tradeoffs-H-1",
+   "phase": 2,
+   "from": "options-tradeoffs",
+   "to": "pre-mortem",
+   "item": "Option-specific failure stories for O5 (EA client resents agents replacing paid hours; EA overloaded), O3 (no reply from new companies; MSP undercuts), and the pilot itself (week 4-8 usage stall, doc 01).",
+   "why": "Thresholds in pilot_design should match the early signals the pre-mortem names.",
+   "status": "open"
+  },
+  {
+   "id": "options-tradeoffs-H-2",
+   "phase": 2,
+   "from": "options-tradeoffs",
+   "to": "customer-buyer",
+   "item": "React to two pilot offers: (a) existing EA client: agent add-on $1,500/mo for up to 3 managed agents reviewed by their own EA + $2,500 setup credited; (b) new company: $2,400/mo (20% off $3,000) + $2,500 discovery credited, 90 days then a 6-month term.",
+   "why": "Price acceptance is the pre-sale's first threshold.",
+   "status": "open"
+  },
+  {
+   "id": "options-tradeoffs-H-3",
+   "phase": 2,
+   "from": "options-tradeoffs",
+   "to": "employee",
+   "item": "Weekly agent-manager routine in pilot_design (~25-60 min per agent per week incl. daily spot checks): will an EA take it on inside a flat plan, and what pay step does it need after the pilot?",
+   "why": "Role change is one of the three hard-to-reverse moves deferred until after day 90.",
+   "status": "open"
+  },
+  {
+   "id": "options-tradeoffs-H-4",
+   "phase": 2,
+   "from": "options-tradeoffs",
+   "to": "technical-feasibility",
+   "item": "Can the firm deploy library skills into client-owned Claude/Notion orgs (doc 02) and see run logs/failures from outside for the weekly review; what is the minimum monitoring kit for 9 agents across 3 orgs?",
+   "why": "The pilot's reliability metric depends on seeing runs.",
+   "status": "open"
+  },
+  {
+   "id": "options-tradeoffs-H-5",
+   "phase": 2,
+   "from": "options-tradeoffs",
+   "to": "adversary",
+   "item": "Strongest case for O0 or O6 over the O5-led pilot (client EA builds it with Cowork; MSP bundles it).",
+   "why": "Do-nothing and partner must be argued, not strawmanned.",
+   "status": "open"
+  },
+  {
+   "id": "options-tradeoffs-H-6",
+   "phase": 2,
+   "from": "options-tradeoffs",
+   "to": "chair",
+   "item": "Judgment calls only the principal can make: (1) accept the O7 gate before any launch; (2) whether existing EA clients may be offered an add-on before the flat-rate plan is announced; (3) founder hours committed Feb-May 2027.",
+   "why": "These set whether the pilot runs.",
+   "status": "open"
+  }
+ ],
+ "handoffs_answered": [
+  {
+   "id": "financial-H-1",
+   "answer": "Adopted with one change: the standalone slot uses $2,400/mo (20% off $3,000) + $2,500 discovery credited; the existing-EA-client slots use an add-on at $1,500/mo + $2,500 setup credited, since the full Managed Agents package overlaps hours the client already buys. Time-tracking, case-study consent and a pre-agreed 6-month conversion term are pilot conditions.",
+   "status": "answered"
+  },
+  {
+   "id": "valuation-precedent (base rate per option)",
+   "answer": "See options-tradeoffs-F-12.",
+   "status": "answered"
+  }
+ ],
+ "options": [
+  {
+   "id": "O0",
+   "name": "Do nothing new (bootcamps + a la carte skill builds)",
+   "cash_cost": "$0",
+   "founder_time": "0",
+   "revenue_12mo": "none new; a la carte builds at $500-1,500 below cost (financial-F-2)",
+   "risk": "position lost to MSPs and self-serve platforms; hourly EA erosion (doc 03)",
+   "reveals": "nothing",
+   "reversibility": "reversible; window ~12-18 months (inference)",
+   "needs_to_be_true": "hourly EA demand holds through 2027",
+   "evidence": [
+    "options-tradeoffs-F-2"
+   ]
+  },
+  {
+   "id": "O1",
+   "name": "Agent Care only: manage what is already built",
+   "cash_cost": "~$0",
+   "founder_time": "low (2-3h/agent/month delivery)",
+   "revenue_12mo": "~$1,200/mo per client (financial-F-11)",
+   "risk": "small pool of buyers; low ticket",
+   "reveals": "whether anyone pays to manage, the core belief",
+   "reversibility": "reversible",
+   "needs_to_be_true": "enough handed-over skills exist (gap G-1)",
+   "evidence": [
+    "options-tradeoffs-F-11",
+    "financial-F-11"
+   ]
+  },
+  {
+   "id": "O2",
+   "name": "Credit retainer as drafted ($2,500/$4,500/$6,500)",
+   "cash_cost": "low",
+   "founder_time": "high (builds)",
+   "revenue_12mo": "modeled but credit-only",
+   "risk": "build-then-churn; hidden management fee; capacity",
+   "reveals": "demand for build capacity, not management",
+   "reversibility": "reversible (not launched)",
+   "needs_to_be_true": "buyers want capacity over outcomes",
+   "evidence": [
+    "options-tradeoffs-F-5"
+   ]
+  },
+  {
+   "id": "O3",
+   "name": "Standalone managed agents for new companies",
+   "cash_cost": "sales time; later a builder hire",
+   "founder_time": "high",
+   "revenue_12mo": "$3,000/mo + setup per client (financial-F-11)",
+   "risk": "MSP and agency competition; no EA precedent; short retainer lives",
+   "reveals": "whether the offer stands without the EA relationship",
+   "reversibility": "reversible at pilot scale; costly after a hire",
+   "needs_to_be_true": "new buyers pay 2-3x operate-only rivals for EA design",
+   "evidence": [
+    "options-tradeoffs-F-4"
+   ]
+  },
+  {
+   "id": "O4",
+   "name": "Hybrid EA + agents flat bundle ($6,000/mo, 40h + 4 agents)",
+   "cash_cost": "low",
+   "founder_time": "medium",
+   "revenue_12mo": "$6,000/mo per client at 41-61% CM (financial-F-11)",
+   "risk": "rebundling existing contracts; EA role change",
+   "reveals": "whether bundling lifts EA account value",
+   "reversibility": "costly to reverse after contracts are rebundled",
+   "needs_to_be_true": "flat-rate plan exists and clients accept it",
+   "evidence": [
+    "options-tradeoffs-F-3",
+    "options-tradeoffs-F-9"
+   ]
+  },
+  {
+   "id": "O5",
+   "name": "Sharper framing: managed agents as the upgrade path inside the flat-rate plan for existing EA clients (add-on first, bundle later)",
+   "cash_cost": "~$0",
+   "founder_time": "medium (builds from library)",
+   "revenue_12mo": "~$1,500/mo add-on per EA client + setup (pilot price)",
+   "risk": "client asks for fewer EA hours; EA overload",
+   "reveals": "the first buyer and the cannibalization effect",
+   "reversibility": "reversible as an add-on on 90-day terms",
+   "needs_to_be_true": "flat-rate price set (gap G-2); EA can carry 3 agents",
+   "evidence": [
+    "options-tradeoffs-F-3"
+   ]
+  },
+  {
+   "id": "O6",
+   "name": "Partner or white-label (MSP co-sell, or license the library to fractional EAs)",
+   "cash_cost": "low",
+   "founder_time": "medium (partner work)",
+   "revenue_12mo": "unknown",
+   "risk": "dependency; slower",
+   "reveals": "distribution beyond the founder",
+   "reversibility": "reversible before a partner agreement",
+   "needs_to_be_true": "an MSP refers rather than builds",
+   "evidence": [
+    "options-tradeoffs-F-10"
+   ]
+  },
+  {
+   "id": "O7",
+   "name": "Pre-sale / concierge gate (paid founding slots, agents run partly by hand)",
+   "cash_cost": "~$0",
+   "founder_time": "~5h over 3-4 weeks for outreach",
+   "revenue_12mo": "setup fees $2,500 each, credited",
+   "risk": "low; a no is information",
+   "reveals": "willingness to pay before building",
+   "reversibility": "fully reversible (refund if not started)",
+   "needs_to_be_true": "8-12 reachable warm buyers (gap G-1)",
+   "evidence": [
+    "options-tradeoffs-F-7",
+    "options-tradeoffs-F-8"
+   ]
+  }
+ ],
+ "pilot_design": {
+  "name": "Founding-client managed-agent pilot",
+  "step_zero": {
+   "when": "2027-01-05 to 2027-02-05 (runs in parallel with pre-sale)",
+   "what": "Log time, fixes and failed runs for 5 internal agents (chief-of-staff briefing, inbox triage, transcript capture, travel tracker, discovery-call recap) in 15-minute increments",
+   "cost": "~1h/week of logging",
+   "decides": "median <=3h/agent/month keeps prices; >4.5h reprices before any offer is sent"
+  },
+  "step_one_presale": {
+   "when": "2027-01-05 to 2027-01-29",
+   "who": "8-12 warm asks: existing EA clients likely to move to flat rate (5-6), bootcamp alumni or clients already handed skills (3-4), 1-2 new companies from referrals",
+   "offer": "Three founding slots. EA-client slot: agent add-on $1,500/mo for up to 3 managed agents reviewed by their own EA, $2,500 setup credited. Standalone slot: $2,400/mo (20% off $3,000 list) + $2,500 discovery credited. Agent Care offered to anyone already handed skills: $1,200/mo for 3 agents. Setup paid by payment link before work starts; 90-day pilot, then a pre-agreed 6-month term at list (founding 10% kept if they convert).",
+   "concierge": "Agents are library skills the firm already runs, deployed in the client's own org; where an agent is not ready, the EA delivers the same output by hand and logs it, so the client buys the outcome before the build",
+   "go": ">=2 paid setups from <=12 asks within 21 days, at least one from an existing EA client",
+   "stop": "0 paid setups after 12 asks: do not build; fall back to O0 or O1 and ask the non-buyers why",
+   "note": "Draft all outreach for the principal's review before anything is sent (org rule on external-facing messages)."
+  },
+  "step_two_pilot": {
+   "when": "build 2027-02-01 to 2027-02-26; run ~2027-03-01 to 2027-05-28",
+   "clients": "up to 3: two existing EA clients (O5) and one alumnus or new company (O3); not three of one kind, so the pilot separates the options",
+   "agents_per_client": "3, chosen in discovery from the Tier 1/2 library: (1) daily chief-of-staff briefing or pre-meeting dossier, (2) inbox triage and draft (drafts only, nothing sends without approval), (3) one of travel tracker, recurring report builder, or board readiness brief. At least one judgment-heavy agent the client could not easily self-serve in Cowork, and one simple scheduled one, to see which the client values",
+   "build_budget": "Small/library agents only, 8-12h each; ~120h total including discovery (options-tradeoffs-E-9)",
+   "agent_manager_weekly": [
+    "Daily 10-15 minute spot check of each agent's output (Reviewed tier) and correct or flag",
+    "Weekly 30-minute run-log review per client: failed or late runs, edits the executive made, connector re-authorizations",
+    "Tune prompts/instructions for anything edited twice; log each fix",
+    "Triage change requests: small ones inside 2 change hours a month, larger ones sized as builds",
+    "Monthly one-page note to the executive: runs, misses, fixes, what changed; internal only on time saved (doc 03 holds public hours-saved claims)",
+    "Log every minute against the agent in 15-minute increments"
+   ],
+   "measures": [
+    "Delivery hours per agent per month (Managed vs Reviewed) against 2.25h / 5.5h",
+    "Builder hours per agent against 8-12h",
+    "Run reliability: share of scheduled runs completed without manual rescue",
+    "Executive use: agents opened/used per week; weekly use at week 8 vs week 2 (doc 01 stall at 4-8 weeks)",
+    "Edit rate: share of outputs the executive or EA changes before use",
+    "EA-side hours billed for pilot EA clients, before vs during",
+    "Contribution margin on the managed portion",
+    "Conversion: signs the 6-month term at list by day 75-90",
+    "Founder hours per week spent on the pilot"
+   ],
+   "go": [
+    "At least 2 of 3 pilot clients sign the 6-month term at >=90% of list by day 90",
+    "Median delivery <=3h per Managed agent per month (or <=6h Reviewed), giving >=50% contribution on the managed portion",
+    "Run reliability >=95% in the last 30 days",
+    "Executive uses at least 2 of 3 agents weekly at week 10",
+    "Founder time <=12h/week by month 3"
+   ],
+   "stop": [
+    "0 of 3 convert, or only on discount beyond 20%",
+    "Delivery >4.5h per Managed agent per month (contribution under ~35%)",
+    "Weekly use falls below 1 agent per client after week 6",
+    "EA clients cut EA hours by more than the agent add-on adds"
+   ],
+   "read_across": [
+    "EA clients convert, standalone does not: lead with O5, park O3",
+    "Standalone converts, EA clients do not: O3 is real; test distribution (O6) in round 2",
+    "Only Agent Care sells: launch O1 small, revisit in 6 months",
+    "Nobody converts: O0, keep bootcamps, log the reasons"
+   ]
+  },
+  "cost": "~120h founder/builder time; $2,700-11,900 agent-manager time at loaded cost; no hire, no new software beyond client-paid seats",
+  "revenue_if_full": "~$23,700 over the pilot (options-tradeoffs-E-9)",
+  "decision_date": "about 2027-05-28, inside the assumed milestone date of 2027-06-21",
+  "evidence": [
+   "options-tradeoffs-E-9",
+   "options-tradeoffs-E-10",
+   "financial-E-30",
+   "financial-E-32",
+   "financial-E-34",
+   "financial-H-1",
+   "options-tradeoffs-E-5"
+  ]
+ },
+ "tradeoff_table": {
+  "criteria": [
+   "cash cost",
+   "founder time",
+   "what it reveals",
+   "risk to EA business",
+   "reversibility",
+   "needs to be true"
+  ],
+  "note": "cells carry evidence IDs in options[].evidence; empty evidence = gap"
+ }
+}
