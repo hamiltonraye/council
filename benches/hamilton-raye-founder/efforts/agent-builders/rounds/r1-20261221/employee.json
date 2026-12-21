@@ -1,0 +1,476 @@
+{
+ "persona_id": "employee",
+ "competence": "Low",
+ "competence_rationale": "Hamilton Raye has no staff survey, roster, tenure or review data in the supplied documents, and the pay data found for this role is from software-sector postings; the view is a composite reasoned from the firm's posted EA wages and the ledger, not from any real employee.",
+ "evidence": [
+  {
+   "id": "employee-E-1",
+   "claim": "Axial Search (updated Jul 2026), from 1,575 US AI operations postings since Jan 2026: overall median about $156,000, manager-level median $160,000, middle band $130,000-200,000. Technology-sector roles; aggregator analysis.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "axialsearch.com/insights/ai-operations-salaries (search result summary; not opened)",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "employee-E-2",
+   "claim": "Live postings: Whip Around Operations Manager, AI Enablement $130,000-160,000 remote (posted 2026-07-21); Mission Lane Operations Senior Manager, AI $136,000-162,000; Scale AI Engineering Manager AgentOps $216,200-270,250; FurtherAI Agent Engagement Manager $180,000-250,000 on-site. All are inside software or fintech companies, not admin services.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "web search result snippets, 2026-12-21; postings not opened, may be closed",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "employee-E-3",
+   "claim": "No reliable 2026 pay figure found for the exact title 'AI automation specialist' or an EA-to-agent-manager role at a services firm. Closest benchmarks: executive assistant national midpoint about $73,000, marketing automation specialist about $86,000; Robert Half 2026 projects 2.6% EA pay growth and says automation skills may earn higher starting pay.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "web search result summary, 2026-12-21 (Robert Half salary trends page; not opened)",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "employee-E-4",
+   "claim": "Secondary sources (Fortune June and July 2026, others) describe EAs moving toward chief-of-staff or operations-style scope as AI takes task work; AI-fluent EAs are reported to command higher pay than general clerical staff. Commentary, not pay data.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "web search result titles and summary, 2026-12-21 (Fortune 2026-06-22 and 2026-07-05; not opened)",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "employee-E-5",
+   "claim": "Hamilton Raye posts EA pay of $28-32/hr part-time and $35-40/hr full-time (about $73,000-83,000 a year at 2,080 hours for the top step), with benefits at 30+ hours; carried from E-086. Wages are about 70% of employer cost (E-085).",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "ledger E-086, E-085",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "employee-E-6",
+   "claim": "Zirtual case: a VA/EA firm that changed its assistants' employment model and its operating model at once paused operations in 2015; carried from E-062. The people-side lesson is that role-model changes hit staff cost before revenue arrives.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "ledger E-062",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "employee-E-7",
+   "claim": "Oversight capacity: no measured human-to-agent ratio exists; practitioner range about 4 agents (clarification-heavy) to 10-15 (productive engineers with detailed specs), with 1:50-100 cited only for routine tasks without a primary study; carried from E-143.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "ledger E-143",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "employee-F-1",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Lands: a senior EA would take the agent-manager role if it is framed as a promotion with a pay step and a named client book, and would refuse it if it is framed as 'same job plus agents'. The role is a real step up in scope (owning outcomes across clients, not supporting one executive), and the wider commentary says EAs are already moving toward operations-style scope (E-4). No direct statement from any Hamilton Raye EA exists; no direct evidence; reasoning from the EA pay posture (E-5), the brief and doc 04.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "employee-E-4",
+    "employee-E-5",
+    "E-086",
+    "E-117"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The role needs a written job description, a pay step and an exit path before any EA is asked; asking the senior team first (AC) is a free read of acceptance.",
+   "driver": "team_execution",
+   "question": "lands",
+   "extra": {
+    "basis": "inference",
+    "would_take": "yes, conditional"
+   }
+  },
+  {
+   "id": "employee-F-2",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Choose_or_leave: pay step. Market anchors for AI operations managers inside software firms are $130,000-160,000 (E-1, E-2), which this firm cannot match and a services EA would not expect. The firm's own EA full-time step tops at $40/hr, about $83,000 (E-5). A credible agent-manager step is roughly $44-52/hr ($92,000-108,000 a year), about 10-30% over the top EA step, plus a small variable share tied to managed-agent margin. At $52/hr the loaded cost is about $74/hr (wages are 70% of cost, E-085), inside the $45-80 loaded band the financial seat used (F-028). Pay step is inference from anchors; no EA pay data for this exact role exists (E-3).",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "employee-E-1",
+    "employee-E-2",
+    "employee-E-3",
+    "employee-E-5",
+    "F-028",
+    "E-085"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Budget the manager at $70-75 loaded per hour, not $45; at the low end of the loaded band the 50% margin claim is flattered. Offer the step only once the first 90-day pilot shows hours per agent.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "pay_step_per_hour": "44-52",
+    "annual_equiv": "92000-108000",
+    "market_anchor_tech": "130000-160000"
+   }
+  },
+  {
+   "id": "employee-F-3",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Capacity, C-004. The two numbers are not about the same unit. F-029's 60 Managed agents implies about 2.25 delivery hours per agent per month, which is under 35 minutes per agent per week. The options seat's own routine (H-019) is 25-60 minutes per agent per week including daily spot checks; at that rate 60 agents is 25-60 hours a week with no time for client contact, builds, incidents or training, so 60 holds only at the bottom of the range and only for fully routine agents. From the manager's chair: 6-10 agents with daily review is a full, calm book across 2-3 clients (F-059); about 15 from a standard library with heartbeat monitoring is the ceiling before incidents eat the week; 25 Reviewed agents (F-029) needs most of them to be quiet most weeks. Position: plan 8-12 agents and 3 clients in the pilot, 15-20 by month nine with a watchdog in place, and treat 60 as a software-level ambition, not a staffing plan. This is inference; nothing is measured (E-7).",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "employee-E-7",
+    "E-110",
+    "E-143",
+    "F-029",
+    "F-059",
+    "F-027"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Use 15 agents per manager as the base case in the margin model and 25 as upside; at $450 Managed that is $6,750 of revenue per manager-month, which does not cover a $9,000 loaded manager (about $74/hr x ~120 hours), so Managed-only agents cannot carry a dedicated manager; only Reviewed pricing ($1,200) or a part-time book does.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "agents_per_manager": {
+     "pilot": "8-12",
+     "month_9": "15-20",
+     "ceiling_routine": "25-60"
+    },
+    "resolves": "C-004 (partial)"
+   }
+  },
+  {
+   "id": "employee-F-4",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Hurts: blame. The fear that decides acceptance is being held personally responsible for an agent's mistake, such as a wrong email sent to an executive's board or a missed deadline, when the client sees the human manager's name and not the model. Liability is allocated by contract and vendor terms push it down the chain (F-067, F-068); monitoring is weak and 'Succeeded' does not mean the work was done (F-055). Without a written rule on who owns an error, a senior EA will keep the old habit of redoing the work by hand, which kills the margin quietly. Inference from the seat; no direct evidence.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-055",
+    "F-067",
+    "F-068",
+    "F-069"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Before asking anyone to take the role: a no-blame incident log, a firm-level liability and insurance answer (F-069), and a rule that the firm, not the manager, owns the client-facing error.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "basis": "inference"
+   }
+  },
+  {
+   "id": "employee-F-5",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Hurts: the executive relationship. A senior EA's value to a client is trust and presence with one executive. Moving to managing agents across several clients thins that relationship, and clients paid hourly or flat for an EA (doc 03, E-114) may feel they lost their person. The hybrid option (O5, F-037) keeps the EA as the named human on the flat plan and adds agents behind her, which preserves the relationship; a pure manager pool across clients does not. The Zirtual precedent (E-6, F-017) shows that changing the role model for staff and clients together is the failure shape.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-037",
+    "F-017",
+    "employee-E-6",
+    "E-114"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Do not pull senior EAs off their executives for the pilot; make the agent-manager duty a part-time slice (5-10 hours a week) of an EA who stays on her client.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "basis": "inference"
+   }
+  },
+  {
+   "id": "employee-F-6",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "A realistic week for a manager carrying 10 agents across 3 clients (about 38 hours, inference from H-019 and F-055): Monday 3h watchdog review of weekend runs and an incident queue; Tuesday to Thursday 1h a day of morning heartbeat check plus 30 minutes of sampled transcript review per client; Wednesday 2h client check-in (one 30-minute call per client) with exceptions and change requests; Thursday 3h of fixes and small changes (the 2h change allowance in the Managed Agents package, F-032); Friday 2h of weekly report to each client and run-log upkeep, 1h connector and model-change watch (F-056); the rest (about 12h) stays on her EA client duties. If agents are quiet this is under 25 hours; one broken connector can double a week.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-032",
+    "F-055",
+    "F-056",
+    "F-059"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The pilot's time log should capture these seven buckets so the hours per agent number is measured, not assumed (F-040).",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "week_hours": {
+     "watchdog": 3,
+     "daily_checks_and_sampling": 6,
+     "client_checkins": 2,
+     "fixes_and_changes": 3,
+     "reporting": 2,
+     "change_watch": 1,
+     "ea_client_work": 12
+    }
+   }
+  },
+  {
+   "id": "employee-F-7",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Who could do it first: a candidate has to be (a) already technical enough to read a transcript and spot a failed run, (b) trusted by the client, and (c) have capacity. On the evidence available, the best first candidate is the person who already works with the firm's own agents day to day (doc 04 shows nightly inbox triage for AC and the daily briefing), and the senior team lead AC is both the named buyer-side voice on pricing (doc 01) and an executive who already runs agents. I cannot name the individual; the ledger holds no staffing roster. First manager is therefore a founder decision: pick one volunteer EA with an AI-comfortable client.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-117",
+    "E-130"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The principal should name the volunteer, and should ask AC first because AC's role changes (brief, 'Who decides').",
+   "driver": "team_execution",
+   "question": "choose_or_leave",
+   "extra": {
+    "basis": "inference",
+    "needs_principal": true
+   }
+  },
+  {
+   "id": "employee-F-8",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Training: the manager needs about 30-40 hours before running client agents: 8-10h reading run transcripts and the failure modes in F-054 to F-057; 8h on the watchdog and heartbeat pattern; 6h on client-account access and permissions; 4h on the incident and escalation process; 8-10h shadowing Amanda on two builds and one fix. The firm already runs three-stage AI training for staff (doc 04), so the beginning and intermediate stages are done and the missing piece is operations (monitoring, incidents, change management), not prompt skill.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-054",
+    "F-055",
+    "F-056",
+    "F-057",
+    "E-117"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Budget 35 hours of paid training time per manager (about $2,600 loaded at $74/hr) in the pilot cost; the financial seat's pilot cost of $2,700-11,900 of manager time (F-041) does not mention training.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "training_hours": "30-40"
+   }
+  },
+  {
+   "id": "employee-F-9",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Who builds after Amanda. Doc 01 decides 'Amanda builds first, then a dedicated team builder' but leaves who and how many clients one builder carries open. The brief's own numbers (F-033: about 150 builder hours and 25 founder hours a month for three clients) show Amanda is the constraint before any manager is. Market anchors for a builder (AI operations or enablement roles) are $130,000-160,000 in software (E-1, E-2), against the firm's $100/hr builder estimate (F-023) and $75-130 builder cost (F-028); a part-time contractor builder at $75-110/hr is affordable, a full-time salaried builder at market is not until recurring revenue is about $25,000 a month. The realistic first builder is an EA with AI skills who grows into it (the same person as the first manager) or a contract builder; a full-time hire waits for the go decision. Inference.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-023",
+    "F-028",
+    "F-033",
+    "employee-E-1",
+    "employee-E-2"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Keep the builder as a contractor or a part-time internal EA role through the pilot; hire only after the pilot shows 3 paying clients and the hours per agent figure.",
+   "driver": "team_execution",
+   "question": "choose_or_leave",
+   "extra": {
+    "gating_roles_note": "see extra.gating_roles"
+   }
+  },
+  {
+   "id": "employee-F-10",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Hiring rate: the plan needs two new roles (manager, builder) filled from inside or by contract inside six months; the firm has never staffed these roles, and no hiring history or tenure data was supplied. Required against achieved cannot be derived, so this is a gap, not a finding of risk in itself. The first manager comes from existing staff, which sidesteps the market.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "employee-E-3",
+    "employee-E-5"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "No external hiring is needed before day 90; an internal move is the lowest-risk path.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "hiring_rate_required": "2 roles in 6 months (1 internal move, 1 contractor)",
+    "hiring_rate_achieved": "unknown"
+   }
+  }
+ ],
+ "extra": {
+  "gating_roles": [
+   {
+    "role": "Agent manager (EA-level, internal)",
+    "why_it_gates": "Sets delivery hours per agent and therefore the 50% margin claim; the Reviewed tier ($900-1,500) cannot exist without a human reviewer",
+    "supply": "Internal move from existing EAs; no external search needed in 6 months; senior EA volunteers unknown",
+    "pay_gap": "Firm top EA step $40/hr vs credible step $44-52/hr; software market $130-160K is out of reach",
+    "evidence": [
+     "employee-E-1",
+     "employee-E-2",
+     "employee-E-5",
+     "F-028"
+    ]
+   },
+   {
+    "role": "Builder after Amanda (contract or part-time internal)",
+    "why_it_gates": "Amanda is the build constraint (about 150 builder hours for three clients, F-033); founder time is the capital at risk",
+    "supply": "Not tested; contract builders available; AI ops roles in software pay $130-160K",
+    "pay_gap": "$75-130/hr builder cost (F-028) vs salaried market; contract avoids the gap through the pilot",
+    "evidence": [
+     "employee-E-1",
+     "employee-E-2",
+     "F-023",
+     "F-033"
+    ]
+   }
+  ],
+  "hiring_rate_required": "2 roles in 6 months (1 internal move, 1 contractor)",
+  "hiring_rate_achieved": "unknown; no hiring history supplied",
+  "table": "role | plan needs | market supply | pay gap | evidence: manager | 1 by month 3 | internal EAs, unasked | +$4-12/hr over top EA step | E-5; builder | 1 part-time by month 4 | contract pool, untested | market $130-160K vs $75-130/hr | E-1, E-2"
+ },
+ "gaps": [
+  {
+   "id": "employee-G-1",
+   "expected": "Any statement from Hamilton Raye EAs or AC on willingness to become an agent manager, preferred pay step, and workload tolerance",
+   "why_expected": "The seat's central question; stakeholder claims need evidence",
+   "searched": [
+    "documents 01-04",
+    "brief.md"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "A 20-minute conversation with AC and one or two senior EAs (names stay with the principal)",
+   "tier": "1",
+   "tier_rationale": "Decides whether a manager exists for the pilot."
+  },
+  {
+   "id": "employee-G-2",
+   "expected": "Current EA roster, tenure, pay and capacity, and which EA is closest to the firm's own agents",
+   "why_expected": "Needed to name the first manager and cost the pay step",
+   "searched": [
+    "documents 01-04",
+    "brief.md"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Roster with hourly pay and hours; builder cost per hour",
+   "tier": "1",
+   "tier_rationale": "Sets the loaded manager cost and the first-manager choice."
+  },
+  {
+   "id": "employee-G-3",
+   "expected": "A salary survey or posting for 'AI operations coordinator' or EA-to-agent-manager at a services firm (not software)",
+   "why_expected": "The closest comparable to the pay step",
+   "searched": [
+    "web search x3: AI operations salary, AI automation specialist salary, agent operations postings"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "tier": "2",
+   "tier_rationale": "Pay step stays an inference without it."
+  },
+  {
+   "id": "employee-G-4",
+   "expected": "Employer-review themes for EA/VA firms on AI role changes (BELAY, Boldly, Prialto)",
+   "why_expected": "How staff at comparables received AI changes",
+   "searched": [
+    "not searched: budget used on pay and postings"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "tier": "3",
+   "tier_rationale": null
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "employee-H-1",
+   "phase": 4,
+   "from": "employee",
+   "to": "pre-mortem",
+   "item": "Early signals for the people-side failure: volunteer EA stalls on incident ownership, week 4-8 hours per agent above 3 per month, a senior EA declines the role, an executive complains about losing the EA.",
+   "why": "The pilot's stop thresholds should include staff signals.",
+   "status": "open"
+  },
+  {
+   "id": "employee-H-2",
+   "phase": 4,
+   "from": "employee",
+   "to": "financial",
+   "item": "Re-run the margin model with the manager at $70-75 loaded per hour, 15 agents per manager base case, 35 training hours per manager, and the Managed tier ($450) separated from Reviewed ($1,200).",
+   "why": "F-029's 60 agents per manager flatters the Managed tier; at 15 agents a dedicated manager does not pay for himself on Managed-only agents.",
+   "status": "open"
+  }
+ ],
+ "handoff_answers": [
+  {
+   "handoff_id": "H-013",
+   "from": "financial",
+   "answer": "Capacity of about 60 Managed or 25 Reviewed agents holds only at about 35 minutes per agent per week with no incidents; plan 8-12 agents in the pilot, 15 as the margin base case, 25 as upside (employee-F-3). EAs at $28-40/hr will take the role if it carries a step to roughly $44-52/hr and a firm-owned error rule (employee-F-2, employee-F-4); the loaded cost at $52 is about $74/hr, above the middle of the $45-80 band.",
+   "status": "answered",
+   "findings": [
+    "employee-F-2",
+    "employee-F-3",
+    "employee-F-4"
+   ]
+  },
+  {
+   "handoff_id": "H-019",
+   "from": "options-tradeoffs",
+   "answer": "The 25-60 minute per agent per week routine is acceptable to a senior EA as a 5-10 hour slice of her week for 8-12 agents, not as a full pool of agents across several clients; inside a flat plan she will carry it only if the plan price covers it and the pay step follows after day 90 (employee-F-6, employee-F-5). Pay step after the pilot: $44-52/hr, plus a small variable share (employee-F-2). Inference; no EA has been asked.",
+   "status": "answered",
+   "findings": [
+    "employee-F-5",
+    "employee-F-6",
+    "employee-F-2"
+   ]
+  }
+ ],
+ "handoffs_answered": [
+  "H-013",
+  "H-019"
+ ],
+ "conflicts": [],
+ "contests": [
+  {
+   "finding": "F-029",
+   "note": "60 Managed / 25 Reviewed per manager implies under 35 minutes per agent per week, below the 25-60 minute routine in H-019 and the daily review in F-059; contested as a staffing plan, kept as a software-leverage ceiling (employee-F-3). C-004 is partly reconciled as a unit difference (hours per agent), not resolved."
+  }
+ ],
+ "view": "As a senior EA at Hamilton Raye, I would take the agent-manager role if it came as a promotion with a written scope, a pay step of roughly $44-52 an hour (about $92,000-108,000, inside what the firm can carry and well under the $130,000-160,000 software firms post), and a rule that the firm, not me, owns an agent's mistake. I would not take it as 'your job plus agents.' What scares me is two things: my name on an error the executive never sees the model behind, and losing the one-to-one trust with my executive that is the whole reason I am good at this. So keep me on my client and give me five to ten hours a week of agents, not a pool of strangers' agents. On capacity, the 60-agent figure only works if each agent costs me about 35 minutes a week and nothing ever breaks; the 6 to 15 figure is the one I would sign up for, and I would want 8 to 12 agents across 3 clients in the pilot. I would want 30 to 40 hours of paid training on monitoring and incidents first. The first manager should be a volunteer who already uses the firm's own agents; the builder after Amanda should be a contractor or part-time internal builder until three clients are paying. Nobody here has actually been asked, so all of this is my reasoning, not their answer."
+}

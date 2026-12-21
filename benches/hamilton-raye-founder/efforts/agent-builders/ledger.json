@@ -117,8 +117,9 @@
    "name": "The pitch (founder mirror)",
    "layer": "stakeholder",
    "relevance": "High",
-   "competence": "Moderate",
-   "rationale": "Mirrors Amanda's pitch"
+   "competence": "High",
+   "rationale": "Mirrors Amanda's pitch",
+   "view": "We already do this for ourselves and for named executives: about fifteen agents running across Notion, Slack, Gmail, Calendar and our CRM, built from how an executive's day really runs, and nobody else in the EA world sells building and running them. Most companies will not keep agents working as models, connectors and plans change, so we build them, run them, and put an EA in the loop where judgment matters, which makes us worth more than an hours-billed agency and turns each bootcamp into a pipeline of clients. Our first buyers are the executives and alumni who already trust us, at a flat monthly fee. Where that holds: the niche is genuinely empty among EA firms, our library is real, and recurring managed revenue is the precedent that makes service firms more valuable. Where it does not yet: nobody has paid us a management fee, we do not know how many hours an agent costs us a month or who builds when Amanda is facilitating, the phrase 'administrative builders and managers' is not how a buyer would say it (they hear AI consultant or IT contractor), the credit tiers need to become discovery, build and per-agent management, and the cannibalization answer waits on the flat-rate EA price. The biggest thing we could do to this is stretch one founder across a build, a bootcamp calendar and a changing EA business before the first number is logged. Mirror's note: the pitch holds on credentials, niche and direction; it is silent or contradicted on demand for management, hours per agent, margin, name and price shape, and nothing in it has been shown with customer evidence."
   },
   {
    "persona_id": "customer-buyer",
@@ -126,15 +127,17 @@
    "layer": "stakeholder",
    "relevance": "High",
    "competence": "Moderate",
-   "rationale": "Decides whether demand is real"
+   "rationale": "Decides whether demand is real",
+   "view": "Speaking as a CEO or COO of a 10-500 person company: if I already have a Hamilton Raye EA, I would say yes to $1,500 a month for three agents my EA checks, because I am buying more from people I trust, not a new AI budget I do not have (most firms like mine spend about $16 a head a month on AI and have no AI budget at all). I would not pay $3,000 for 'managed agents' from a firm I do not know when 40 hours of a US EA costs about $2,600 and my IT provider will quote $950 to run agents, and I would not pay $1,200 per reviewed agent once I have three of them. I keep paying only if every month shows me what ran, what broke and what got better, and I never find a failure before you do. 'EA + agents' I could repeat to a peer; 'AI chief of staff' sounds like a $40 app or a $200K hire. Before I sign, my own EA has to see this as help, and in a Microsoft shop my IT provider has to grant access. The fastest way to lose me is a quiet break or a fee with nothing to show for it."
   },
   {
    "persona_id": "end-user",
    "name": "Executive user",
    "layer": "stakeholder",
    "relevance": "High",
-   "competence": "Moderate",
-   "rationale": "Decides whether it sticks"
+   "competence": "Low",
+   "rationale": "Decides whether it sticks",
+   "view": "Speaking as the executive who gets this output every day: I will keep it if it quietly does a few things the way my EA would, arrives where I already work, and someone tells me monthly what it did and what it caught. I will stop opening it when it repeats what I already know or I correct the same thing three weeks running. The unforgivable errors are a wrong email sent in my name and a missed or double-booked meeting; one of those and the account is over, so for the first 90 days it drafts and stages and a person presses send. Knowing a Hamilton Raye EA reviews the work raises my trust, as long as the review is fast and the promise is specific; it is the one thing a self-serve tool cannot give me. Speaking briefly as the client's in-house EA: if this arrives as a replacement I will starve it of context and steer my boss around it, and if I am made the agent owner I will make it better than you can. The biggest thing I could do to this effort is quietly stop using it while still being billed. Nothing in the material shows any user using the firm's agents yet, so measure that first. Confidence is Low on the numbers and Moderate on the pattern; the sources are secondhand and vendor-heavy."
   },
   {
    "persona_id": "key-partner",
@@ -142,23 +145,26 @@
    "layer": "stakeholder",
    "relevance": "High",
    "competence": "Moderate",
-   "rationale": "Platform risk"
+   "rationale": "Platform risk",
+   "view": "Speaking first for Anthropic's partnerships team: I want this firm, but not for the reason its pitch gives. We already give away the generic agent: Claude for Small Business puts ready-made finance, operations and sales workflows into Cowork at no extra charge, scheduled tasks run on every paid plan, and 150-plus approved trainers teach small businesses to use them for free. What we do not have, and are not building for 10-500 person companies, is someone who sits in the executive office, decides which agents are worth running, reviews what they produce and answers for it when one misfires; our own services money goes to Accenture-scale partners and a PE-backed venture aimed at mid-market. So the firm can join the Claude Partner Network today for free, earn Select with two production clients and a public endorsement if it certifies its EAs, and should expect us to absorb monitoring and keep-alive within 12 to 24 months; a price built on 'we keep it running' will not last. We have no delegated-access model for a partner inside a client's org, so the client buys a seat for the agent manager. Microsoft says much the same but routes the work through MSPs that clear its Copilot thresholds; Google gives building away; Notion actively wants a certified partner doing managed support. The biggest thing any of us could do to this idea is ship the free, good-enough version of each Tier 1 agent, which we largely have; the thing that would make us back it is proof, from two clients, that a human-led layer keeps executives using agents after the workshop glow fades."
   },
   {
    "persona_id": "employee",
    "name": "Hamilton Raye EA turned agent manager",
    "layer": "stakeholder",
    "relevance": "High",
-   "competence": "Moderate",
-   "rationale": "Role shift"
+   "competence": "Low",
+   "rationale": "Role shift",
+   "view": "As a senior EA at Hamilton Raye, I would take the agent-manager role if it came as a promotion with a written scope, a pay step of roughly $44-52 an hour (about $92,000-108,000, inside what the firm can carry and well under the $130,000-160,000 software firms post), and a rule that the firm, not me, owns an agent's mistake. I would not take it as 'your job plus agents.' What scares me is two things: my name on an error the executive never sees the model behind, and losing the one-to-one trust with my executive that is the whole reason I am good at this. So keep me on my client and give me five to ten hours a week of agents, not a pool of strangers' agents. On capacity, the 60-agent figure only works if each agent costs me about 35 minutes a week and nothing ever breaks; the 6 to 15 figure is the one I would sign up for, and I would want 8 to 12 agents across 3 clients in the pilot. I would want 30 to 40 hours of paid training on monitoring and incidents first. The first manager should be a volunteer who already uses the firm's own agents; the builder after Amanda should be a contractor or part-time internal builder until three clients are paying. Nobody here has actually been asked, so all of this is my reasoning, not their answer."
   },
   {
    "persona_id": "channel-partner",
    "name": "Referral partners",
    "layer": "stakeholder",
    "relevance": "Moderate",
-   "competence": "Moderate",
-   "rationale": "Distribution beyond Amanda"
+   "competence": "Low",
+   "rationale": "Distribution beyond Amanda",
+   "view": "Speaking as the people who could bring this firm clients: alumni, an IT MSP, a peer firm like Drips, and a fractional-executive or private-equity operating-partner network. Alumni would refer for a free build or a case study, not cash. Peer firms and networks would refer if they can say it in one sentence, 'EA plus agents we run', and get either about 10% of first-year fees (5% in year two) or a member rate, depending on whether they can take money. The MSP is where this turns. Its vendor, Pax8, is telling it to build and run agents for its own clients and keep the revenue, so if the firm needs admin access to the client's Microsoft tenant or prices a managed package against the MSP's per-agent band, the MSP will say 'we can do that' and the client will believe its IT provider. We would send you business once we have seen it work, but none of us has seen it demonstrated, and no one has signed a partner agreement. Until the pilot shows hours per agent and a cap on how many clients you can serve, the channel is a list of friendly introductions, not distribution."
   },
   {
    "persona_id": "investor",
@@ -250,6 +256,25 @@
    "summary": "Four conflicts. C-001 ruled (source's GBP figure stands). C-002 (Alpenglow setup and monthly unconfirmed) and C-003 (gmail.send scope) tiered 2. C-004 manager capacity (60 vs 6-15 agents per manager) is unresolved and Tier 0: it sets every margin and only the firm's own time logs can settle it.",
    "notable": [
     "C-004 is the round's pivotal unknown"
+   ]
+  },
+  {
+   "n": 4,
+   "purpose": "Stakeholders react",
+   "personas": [
+    "management",
+    "customer-buyer",
+    "end-user",
+    "key-partner",
+    "employee",
+    "channel-partner"
+   ],
+   "abstained": [],
+   "summary": "Six stakeholders reacted. Buyer: every price is compared with EA hours, an MSP fee or a freelancer; a named human reviewer justifies the price; renewal needs a visible monthly change report; existing EA clients are the first buyer. Executive user: keeps it only if output carries EA judgment; draft-and-stage, never send, for 90 days. Employee: the agent-manager role is a 5-10 hour slice for an EA who keeps her client, 8-15 agents per manager realistic, so Managed-only at $450 does not cover a dedicated manager. Platform: Anthropic gives generic admin builds away free and pays partners for the human adoption and accountability layer; no service-seat access exists. Channel: the client's IT MSP is both best referrer and latent rival; referral norm about 10% of year-one fees. Founder mirror: most weak points are already admitted in the firm's own notes.",
+   "notable": [
+    "Generic builds are now free from the platform; the managed, accountable layer is what is left to sell",
+    "Reviewed tier priced per agent crosses the cost of 40 EA hours at the third agent",
+    "C-004 narrowed toward 8-15 agents per manager"
    ]
   }
  ],
@@ -2189,6 +2214,594 @@
    "carried_from": null,
    "reverified": null,
    "supersedes": null
+  },
+  {
+   "id": "E-161",
+   "claim": "Pitch as stated at intake: Hamilton Raye knows how executives' admin work should run, already builds and runs its own agents, most companies cannot build or maintain agents, and agents break as tools and models change; a firm that builds from real EA expertise and then manages becomes more valuable and less hours-bound than an EA agency, and the bootcamp becomes a pipeline.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "brief.md, 'The case as its proponents state it'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-162",
+   "claim": "Founder's framing at intake: become 'administrative builders and managers', building agents from the firm's knowledge and experience and managing them for companies, which would change how the firm operates; stated concerns are pricing every piece, who else does this, and a cheap test.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "brief.md, 'Goal and path' and 'Stated concerns'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-163",
+   "claim": "Beliefs the founder wants tested: companies pay monthly to have agents managed, EA know-how differentiates against AI agencies and vendors, delivery at healthy margin with Amanda building first, platforms will not make the managed layer unnecessary, and it strengthens rather than cannibalizes the EA business.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "brief.md, 'Beliefs to test'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-164",
+   "claim": "Doc 01 retainer draft: Sustain $2,500, Build $4,500, Transform $6,500 a month in credits; maintenance-only $500-1,000 flat for about 10 skills; open items listed by the draft itself: hours per credit, builder cost, who the builder is, clients per builder, overlap with the EA retainer; status 'draft, prices are placeholders'.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/01-post-bootcamp-retainer.md, 'Recommended tiers', 'Open'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-165",
+   "claim": "Docs 02 and 03 state their own limits: bootcamp prices are placeholder ranges with no statement that any client paid them; the EA bootcamp page says 'every dollar figure is a proposal to test', the wins log is not started, and public hours-saved claims are to be held back because of hourly billing and the flat-rate move.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/02-exec-bootcamp-pricing.md; documents/03-ea-bootcamp-pricing.md, 'Billing context'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-166",
+   "claim": "Doc 04: the firm has built and runs about 15 named skills across Notion, Slack, Gmail, Calendar, Attio, PandaDoc and QuickBooks, including a nightly inbox triage for one executive; build hours, run cost and error rates are not recorded. Doc 02 states that a handed-over skill is not maintained unless a retainer says so.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/04-ai-at-hamilton-raye-and-agent-library.md; documents/02, 'Skill Building Plan'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-167",
+   "claim": "US small-business AI spend is small and mostly unbudgeted: Clarify Capital (n=363 owners, 2026) says 71% now pay for AI (41% a year earlier) and 59% have no set AI budget; Thryv 2026 survey (n=561) says 53% spend at least $100/month on AI tools; Ramp Winter 2026 spend data gives a median of $16 per employee per month on AI, and Ramp Spring 2026 says 50.4% of US businesses paid for AI services in March 2026.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://clarifycapital.com/small-business-ai-spending ; https://ramp.com/reports/2026-winter-business-spending-report ; https://assets.ramp.com/nextjs/files/spring-2026-business-spending-report.pdf ; Thryv figure via https://bolt.new/blog/the-small-businesses-winning-with-ai-arent-tech-companies (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-168",
+   "claim": "Salesforce SMB trends (n=3,100 SMB leaders, 18 markets, fieldwork Jul 28-Sep 1 2026): 89% expect AI investment to rise next year; 54% lack in-house agent-building expertise. Search summary also reports 76% of SMB leaders keep a human involved in every agentic AI project (source page among Salesforce/Upwork results; attribution not confirmed).",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://salesforce.com/news/stories/smb-ai-trends ; https://www.upwork.com/resources/state-of-ai-in-smbs (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-169",
+   "claim": "Pax8 SMB AI Pulse: March 2026 (n=400 US SMB leaders) 84% would trust an outside technology advisor to help implement AI; Q2 2026 share of SMBs increasing tech spend fell from 48.5% (Q1) to 42%; Q3 2026 (n=1,150, US/UK/DE/SE) 67% of AI-engaged firms have built at least one AI solution in regular use and 49% of those paying for AI got at least one bill or usage charge higher than expected.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://lite.aol.com/tech/story/0022/20260324/9677293.htm ; https://www.globenewswire.com/news-release/2026/07/13/3326217/0/en/Pax8-Research-Finds-Small-Businesses-All-in-on-AI-with-2-in-3-Projecting-Stronger-Competitive-Composure.html ; https://pax8.com/en-us/news-post/pax8-research-finds-small-businesses-are-building-ai-faster-than-they-can-govern-it/ (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-170",
+   "claim": "Trust limits on unsupervised agents: Bluevine/Centiment (n=942 owners, Apr 7-9 2026) data security and privacy is the top AI barrier at 33% (23% in 2025), accuracy distrust 31%, and 22% are completely confident AI can do low-level tasks without human supervision; Simply Business (n=1,047) 86% rate the ability to speak to a human as important in AI-led services; Small Business Expo (n=285) 14.4% would let an AI agent spend up to a preset limit.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.bluevine.com/blog/small-business-ai-trends-report-2026 ; https://www.simplybusiness.com/small-businesses-are-using-ai-but-theyre-not-letting-it-run-the-show-2026-outlook/ ; https://www.thesmallbusinessexpo.com/blog/the-trust-gap-small-businesses-are-using-ai-more-but-still-dont-fully-trust-it/ (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-171",
+   "claim": "Agency Management Institute 2026 survey of 400 client decision-makers (secondary write-up): only 29% expect AI to reduce agency fees; Setup 2025 survey: 61% of clients who ended an agency relationship cited dissatisfaction with value. An EA staffing co-founder told Fortune (2026) few clients have told him they are cutting EA roles.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://speckyboy.com/agency-charge-less-ai-assisted-solutions/ ; https://fortune.com/2026/07/05/ai-displacement-executive-assistants-secretaries-skills-adaptation/ (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-172",
+   "claim": "Retainer churn drivers named across MSP and automation-agency sources: value not seen early, unclear return, something breaking quietly, no clear reporting; JumpCloud SME surveys (2024-2025): cost is the most common reason SMEs stopped working with an MSP and the share who see their MSP as cost-effective fell from 58% to 41%. Kaseya 2026: MSPs reporting typical customer spend above $25,000/yr fell to 41% from 75%.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://ciela.ai/blogs/why-ai-automation-clients-churn-and-how-to-keep-them ; https://connectwise.com/blog/scalability/msp-client-retention---why-clients-fire-msps ; https://jumpcloud.com/blog/smbs-are-cutting-msp-contracts-how-to-prove-your-value ; https://www.itpro.com/uk/technology/artificial-intelligence/ai-demand-soars-as-traditional-deal-sizes-shrink-kaseya-reports (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-173",
+   "claim": "Who decides: Pax8 data (secondary) has SMB founders/owners driving AI decisions in 42% of firms; Techaisle: business management controls SMB cloud-application purchase authority over IT about 8:1; G2 enterprise LLM study: only 13% name finance/procurement/budget authority as the veto, the rest is security, legal and governance.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.secureworld.io/industry-news/smb-ai-governance-security ; https://techaisle.com/blog/326-smb-and-midmarket-bdms-control-cloud-business-applications-purchase ; https://learn.g2.com/tech-signals-who-approves-enterprise-llm-purchases (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-174",
+   "claim": "'AI chief of staff' price anchors seen by a buyer: Ambient lists $500/year (~$42/month) for startups/SMBs; a founder-focused service $500/month; a vendor blog cites Glassdoor 2026 US chief-of-staff total compensation $164K-304K, median ~$218K.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://www.ambient.us/pricing ; https://chiefof-website.pages.dev/founders ; https://gravity.fast/blog/ai-chief-of-staff/ (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-175",
+   "claim": "Upwork State of AI in SMBs 2026 (n=195 leaders at 10-99 employee firms): 62% plan to hire AI specialists as freelancers within three months; 74% report productivity gains from AI but most gains are under 25%.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.upwork.com/resources/state-of-ai-in-smbs ; https://www.upwork.com/resources/how-smbs-are-using-freelancers (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-176",
+   "claim": "Vendor guides put SMB AI-automation retainers at $500-1,500/month (small business) and $1,500-4,000 (mid-market), support-only retainers at $500-2,000/month; one agency says it tells 'a fair number of people to just buy a software seat instead'.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://dev.to/jahanzaibai/what-do-ai-automation-services-actually-cost-the-2026-pricing-reality-595k ; https://dev.to/erik_anderson_c41dbafd423/ai-consulting-for-small-business-what-it-costs-and-when-to-skip-it-2iba (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-177",
+   "claim": "Gartner research, cited secondhand by Userflow (a vendor blog), says often less than half, and sometimes under a third, of purchased AI tool licenses see active use after several months; generic one-size-fits-all output is named as a driver. Primary Gartner figure not located.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "Userflow, 'AI assistant product adoption' blog (search result, 2026-12-21)",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-178",
+   "claim": "Sequoia generative-AI app report (2023), cited via Voicebot: generative AI apps see steep drop-off after signup because users do not find enough value to return daily. Consumer apps, 2023; directional only.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "voicebot.ai, 'Generative AI Apps Struggle With Retention and Engagement', 2023-10-03",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-179",
+   "claim": "EA community discussion as reported by secondary articles (Reddit not read directly): EAs trust AI to fix or reword a draft they wrote, not to write it from scratch; one EA ran a quality check and found many mistakes; the most-upvoted skeptical reply warns against trusting AI prioritization of an executive's inbox; a vendor-adjacent guide says the 20% of mail an auto-reply misses is the 20% the EA role exists for.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "theaicareerlab.com 'Why Most AI Email Assistants Fail for Executive Assistants'; jobrise.io 'AI for Executive Assistants' (search result summary, 2026-12-21); vendor content",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-180",
+   "claim": "One Reddit EA reported a boss who suggested AI could replace assistants and asked her to use AI to replace herself (secondhand, via article summary, not verified at source).",
+   "source_tier": "T3",
+   "reliability": "E",
+   "locator": "search result summary of jobrise/theaicareerlab articles, 2026-12-21",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-181",
+   "claim": "Fortune (2026-06-22, Kristin Stoller): layoffs of EAs at large firms (PwC and McKinsey named in one snippet) coexist with the view of a staffing co-CEO that the best assistants will become proxies for the executives they support, 'less assistant, more executive'. Fortune also reports a Payscale finding that EA pay is rising; the primary Payscale EA data was not found.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "fortune.com/2026/06/22/executive-assistant-ai-era-more-responsibilities-proxy-human/ (search result summary)",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-182",
+   "claim": "Email-assistant category design: most AI email tools default to drafting for human approval; Fyxer says every email needs review before it goes out; a Lindy comparison says Fyxer-style sorting 'has to earn your trust' and mislabeled important mail forces manual folder checks. No search result reported a specific wrong-send incident.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "missiveapp.com blog; lindy.ai 'Fyxer vs Superhuman' (search result summary, vendor content)",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-183",
+   "claim": "Superhuman auto-drafts: one independent review accepted 4 of 30 AI drafts without manual edits; Superhuman's co-founder reported 40% of auto-drafts sent within a day, 60% of those unedited. Figures conflict and come from a reviewer and a vendor respectively.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "techpoint.africa 'I tested Superhuman AI'; techcrunch.com 2026-07-14 (search result summary)",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-184",
+   "claim": "ASAP State of the Profession 2026 as already in the ledger: 76.9% of administrative professionals use AI at work. In-house EAs are therefore already AI users, not bystanders.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "ledger E-027",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-185",
+   "claim": "Anthropic launched the Claude Partner Network in March 2026 with an initial $100M commitment for 2026; membership is free and any organization bringing Claude to market may apply; launch partners named include Accenture, Deloitte, PwC, KPMG, Slalom, Tribe AI and Turing; secondary reports cite 40,000+ firms applied and 10,000+ certified consultants.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "anthropic.com/news/claude-partner-network; claude.com/partners; channelinsider.com/ai/anthropic-claude-partner-network-launch (via web-search summary; pages not opened, WebFetch not used)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-186",
+   "claim": "Claude Partner Network Services Track and Partner Hub (June 2026): new applicants enter at Registered; Select tier reported as 10 certified practitioners, 2 client deployments in production and 1 public customer endorsement; Preferred 100+ certified, 15+ joint customers, 3+ public stories; commentators note the bar is the same for a two-person practice and a global firm. Sources disagree on launch date (Jun 3 vs Jul 26, 2026) and on whether Registered carries a 10-practitioner commitment.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "anthropic.com/news/services-track-partner-hub; channelinsider.com claude-partner-network-services-track; kanerika.com tier requirements; likeone.ai services-track guide (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-187",
+   "claim": "Claude Managed Agents launched in public beta on Apr 8, 2026: Anthropic-hosted runtime for cloud agents, priced at standard token rates plus $0.08 per session-hour, available through the direct Claude API; multi-agent coordination in research preview.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "claude.com/blog/claude-managed-agents; helpnetsecurity.com 2026/04/09; thenewstack.io (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-188",
+   "claim": "Claude for Small Business launched May 13, 2026: a plugin inside Claude Cowork connecting QuickBooks, PayPal, HubSpot, Canva, Docusign, Google Workspace and Microsoft 365, with ready-made agentic workflows (15 per Anthropic, 30 per TechRadar) across finance, operations, sales, marketing, HR and customer service; user approves before anything is sent, posted or paid; no extra charge beyond Claude licenses (Axios). A Sept 2026 update reports 150+ organizations trained as Approved Claude SMB Trainers running 750+ free workshops, a free SMB tour with Tenex.co, and 14 integration partners hosting webinars.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "anthropic.com/news/claude-for-small-business; axios.com 2026/05/13; techcrunch.com 2026/05/13; claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs (via web-search summary; trainer figures from a non-English locale copy)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-189",
+   "claim": "Anthropic, Blackstone, Hellman & Friedman and Goldman Sachs announced (May 4, 2026) a roughly $1.5B AI services company to embed engineers and build custom Claude tools in mid-sized, largely investor-owned companies (early targets community banks, regional hospitals, mid-sized manufacturers); it joins the Claude Partner Network. OpenAI formed a rival PE joint venture.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "fortune.com 2026/05/04; axios.com 2026/05/04; anthropic.com/news/enterprise-ai-services-company (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-190",
+   "claim": "Secondary reports: Anthropic is funding a Claude Frontier Academy ($100M) to train 10,000 deployed engineers by end of 2027; early cohorts drawn from Accenture, Bain, Capgemini, Deloitte, McKinsey and similar; no route for independent small firms stated.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "smallbiztrends.com anthropic-commits-100-million-to-train-10000-ai-deployment-engineers (via web-search summary; primary announcement not found)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-191",
+   "claim": "Claude Cowork on Team/Enterprise: owners can switch Cowork on or off org-wide (on by default); OpenTelemetry export is available on Team and Enterprise for SIEM pipelines; org approval settings do not apply to scheduled tasks (a run uses saved always-allow preferences); no documented shared or org-owned scheduled tasks were found.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "support.claude.com/en/articles/13455879; claude.com/docs/cowork/team-enterprise-legacy; claude.com/resources/articles/cowork-for-enterprise (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-192",
+   "claim": "Claude plugin directory: open to all Cowork and Claude Code users; submissions must be public repositories (closed-source not accepted), get automated review, and since a Sept 2026 portal can be submitted by developers on paid plans. Private plugin marketplaces (Git repos) distribute to a subset of users and are not reviewed by Anthropic.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "claude.com/docs/plugins/submit; claude.com/changelog/claude-directory-submission-portal; claude.com/docs/plugins/overview (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-193",
+   "claim": "Claude Marketplace (limited preview, launched about March 2026): enterprise customers apply part of an existing Anthropic commitment to buy partner software; Anthropic invoices; launch partners Snowflake, GitLab, Harvey, Rogo, Replit, Lovable; Anthropic said it does not currently plan to take a commission.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "claude.com/platform/claude-marketplace; venturebeat.com; digitalcommerce360.com 2026/03/16 (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-194",
+   "claim": "Microsoft partner materials (Sept 2026) list Copilot and Cowork services openings including agent development, governance, FinOps for AI, change management and 'ongoing managed services'; a Copilot Cowork plugin guide covers packaging skills and connectors as Microsoft 365 apps. The Microsoft 365 Copilot specialization requires an active Solutions Partner designation and 1,000 MAU growth of M365 Copilot in the trailing 12 months. A Copilot Agents voucher program (from July 1, 2026) gives nominated customers services credit redeemable only with eligible program partners.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "partner.microsoft.com/blog/article/ai-at-work-marketing-moment-sept-2026; partner.microsoft.com/partnership/specialization/microsoft-copilot; partner.microsoft.com/blog/article/whats-new-for-partners-2026-issue-3 (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-195",
+   "claim": "Microsoft licensing: Agent 365 is licensed per user, tied to the user benefiting from or responsible for the agent's actions, covering agents using delegated access; a Microsoft Q&A answer says B2B guest accounts cannot be assigned a Copilot license; a Microsoft Learn module lists external consultants as people an organization may assign its own licenses to. Copilot Cowork needs an M365 Copilot Business or M365 Copilot license plus usage-based billing.",
+   "source_tier": "T2",
+   "reliability": "C",
+   "locator": "microsoft.com/licensing/faqs/122; learn.microsoft.com/en-us/answers/questions/5847621; learn.microsoft.com/training get-started-no-code-copilot-agents-sharepoint; pax8.com/blog/microsoft-copilot-cowork (via web-search summary; guest-license point is a forum answer)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-196",
+   "claim": "Pax8 lists Microsoft Agent 365 on its marketplace from May 1, 2026 as a governance layer MSPs use to observe and secure client agents (agent registry, usage analytics); Pax8 also says it holds Anthropic authorization to provide Claude to MSP customers through Amazon Bedrock (Apr 2026).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "pax8.com/blog/microsoft-agent-365; pax8.com/blog/claude-smbs-amazon-bedrock (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-197",
+   "claim": "Google Workspace Studio (announced Dec 3, 2025; rolled out to all Rapid and Scheduled Release domains by Mar 19, 2026): no-code agents built by describing a task in plain language, shareable like Workspace files, with third-party connectors (Asana, Jira, Salesforce, Mailchimp) and Apps Script extension.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "workspaceupdates.googleblog.com/2025/12/workspace-studio.html; workspace.google.com/blog introducing-google-workspace-studio; 9to5google.com 2025/12/03 (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-198",
+   "claim": "Notion runs a Solutions Partner program with a Consulting Partner track whose services explicitly include implementation, training and 'ongoing managed support'; requirements are three badges, Administrator and Service Specialist certifications and client experience; Notion offers customers a free 30-minute session with a certified expert on Custom Agents and lists a 'Partner-Powered Custom Agents' template collection.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "notion.com/help/become-a-notion-partner; notion.com/consulting-partner-program; notion.com/md/booktimewithcustomagentexpert; notion.com/templates/collections/partner-powered-custom-agents (via web-search summary; undated)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-199",
+   "claim": "Zapier kept and formalized its services channel after shipping self-serve automation and AI: Zapier Experts became the Solution Partner Program (Jan 27, 2025) with a directory, referrals and co-marketing for agencies and consultants.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "zapier.com/blog/solution-partner-program (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-200",
+   "claim": "Axial Search (updated Jul 2026), from 1,575 US AI operations postings since Jan 2026: overall median about $156,000, manager-level median $160,000, middle band $130,000-200,000. Technology-sector roles; aggregator analysis.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "axialsearch.com/insights/ai-operations-salaries (search result summary; not opened)",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-201",
+   "claim": "Live postings: Whip Around Operations Manager, AI Enablement $130,000-160,000 remote (posted 2026-07-21); Mission Lane Operations Senior Manager, AI $136,000-162,000; Scale AI Engineering Manager AgentOps $216,200-270,250; FurtherAI Agent Engagement Manager $180,000-250,000 on-site. All are inside software or fintech companies, not admin services.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "web search result snippets, 2026-12-21; postings not opened, may be closed",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-202",
+   "claim": "No reliable 2026 pay figure found for the exact title 'AI automation specialist' or an EA-to-agent-manager role at a services firm. Closest benchmarks: executive assistant national midpoint about $73,000, marketing automation specialist about $86,000; Robert Half 2026 projects 2.6% EA pay growth and says automation skills may earn higher starting pay.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "web search result summary, 2026-12-21 (Robert Half salary trends page; not opened)",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-203",
+   "claim": "Secondary sources (Fortune June and July 2026, others) describe EAs moving toward chief-of-staff or operations-style scope as AI takes task work; AI-fluent EAs are reported to command higher pay than general clerical staff. Commentary, not pay data.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "web search result titles and summary, 2026-12-21 (Fortune 2026-06-22 and 2026-07-05; not opened)",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-204",
+   "claim": "Hamilton Raye posts EA pay of $28-32/hr part-time and $35-40/hr full-time (about $73,000-83,000 a year at 2,080 hours for the top step), with benefits at 30+ hours; carried from E-086. Wages are about 70% of employer cost (E-085).",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "ledger E-086, E-085",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-205",
+   "claim": "Zirtual case: a VA/EA firm that changed its assistants' employment model and its operating model at once paused operations in 2015; carried from E-062. The people-side lesson is that role-model changes hit staff cost before revenue arrives.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "ledger E-062",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-206",
+   "claim": "Oversight capacity: no measured human-to-agent ratio exists; practitioner range about 4 agents (clarification-heavy) to 10-15 (productive engineers with detailed specs), with 1:50-100 cited only for routine tasks without a primary study; carried from E-143.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "ledger E-143",
+   "retrieved": "2026-12-21T04:00Z",
+   "recorded_by": "employee",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-207",
+   "claim": "Pax8 launched the Managed Intelligence Provider (MIP) program and Managed Intelligence Services at Beyond 2026 (June 2026); MIS is delivered by Pax8 Professional Services alongside the partner or white-label, the partner keeps the customer relationship and revenue; MIS pricing is outcome-priced; Agent Gateway (preview) gives MSPs one control point over clients' agents. Trade press names no referral fee or commission rate and Pax8's own partner terms were not found.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.channelinsider.com/channel-business/channel-analysis/pax8-marketplace-mip-program-ai-services/ ; https://www.channele2e.com/news/pax8-wants-msps-to-turn-smb-ai-demand-into-managed-services",
+   "retrieved": "2026-12-21T03:00Z",
+   "recorded_by": "channel-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-208",
+   "claim": "Consulting and agency referral fees: 5-15% common (one source 5-20%); 10% of revenue is the most common anchor, 5% second; professional services often pay 10-15% of first-year billings; 12-month caps or a step-down (10% year one, 5% year two, 0% after) are typical; collect a W-9 for 1099; disclose the fee to the client before they decide. Sources are SaaS, agency and general consulting blogs, not PE or fractional networks.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://consultingsuccess.com/consulting-referral-fees ; https://sakasandcompany.com/agency-sales-referral-fees/ ; https://referralhero.com/blog/finders-fees",
+   "retrieved": "2026-12-21T03:00Z",
+   "recorded_by": "channel-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "E-209",
+   "claim": "Claude Partner Network (March 2026, $100M initial): free membership, Partner Portal, public Services Partner Directory where buyers look for Claude firms; Services Track tiers added June 2026 starting at 'Registered', promotions Jan 1 and Jul 1; certifications belong to individuals; trade press reports 40,000+ applicants and 10,000+ certified consultants. No referral payment to partners reported.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://www.anthropic.com/news/claude-partner-network ; https://www.anthropic.com/news/services-track-partner-hub ; https://www.channelinsider.com/ai/anthropic-claude-partner-network-launch/",
+   "retrieved": "2026-12-21T03:00Z",
+   "recorded_by": "channel-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
   }
  ],
  "findings": [
@@ -4061,6 +4674,1359 @@
     "timing": "before first client",
     "exposure": "Counsel time and insurance premium unquantified; no source for either"
    }
+  },
+  {
+   "id": "F-073",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 1, 'the firm already builds and runs agents from real EA expertise'. Holds. The library is large and multi-connector, including a nightly inbox triage for one named executive, which is the nearest thing to a managed agent the firm already operates. What the pitch cannot yet show is any run log, hours or error rate for them, so 'we can run them for others' is proven in kind but not in cost.",
+   "confidence": "High",
+   "evidence_strength": "Strong",
+   "evidence_ids": [
+    "E-166",
+    "E-002",
+    "E-076",
+    "E-117"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The strongest credential is real and should lead the pitch; the missing log (G-019, G-033) is the free first step.",
+   "driver": "team_execution",
+   "question": "lands",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-040",
+     "F-054",
+     "G-019",
+     "G-033"
+    ]
+   }
+  },
+  {
+   "id": "F-074",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 2, 'most companies cannot build or maintain agents themselves, and agents break'. Partly holds, partly outdated. Maintenance burden is real (model retirements, connector changes, no native failure alerts, F-055, F-056) and 73% of small firms say they need help (F-019). But platforms now ship self-serve scheduled agents on every paid plan (F-004) and 76.9% of admins already use AI (F-007), so 'cannot build' is weakening; 'will not keep them running' is the stronger version.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-161",
+    "E-004"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Reframe the problem from 'they cannot build' to 'nobody owns keeping them working'. That is the claim the evidence supports.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-004",
+     "F-007",
+     "F-019",
+     "F-055",
+     "F-056"
+    ]
+   }
+  },
+  {
+   "id": "F-075",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 3, 'companies will pay monthly for someone to manage agents, not just build them'. No buyer evidence. Operate-only fees are published ($250 per system, $950-2,000 a month, F-001, F-006) but the managed IT precedent shows only 13% of MSPs earn meaningful revenue from managed AI (F-011), AI agency retainers often end once the build is done (F-015), and buyer commentary doubts maintenance retainers for untouched agents (F-052). No client of the firm has paid a management fee.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-163",
+    "E-004"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "This is the core belief and the least proven. The 90-day paid pilot with a priced management line (F-041) is what turns it into evidence.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-001",
+     "F-011",
+     "F-015",
+     "F-052",
+     "F-041"
+    ]
+   }
+  },
+  {
+   "id": "F-076",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 4, 'a firm that builds and manages becomes more valuable and less hours-bound than an EA agency'. Holds in direction, with a cap. Recurring managed revenue is the precedent for higher multiples (F-012) and one agent manager could carry about $27-30K a month of revenue against about $7.8K for an hourly EA (F-029). But the capacity model is contested (C-004, technical-feasibility finds 6-15 agents per person, F-059), managed-services gross margin tops out near 46-50% (F-013), and the 50% margin clause in the milestone sits at that ceiling.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-161",
+    "E-004"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Leverage is plausible, not shown. The pitch should say 'less hours-bound if hours per agent hold' and carry C-004 rather than the larger capacity figure.",
+   "driver": "economics",
+   "question": "lands",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-012",
+     "F-013",
+     "F-029",
+     "F-059",
+     "C-004"
+    ]
+   }
+  },
+  {
+   "id": "F-077",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 5, 'EA know-how differentiates us from AI agencies and software vendors'. Holds in a narrow sense. No large EA or VA firm sells build-and-manage agents (F-002, F-014) and generic agencies do not carry executive-admin knowledge, so the niche is unoccupied. But the ledger finds no buyer proof that the know-how changes a purchase decision (F-051), and the best-placed rival for the same wallet is the client's IT provider (F-005). The pitch must not claim to have invented the category (F-001).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-163",
+    "E-002"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Differentiation is a positioning story today. It becomes a fact only if buyers repeat it back in their own words (G-027).",
+   "driver": "solution_differentiation",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-001",
+     "F-002",
+     "F-005",
+     "F-014",
+     "F-051"
+    ]
+   }
+  },
+  {
+   "id": "F-078",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 6, 'administrative builders and managers' as the name of the thing. Needs reframing. The product-positioning seat finds it describes the supplier's role, not the buyer's outcome, and buyers translate it to 'AI consultant' or 'IT contractor' and compare it with $950-2,000 operate fees (F-047). 'Managed agents' has no agreed meaning (F-048). 'EA + agents', one flat monthly fee, is the phrase buyers repeat most easily (F-050, F-053), and it is the founder's own flat-rate move. The founder's phrase works as an internal operating model, not a sales line.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-162"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Keep 'administrative builders and managers' for the team and use 'your EA team, plus agents we build and run' with buyers.",
+   "driver": "solution_differentiation",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "contradicted",
+    "mirror_ids": [
+     "F-047",
+     "F-048",
+     "F-050",
+     "F-053"
+    ]
+   }
+  },
+  {
+   "id": "F-079",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 7, the draft credit tiers ($2,500 / $4,500 / $6,500 a month). Needs reframing. The market prices build-then-manage as discovery plus build plus monthly management, not credits (F-022); credits hide the recurring management fee and are the weakest of the four briefed options (F-039); the a la carte $500-1,500 build price is below the $2,000-8,000 setup band (F-023); and maintenance-only at $500-1,000 for ten skills is at or below cost (F-024). The draft is labelled placeholders and its own open list names the missing hours, so this is a gap the doc already admits, not a hidden one.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-164",
+    "E-073"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Move to the three-part shape and per-agent management pricing (F-026, F-032) and test the numbers in the pilot. AC's own t-shirt-size and discovery-in-the-offer inputs already point there (E-116).",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "contradicted",
+    "mirror_ids": [
+     "F-022",
+     "F-023",
+     "F-024",
+     "F-039",
+     "F-026",
+     "F-032"
+    ]
+   }
+  },
+  {
+   "id": "F-080",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 8, 'Amanda builds first, then a dedicated team builder, at a healthy margin'. No evidence either way. Hours per skill, builder cost per hour and clients per builder are unsupplied (G-003, G-018), the model breaks on delivery hours (F-027, F-040), and the plan needs about 150 builder hours and 25 founder hours a month for three clients while Amanda is also lead bootcamp facilitator on a 1:3 ratio (F-033, E-004, E-005). The founder's own time is the scarcest unpriced input.",
+   "confidence": "High",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-164",
+    "E-165",
+    "E-004"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Capacity is the likeliest quiet failure. It needs a logged number, then an explicit founder-hours budget Jan-May 2027 (G-023).",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-027",
+     "F-033",
+     "F-040",
+     "G-003",
+     "G-018",
+     "G-023"
+    ]
+   }
+  },
+  {
+   "id": "F-081",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 9, 'it strengthens rather than cannibalizes the EA business'. Conditionally holds. The model says agents add revenue only when billed, and under pure hourly billing a client who automates simply buys fewer hours (F-030). The firm's own page already says as much: it holds back any hours-saved claim because of hourly billing and the flat-rate move (E-075, E-114). The upgrade path inside the flat plan is the only option where agents add rather than displace (F-037). The EA hourly rate, client count and flat-plan price are all unsupplied (G-001, G-002, G-022).",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-163",
+    "E-165",
+    "E-075",
+    "E-114"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The cannibalization belief cannot be confirmed until the flat-rate plan is priced. The pitch should be sequenced behind that decision, not beside it.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-030",
+     "F-037",
+     "F-043",
+     "G-001",
+     "G-002",
+     "G-022"
+    ]
+   }
+  },
+  {
+   "id": "F-082",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 10, 'platform vendors will not make the managed layer unnecessary within the horizon'. Weakly supported at best. Platforms already ship the build layer to end users (F-004) and Claude scheduled tasks are tied to one person's seat with no native failure alerts (F-054, F-055), which is the gap a managed layer fills today. Nothing in the ledger says that gap stays open for 12 months, and the founder's own library is built on the platforms that would close it.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-163"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The managed layer's value is the operating gap, which is time-limited. Contract for 3-month terms and keep the library portable.",
+   "driver": "market_timing",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-004",
+     "F-054",
+     "F-055",
+     "F-060"
+    ]
+   }
+  },
+  {
+   "id": "F-083",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 11, 'the bootcamp turns into the pipeline'. Plausible, untested. Doc 01 cites usage stalling 4-8 weeks after a workshop, which is the demand argument for a follow-on (secondary, flagged 'verify'). The bootcamp prices are placeholders with no stated paid client, the EA bootcamp has no wins log, and the firm's own conversion history from bootcamp to build is not recorded (G-014). The warm list of existing EA clients and alumni is the reachable market for the milestone (F-010), and its size is unknown (G-021).",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-161",
+    "E-165",
+    "E-004"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "This is the right first buyer on the evidence but the pipeline has no conversion rate. The pre-sale gate (F-041) produces it.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-010",
+     "F-041",
+     "G-014",
+     "G-021"
+    ]
+   }
+  },
+  {
+   "id": "F-084",
+   "persona": "management",
+   "phase": 4,
+   "statement": "What the pitch has stopped saying, or never says. It does not name the IT provider as the rival (F-005), does not give hours per agent, does not state who carries liability for an agent's mistake (F-067, F-069), and does not say how agents run in client-owned accounts, which doc 02 itself treats as outside the firm's control (E-077, F-054, F-061). The doc 03 caution against hours-saved claims also means the firm cannot currently prove its own value in numbers (E-005). These are omissions, not contradictions.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-165",
+    "E-166",
+    "E-077"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Access, liability and insurance are the three gates before a first paid client (F-072); the pitch should state them as part of the offer.",
+   "driver": "capital_risk",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-005",
+     "F-054",
+     "F-061",
+     "F-067",
+     "F-069",
+     "F-072"
+    ]
+   }
+  },
+  {
+   "id": "F-085",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Founder-side risks that could hurt the effort: one person is builder, facilitator and seller, the senior team's roles change (AC's input is the only recorded team view, G-026), the retainer draft has not moved since Oct 26 and the pitch has no customer conversation behind it yet, and the founder's own money and time at risk are not stated. A precedent in this category (Zirtual) shows a firm changing its operating model faster than its cash could follow (F-017).",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-162",
+    "E-164",
+    "E-116"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Treat the pilot as the first customer conversation, and write down the founder-hours and cash-at-risk budget before it starts.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-017",
+     "F-033",
+     "G-023",
+     "G-026"
+    ]
+   }
+  },
+  {
+   "id": "F-086",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "lands",
+   "statement": "Every price on the table will be filed by the buyer under people and services, not AI software. Typical small-business AI spend is tens to low hundreds of dollars a month (median $16 per employee per month; 53% spend at least $100/month; 59% have no AI budget at all), so Agent Care at $1,200, Managed Agents at $3,000 and EA + Agents at $6,000 are 10-50x the line the buyer already has for AI. The buyer will compare them with EA hours ($2,600 for 40 hours at Boldly; $3,000-3,600 at Athena), an MSP operate fee ($950 at O365HQ) or a freelancer, which is the comparison F-003 and F-050 predicted.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-167",
+    "E-020",
+    "E-126",
+    "E-003",
+    "E-037"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The pitch must come from the EA/services budget the buyer already spends, not ask for a new AI budget. For an existing EA client that budget exists; for a company with no EA it has to be created, which is the hard sale.",
+   "driver": "problem_demand",
+   "extra": {
+    "decision": "conditional: buy when it is priced as an increment to a services line the buyer already pays",
+    "total_cost_vs_alternative": "Existing EA client: +$1,500/mo on a ~$2,600-3,600/mo EA bill (+40-58%). New company: $3,000/mo vs ~$2,600/mo for 40 US EA hours or $950/mo MSP operate-only."
+   }
+  },
+  {
+   "id": "F-087",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "lands",
+   "statement": "The human in the loop is what makes the price acceptable, not an add-on. Only 22% of owners are completely confident AI can do low-level tasks unsupervised, 86% want access to a human, data security is the top barrier (33%) and 14.4% would let an agent spend money. A CEO paying $1,200-3,000 a month is buying a named person who owns the agents and answers for them; the Reviewed tier and 'your EA checks it' are what I am paying for. This supports F-026 and F-053.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-170",
+    "E-168"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Lead every package with the named EA or agent manager and the review step; an unattended 'managed agents' offer sells against a $15-30 seat and loses.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "decision": "buy only with a named human reviewer and a stated data boundary (agents run in my accounts)"
+   }
+  },
+  {
+   "id": "F-088",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "lands",
+   "statement": "Price by price, from the CEO/COO chair (no direct buyer evidence; reasoning from the seat and the ledger's comparables): discovery or setup credited to the build lands well and is standard (F-022). $450 per Managed agent lands, it sits inside the $500-2,000 support-retainer band I would be quoted elsewhere. $1,200 per Reviewed agent is the most fragile number: three of them ($3,600) cost more than 40 hours of a US EA, so I would ask 'why not just more EA hours?'. Agent Care $1,200 lands for a bootcamp alumnus who already has skills built. Managed Agents $3,000 is a pass at list for a new company and a maybe at $2,400 with a 90-day exit. EA + Agents $6,000 flat lands only for an existing client whose bill is already near it.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-176",
+    "E-003",
+    "E-020",
+    "E-112",
+    "F-026",
+    "F-032",
+    "F-041"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Keep the per-agent Managed price and the credited discovery; reprice or rebundle the Reviewed tier (per client rather than per agent) before showing it.",
+   "driver": "economics",
+   "extra": {
+    "decision": "conditional: see extra.price_reactions",
+    "total_cost_vs_alternative": "Reviewed x3 = $3,600/mo vs ~$2,600/mo for 40 EA hours (Boldly)",
+    "price_reactions": {
+     "discovery_setup_credited": "buy; standard and fair",
+     "managed_per_agent_450": "buy; inside support-retainer band",
+     "reviewed_per_agent_1200": "conditional; fragile at 3+ agents vs EA hours; prefer per-client review fee",
+     "agent_care_1200": "buy for alumni/existing builds",
+     "managed_agents_3000": "pass at list for a new company; conditional at $2,400 pilot with 90-day exit",
+     "ea_plus_agents_6000": "buy only if near current EA bill; else CFO-level decision",
+     "pilot_addon_1500_ea_client": "buy, conditional on monthly report and 3-month term",
+     "pilot_standalone_2400": "conditional; hardest yes"
+    }
+   }
+  },
+  {
+   "id": "F-089",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "choose_or_leave",
+   "statement": "What makes me renew is seeing work every month and never discovering a silent failure. Churn across MSPs and automation agencies traces to value not being visible, something breaking quietly and unclear reporting; cost is the top reason SMEs drop an MSP and the share who see their MSP as cost-effective fell from 58% to 41%. A management fee with no visible output is the first line cut at a budget review. This corroborates F-052 and F-055.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-172",
+    "E-127"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The monthly deliverable (run log, what broke and was fixed, one improvement, hours returned) is a renewal requirement, and the heartbeat monitoring in F-055 is a sales feature, not an internal chore.",
+   "driver": "economics",
+   "extra": {
+    "decision": "renew if a monthly change report shows work and no failure was found by me first; leave on the first silent break"
+   }
+  },
+  {
+   "id": "F-090",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "choose_or_leave",
+   "statement": "Budgets are tightening and AI bills surprise buyers: the share of SMBs increasing tech spend fell from 48.5% to 42% between Q1 and Q2 2026, and 49% of SMBs paying for AI got a bill higher than expected. A flat monthly fee with model usage capped inside it (F-025) is a reason to choose; usage-metered pass-through or overage I cannot predict is a reason to wait.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "E-169"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Publish one flat number per package with the usage cap stated; keep overage rare and pre-approved.",
+   "driver": "economics",
+   "extra": {
+    "decision": "buy a flat fee; pass on metered usage"
+   }
+  },
+  {
+   "id": "F-091",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "choose_or_leave",
+   "statement": "The three names, from the buyer's chair (no buyer test; reasoning from price anchors). 'EA + agents' is the one an existing client repeats to a peer and anchors on the EA bill they already pay. 'Managed agents' sounds like IT support for AI and pulls in the MSP comparison at $250-950. 'AI chief of staff' splits the anchor between a ~$42/month app (Ambient $500/year) and a ~$218K hire, and over-promises scope for admin agents; at $3,000-6,000 I would expect strategic work. For a company with no EA, 'EA + agents' reads as an expensive EA; 'agents we build and run, checked by an EA' reads better. Agrees with F-047 to F-053.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-174",
+    "E-124",
+    "E-003",
+    "E-020",
+    "F-048",
+    "F-049",
+    "F-050"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Use 'EA + agents' for existing clients; test a second line for new companies; never 'AI chief of staff' as the category.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "decision": "conditional: name decides which comparison I make"
+   }
+  },
+  {
+   "id": "F-092",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "choose_or_leave",
+   "statement": "First buyer, by sub-voice (reasoning from seat and ledger; no Hamilton Raye buyer evidence). Existing EA client: most likely to buy, the $1,500 add-on reviewed by my own EA is a small step inside a relationship I trust. Bootcamp alumnus: would buy Agent Care at $1,200 to keep skills I already paid to build from going stale (doc 02 says they are unmaintained otherwise). New company with no EA: least likely; I have an MSP and can hire a freelancer (62% of 10-99 employee SMBs plan to hire AI freelancers), and 84% of owners would trust an outside advisor, which my MSP already is. Supports F-037 and F-046's order.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-169",
+    "E-175",
+    "E-115",
+    "F-037",
+    "F-046"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Sell the pilot first to existing EA clients and alumni with handed-over skills; one new-company slot is the stretch, as F-038 says.",
+   "driver": "problem_demand",
+   "extra": {
+    "decision": "existing EA client: buy (conditional on monthly report); alumnus: buy Agent Care; new company: pass at $3,000 list, conditional at $2,400 pilot"
+   }
+  },
+  {
+   "id": "F-093",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "hurts",
+   "statement": "Who else must agree, and how they stop it. My own EA or ops lead must see the agents as help, not as the start of replacing them (76.9% of admins already use AI, F-007); if they say 'I already do this in ChatGPT', the add-on dies. In a Microsoft shop my IT provider must grant admin consent (F-058) and can quietly slow-walk it while pitching its own managed AI (F-005). Above roughly $3,000 a month my CFO or partner asks for a term I can leave. Owners drive AI decisions in about 42% of SMBs, but security and governance, not budget, hold most vetoes in the bigger firms.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-173",
+    "E-027",
+    "F-007",
+    "F-058",
+    "F-005"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Sell through the client's EA as the champion, offer the IT provider a defined role, and keep a 3-month minimum with no exit penalty (F-034).",
+   "driver": "solution_differentiation",
+   "extra": {
+    "decision": "conditional: EA champion plus IT consent"
+   }
+  },
+  {
+   "id": "F-094",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "hurts",
+   "statement": "Fear that I will demand a lower EA bill once agents exist is probably overstated: only 29% of agency clients expect AI to cut fees and 61% of those who leave cite value, not price. What hurts is hourly billing itself: if I see hours fall I will pay less, as F-030 says. On a flat plan I care about outcomes, not hours. This partly eases the risk in doc 03 and F-030 rather than contesting it.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "E-171",
+    "E-075",
+    "E-098",
+    "F-030"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Move agent clients onto the flat plan at the same time as the add-on; do not publish hours saved while billing hourly.",
+   "driver": "economics",
+   "extra": {
+    "decision": "buy: flat plan + agents"
+   }
+  },
+  {
+   "id": "F-095",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "Voice of the executive: I will open a daily briefing, inbox summary or follow-up list only if it saves me more attention than it costs, on day one and in week eight. The category pattern is steep early drop-off (Gartner via Userflow: often under half of licenses actively used after several months; Sequoia 2023: low return after signup), and both sources point at generic, one-size output. An executive who already works through a human EA has the opposite starting point: someone who knows how I like things. The offer lands if it is that person's judgment delivered faster, and fails if it reads like any chatbot summary. All sources are T3 and secondhand; no EA-executive-specific retention number exists.",
+   "confidence": "Moderate",
+   "evidence_strength": "Indicated",
+   "evidence_ids": [
+    "E-177",
+    "E-178",
+    "F-007",
+    "F-053"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The pitch's claim of EA know-how as the difference is the thing the executive can feel; it must show in the first week's output (their names, their priorities, their tone), or the product is judged as generic.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "chosen_by": "other",
+    "engagement_vs_norm": "no category figure for EA agents; generic AI tools: often under 50% of licenses active after several months (E-177, secondhand)"
+   }
+  },
+  {
+   "id": "F-096",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "What makes it stick past month two, from the executive's seat, inferred from the category evidence and the firm's own design: (1) it removes a recurring annoyance without adding a step, so output arrives in the channel already used (email, Slack, calendar) and needs no new app; (2) it improves without being asked, and someone tells me what changed; (3) when it fails, a named person answers in the same hour. What makes me stop opening it: summaries that repeat what I already saw, items I must correct three weeks running, and any month in which I cannot say what it did. The managed layer is worth paying for only if I would notice if it were taken away after a month (the seat's test); a silent agent that works fails that test, so the management fee needs a visible monthly line of what ran, what changed and what was caught. No direct evidence on EA-agent retention; reasoning from E-177, E-178 and F-052.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-177",
+    "E-178",
+    "F-052",
+    "F-055"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Renewal depends on visible value: a one-page monthly receipt (runs, catches, fixes, changes) belongs in the offer, and costs little because the firm needs the run log anyway (G-019, G-033).",
+   "driver": "economics",
+   "question": "choose_or_leave"
+  },
+  {
+   "id": "F-097",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "Unforgivable errors, in the executive's order: (1) a wrong or premature email sent in my name; (2) a missed or double-booked meeting; (3) a confidential item routed to the wrong person; (4) a triaged-away message that turns out to matter. The EA community's reported pattern matches: trust is for fixing a draft, not originating one, and aggressive archiving or auto-reply is the career-ending risk (E-179, T3 secondhand). Category design agrees: tools stage drafts and a human sends (E-182). One such error ends the account faster than ten good weeks build it, because it hits the executive's own reputation. So the pilot's rule is draft and stage, never send or delete, until a measured error rate exists; sending autonomy is earned per workflow. Note the firm's own liability findings (F-067, F-069) mean the contract cannot carry this risk, only the process can.",
+   "confidence": "High",
+   "evidence_strength": "Indicated",
+   "evidence_ids": [
+    "E-179",
+    "E-182",
+    "F-055",
+    "F-067",
+    "F-069"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Human-approves-send is a design requirement for the first 90 days, not a feature; it also keeps the offer inside the draft-for-approval norm that buyers already accept.",
+   "driver": "capital_risk",
+   "question": "hurts"
+  },
+  {
+   "id": "F-098",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "Does knowing a Hamilton Raye EA reviews the output change trust? Yes, and it is the offer's best differentiator against Copilot, Claude Cowork and other self-serve tools, which have approval checkpoints but no accountable human who knows the executive. The evidence is indirect: the category's two human-in-the-loop AI scheduling pioneers did not scale as standalone products (F-008), so the review layer is valued but has been hard to price alone; and the EA-community pattern shows people trust AI plus a competent human, not AI alone (E-179, E-182). Caveat from the executive's seat: review is trusted only if it is fast and invisible. If review adds a day of delay, I will route around it. If it is disclosed as 'an EA checks it before it reaches you' I trust it more; if disclosed as 'an EA checks it sometimes', I trust it less than nothing.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-008",
+    "F-004",
+    "E-179",
+    "E-182"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "State the review promise precisely (which outputs, within what time) in the contract and the monthly receipt; vague review language is worse than none.",
+   "driver": "solution_differentiation",
+   "question": "lands"
+  },
+  {
+   "id": "F-099",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "Voice of the client's in-house EA (brief sub-voice): I may see the agent as a threat, and my choice to adopt it decides whether it works. Reported EA sentiment is mixed rather than hostile: 76.9% of administrative professionals already use AI (F-007, E-184), Fortune frames the role as shifting toward executive proxy and Payscale is reported to show rising EA pay (E-181), yet individual EAs report bosses suggesting AI replace them (E-180). Mechanisms by which an unconvinced in-house EA hurts the effort: withholding context and preferences the agents need; not forwarding exceptions; quietly routing the executive around the agent; or reporting every agent error upward. Mechanisms by which they help: they become the agent owner, supply the preferences, and carry the review. Which one happens depends on whether the offer is framed as upgrading the EA or replacing them. Evidence is T3 and secondhand; no direct EA interview.",
+   "confidence": "Moderate",
+   "evidence_strength": "Indicated",
+   "evidence_ids": [
+    "E-179",
+    "E-180",
+    "E-181",
+    "E-184",
+    "F-007"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Sell to the executive and the EA together, give the in-house EA the role of agent owner, and avoid hours-saved claims that read as headcount claims (the firm already holds back such claims, doc 03). Where the client has no in-house EA, this risk largely disappears.",
+   "driver": "team_execution",
+   "question": "hurts"
+  },
+  {
+   "id": "F-100",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "The warmest first user is an executive who already has a Hamilton Raye EA, or one with no EA, not one with an in-house EA who did not ask for this. For existing clients the daily user already knows and trusts the firm's people, so the human review is a known quantity; for an executive with an in-house EA who was not consulted, the product is chosen by someone other than the user and the user (the EA) has the most to lose. This supports the options seat's direction (F-037) from the user side. No direct evidence; reasoning from F-037, E-179 and E-180.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-037",
+    "E-179",
+    "E-180"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Pilot selection criterion: the daily user chose it, and any in-house EA is a named participant from day one.",
+   "driver": "problem_demand",
+   "question": "choose_or_leave"
+  },
+  {
+   "id": "F-101",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "The existing firm's own agents have no user-side evidence in the supplied material: no run log, no error rate, no record of whether the executive acts on the output (management seat found the same, G-019, G-033). This is the seat's red flag: all evidence comes from the buyer or builder, none from a user watched using it. Superhuman's auto-draft data shows how wide the plausible range is: 4 of 30 drafts usable unedited in one review versus 40% sent within a day in the vendor's account (E-183), so acceptance rates for assistant output are unknown until measured and vendor claims should not be used.",
+   "confidence": "High",
+   "evidence_strength": "Indicated",
+   "evidence_ids": [
+    "E-183",
+    "G-019",
+    "G-033",
+    "F-040"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Before selling, measure for 30 days on the firm's own executives: share of agent outputs opened, acted on, corrected, and ignored. That is the first user-side data and it is free.",
+   "driver": "solution_differentiation",
+   "question": "hurts",
+   "extra": {
+    "engagement_vs_norm": "not measured; vendor range for draft acceptance 13% (4/30) to 60% of sent drafts unedited, not comparable"
+   }
+  },
+  {
+   "id": "F-102",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Speaking as Anthropic's partnerships lead: the small-business line is going self-serve on the exact workflows Hamilton Raye's Tier 1 library targets. Claude for Small Business (May 2026) ships ready-made workflows inside Cowork across finance, operations and sales with Google Workspace, M365, QuickBooks and HubSpot connected, at no charge beyond the Claude seat, and is distributed through free workshops run by 150+ approved trainers. Combined with Cowork scheduled tasks on every paid plan (F-004), a generic briefing, inbox-triage or recurring-report agent is something Anthropic now gives away.",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-188",
+    "E-015",
+    "F-004"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Anything Hamilton Raye sells as 'we build you an agent' for generic admin work competes with a free first-party plugin and free workshops; the build fee has to be justified by executive-specific design, not by the agent existing.",
+   "driver": "solution_differentiation",
+   "question": "lands",
+   "extra": {
+    "line_of_business": "Anthropic: Claude for Small Business / Cowork (SMB)",
+    "stance": "competitor",
+    "mechanism": "first-party bundling of generic workflows",
+    "timing": "already shipped (May 2026)"
+   }
+  },
+  {
+   "id": "F-103",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Anthropic's own services push goes up-market, not down: the Claude Partner Network launched with Accenture, Deloitte, PwC and KPMG; the $1.5B Blackstone/Goldman/H&F services company embeds engineers in mid-sized, PE-owned firms such as community banks and regional hospitals; the deployed-engineer academy draws from large consultancies. Nothing found shows Anthropic staffing implementation or ongoing management for 10-500 person companies' executive offices; for small firms it relies on free training and partners.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-185",
+    "E-189",
+    "E-190",
+    "E-188"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The human-run layer for small companies' executive admin is a gap Anthropic is leaving to partners, which is the opening for this idea; the overlap risk is at the top of the 10-500 band if the PE venture reaches PE-owned mid-market firms.",
+   "driver": "market_timing",
+   "question": "lands",
+   "extra": {
+    "line_of_business": "Anthropic: partner and services channel",
+    "stance": "partner",
+    "timing": "12-24 months; the JV could reach the upper end of the buyer band"
+   }
+  },
+  {
+   "id": "F-104",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "There is a program Hamilton Raye can join now at no cost: the Claude Partner Network accepts any organization bringing Claude to market, entering at Registered. The next tier (Select) is reported at 10 certified practitioners, 2 production client deployments and 1 public customer endorsement, with no size discount. A 2-3 person firm can meet the deployment and endorsement items with a successful pilot but not the 10-practitioner item within 12 months unless its EAs certify. The founder has not been recorded as applying.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-185",
+    "E-186"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Apply at Registered now (free, listing and training); treat the pilot's 2 production deployments and 1 endorsement as the Select evidence; certifying the EA team is the only route to Select and doubles as staff training. Tier thresholds rest on third-party summaries and must be checked on claude.com/partners.",
+   "driver": "team_execution",
+   "question": "choose_or_leave",
+   "extra": {
+    "line_of_business": "Anthropic: Claude Partner Network Services Track",
+    "stance": "partner",
+    "program": "Claude Partner Network (Registered, Select)"
+   }
+  },
+  {
+   "id": "F-105",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Answer to H-032: no Anthropic clause, program or product feature was found that lets a third party run or monitor agents inside a customer's Claude organization as a delegated or service account; scheduled tasks belong to an individual account and act as that user (E-131), and the published rule found is that third parties may not route Free/Pro/Max credentials for their users (E-144). Microsoft ties agent licensing to the user responsible for the agent, guest accounts cannot hold Copilot licenses (forum answer), and an organization may assign its own licenses to external consultants; GDAP covers admin roles, not running a user's agents (E-139). The pattern both platforms appear to permit is the client buying a seat in its own org for the Hamilton Raye agent manager (as the client's contractor), or the agent being owned by a client user with the firm advising.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "E-195",
+    "E-131",
+    "E-144",
+    "E-139",
+    "E-145"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Every managed client carries a client-paid seat for the agent manager (about $20-30 a month on Claude Team or $21-30 plus usage on Copilot) and the firm's people log in as the client's contractors; the engagement contract should say so. Confirm with the Anthropic account team before the first paid client.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "line_of_business": "Anthropic Commercial Terms; Microsoft 365 licensing",
+    "stance": "replaceable vendor",
+    "program": "no delegated-partner access model found"
+   }
+  },
+  {
+   "id": "F-106",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Speaking as Microsoft's partner lead: Microsoft openly invites partners to sell 'ongoing managed services' around Copilot Cowork and agents and funds customer services through Copilot Agents vouchers, but its Copilot specialization requires a Solutions Partner designation and 1,000 monthly active user growth, and vouchers go only to eligible listed partners. Those gates fit IT MSPs (who now get Agent 365 and agent registries through Pax8), not a two-person EA firm.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-194",
+    "E-195",
+    "E-196",
+    "F-005",
+    "F-058"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "For Microsoft 365 clients Hamilton Raye's route is to sit beside the client's MSP (the MSP holds the tenant, licenses and governance; the firm designs and reviews executive workflows), per F-044, rather than to join Microsoft's program directly.",
+   "driver": "market_timing",
+   "question": "choose_or_leave",
+   "extra": {
+    "line_of_business": "Microsoft: Copilot / Cowork partner ecosystem",
+    "stance": "partner",
+    "mechanism": "partner via MSP, not direct"
+   }
+  },
+  {
+   "id": "F-107",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Distribution through Anthropic's own storefronts is closed to a proprietary library: the public plugin directory accepts only public, open-source repositories, private marketplaces are admin-managed inside each client org, and Claude Marketplace is an enterprise-commitment storefront with six large launch partners. The firm's skill library can ship only as a private marketplace installed in each client org or as services.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-192",
+    "E-193",
+    "E-134"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The library is not a product Anthropic will distribute for the firm; its value is captured through the service relationship, and anything published to the public directory becomes free for everyone, including rivals.",
+   "driver": "solution_differentiation",
+   "question": "hurts",
+   "extra": {
+    "line_of_business": "Anthropic: plugin directory and Claude Marketplace",
+    "stance": "replaceable vendor",
+    "mechanism": "storefront rules"
+   }
+  },
+  {
+   "id": "F-108",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Notion and Google sit on opposite sides. Notion runs a Consulting Partner track whose services explicitly include 'ongoing managed support', offers customers a free session with a certified expert on Custom Agents, and showcases partner-built agents: it wants exactly this kind of partner. Google Workspace Studio (GA through March 2026) lets any user build and share agents in plain language, absorbing simple build for Google clients and offering no comparable services listing in what was found.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-198",
+    "E-197",
+    "E-017",
+    "E-140"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Notion certification is the cheapest credible partner badge for a Notion-native firm and a referral source; Google clients will expect simple agents to be free.",
+   "driver": "market_timing",
+   "question": "lands",
+   "extra": {
+    "line_of_business": "Notion Solutions Partners; Google Workspace",
+    "stance": "partner",
+    "note": "Notion partner; Google competitor on build"
+   }
+  },
+  {
+   "id": "F-109",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "What the platforms will absorb next, within 12-24 months (inference from trajectory, not from announced roadmaps): the monitoring and keep-alive layer that F-055 says is missing today. The pieces are already arriving: OpenTelemetry export on Claude Team and Enterprise, Notion per-run logs and credit alerts, Microsoft's Agent 365 registry, Anthropic's hosted Managed Agents runtime. Shared or org-owned scheduled tasks and native failure alerts are the obvious next step; no announcement of them was found.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-191",
+    "E-187",
+    "E-140",
+    "E-196",
+    "F-055"
+   ],
+   "status": "open",
+   "contested_by": [],
+   "so_what": "A price built on 'we keep your agents running' erodes inside the horizon; the watchdog the firm builds for the pilot is temporary scaffolding, not the moat. Price the managed tier on judgment, review and outcomes instead.",
+   "driver": "solution_differentiation",
+   "question": "hurts",
+   "extra": {
+    "line_of_business": "All platforms: agent operations",
+    "stance": "competitor",
+    "timing": "12-24 months, inferred",
+    "mechanism": "native observability and org-owned agents"
+   }
+  },
+  {
+   "id": "F-110",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Net platform position: the platforms make the build of generic agents and basic keep-alive close to free, but every one of them is spending to recruit human services partners because small-firm adoption lags (73% of small businesses say they need help to implement AI, F-019): Anthropic's free partner network and trainers, Microsoft's managed-services pitch and vouchers, Notion's managed-support partners, Zapier's Solution Partner directory. Platforms create demand for a human-run adoption and accountability layer while absorbing the plumbing. The founder's belief that platforms will not make the managed layer unnecessary holds for the judgment layer and fails for the plumbing layer.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-185",
+    "E-188",
+    "E-194",
+    "E-198",
+    "E-199",
+    "F-019",
+    "F-004"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Position and price the offer as executive-office judgment plus accountability (an EA who designs, reviews and answers for the agents), not as agent hosting or maintenance; that is the part each platform is paying partners to supply.",
+   "driver": "solution_differentiation",
+   "question": "choose_or_leave",
+   "extra": {
+    "line_of_business": "All platforms",
+    "stance": "partner",
+    "note": "partner for services, competitor for software"
+   }
+  },
+  {
+   "id": "F-111",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Fallback if a platform cuts access or changes terms on 30 days' notice: because agents run on client-owned accounts (F-062), no platform can switch off Hamilton Raye as a vendor; the real exposure is feature churn on preview surfaces (scheduled tasks, connectors; F-056) and usage-policy changes for finance-type agents (F-063). The mitigation is portability: keep agent logic in plain skills and SOPs the firm owns, run on at most two platforms (Claude and Notion; F-060), and keep the human EA able to do the task manually.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-062",
+    "F-056",
+    "F-063",
+    "F-060"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The platform-risk red flag (margin one fee away from zero) does not apply: the client pays the platform, the firm sells labor and judgment. Concentration risk is product churn, handled by portable skills.",
+   "driver": "capital_risk",
+   "question": "hurts",
+   "extra": {
+    "line_of_business": "Anthropic, Notion",
+    "stance": "replaceable vendor",
+    "mechanism": "term or feature change"
+   }
+  },
+  {
+   "id": "F-112",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Lands: a senior EA would take the agent-manager role if it is framed as a promotion with a pay step and a named client book, and would refuse it if it is framed as 'same job plus agents'. The role is a real step up in scope (owning outcomes across clients, not supporting one executive), and the wider commentary says EAs are already moving toward operations-style scope (E-203). No direct statement from any Hamilton Raye EA exists; no direct evidence; reasoning from the EA pay posture (E-204), the brief and doc 04.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-203",
+    "E-204",
+    "E-086",
+    "E-117"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The role needs a written job description, a pay step and an exit path before any EA is asked; asking the senior team first (AC) is a free read of acceptance.",
+   "driver": "team_execution",
+   "question": "lands",
+   "extra": {
+    "basis": "inference",
+    "would_take": "yes, conditional"
+   }
+  },
+  {
+   "id": "F-113",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Choose_or_leave: pay step. Market anchors for AI operations managers inside software firms are $130,000-160,000 (E-200, E-201), which this firm cannot match and a services EA would not expect. The firm's own EA full-time step tops at $40/hr, about $83,000 (E-204). A credible agent-manager step is roughly $44-52/hr ($92,000-108,000 a year), about 10-30% over the top EA step, plus a small variable share tied to managed-agent margin. At $52/hr the loaded cost is about $74/hr (wages are 70% of cost, E-085), inside the $45-80 loaded band the financial seat used (F-028). Pay step is inference from anchors; no EA pay data for this exact role exists (E-202).",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-200",
+    "E-201",
+    "E-202",
+    "E-204",
+    "F-028",
+    "E-085"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Budget the manager at $70-75 loaded per hour, not $45; at the low end of the loaded band the 50% margin claim is flattered. Offer the step only once the first 90-day pilot shows hours per agent.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "pay_step_per_hour": "44-52",
+    "annual_equiv": "92000-108000",
+    "market_anchor_tech": "130000-160000"
+   }
+  },
+  {
+   "id": "F-114",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Capacity, C-004. The two numbers are not about the same unit. F-029's 60 Managed agents implies about 2.25 delivery hours per agent per month, which is under 35 minutes per agent per week. The options seat's own routine (H-019) is 25-60 minutes per agent per week including daily spot checks; at that rate 60 agents is 25-60 hours a week with no time for client contact, builds, incidents or training, so 60 holds only at the bottom of the range and only for fully routine agents. From the manager's chair: 6-10 agents with daily review is a full, calm book across 2-3 clients (F-059); about 15 from a standard library with heartbeat monitoring is the ceiling before incidents eat the week; 25 Reviewed agents (F-029) needs most of them to be quiet most weeks. Position: plan 8-12 agents and 3 clients in the pilot, 15-20 by month nine with a watchdog in place, and treat 60 as a software-level ambition, not a staffing plan. This is inference; nothing is measured (E-206).",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-206",
+    "E-110",
+    "E-143",
+    "F-029",
+    "F-059",
+    "F-027"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Use 15 agents per manager as the base case in the margin model and 25 as upside; at $450 Managed that is $6,750 of revenue per manager-month, which does not cover a $9,000 loaded manager (about $74/hr x ~120 hours), so Managed-only agents cannot carry a dedicated manager; only Reviewed pricing ($1,200) or a part-time book does.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "agents_per_manager": {
+     "pilot": "8-12",
+     "month_9": "15-20",
+     "ceiling_routine": "25-60"
+    },
+    "resolves": "C-004 (partial)"
+   }
+  },
+  {
+   "id": "F-115",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Hurts: blame. The fear that decides acceptance is being held personally responsible for an agent's mistake, such as a wrong email sent to an executive's board or a missed deadline, when the client sees the human manager's name and not the model. Liability is allocated by contract and vendor terms push it down the chain (F-067, F-068); monitoring is weak and 'Succeeded' does not mean the work was done (F-055). Without a written rule on who owns an error, a senior EA will keep the old habit of redoing the work by hand, which kills the margin quietly. Inference from the seat; no direct evidence.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-055",
+    "F-067",
+    "F-068",
+    "F-069"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Before asking anyone to take the role: a no-blame incident log, a firm-level liability and insurance answer (F-069), and a rule that the firm, not the manager, owns the client-facing error.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "basis": "inference"
+   }
+  },
+  {
+   "id": "F-116",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Hurts: the executive relationship. A senior EA's value to a client is trust and presence with one executive. Moving to managing agents across several clients thins that relationship, and clients paid hourly or flat for an EA (doc 03, E-114) may feel they lost their person. The hybrid option (O5, F-037) keeps the EA as the named human on the flat plan and adds agents behind her, which preserves the relationship; a pure manager pool across clients does not. The Zirtual precedent (E-205, F-017) shows that changing the role model for staff and clients together is the failure shape.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-037",
+    "F-017",
+    "E-205",
+    "E-114"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Do not pull senior EAs off their executives for the pilot; make the agent-manager duty a part-time slice (5-10 hours a week) of an EA who stays on her client.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "basis": "inference"
+   }
+  },
+  {
+   "id": "F-117",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "A realistic week for a manager carrying 10 agents across 3 clients (about 38 hours, inference from H-019 and F-055): Monday 3h watchdog review of weekend runs and an incident queue; Tuesday to Thursday 1h a day of morning heartbeat check plus 30 minutes of sampled transcript review per client; Wednesday 2h client check-in (one 30-minute call per client) with exceptions and change requests; Thursday 3h of fixes and small changes (the 2h change allowance in the Managed Agents package, F-032); Friday 2h of weekly report to each client and run-log upkeep, 1h connector and model-change watch (F-056); the rest (about 12h) stays on her EA client duties. If agents are quiet this is under 25 hours; one broken connector can double a week.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-032",
+    "F-055",
+    "F-056",
+    "F-059"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The pilot's time log should capture these seven buckets so the hours per agent number is measured, not assumed (F-040).",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "week_hours": {
+     "watchdog": 3,
+     "daily_checks_and_sampling": 6,
+     "client_checkins": 2,
+     "fixes_and_changes": 3,
+     "reporting": 2,
+     "change_watch": 1,
+     "ea_client_work": 12
+    }
+   }
+  },
+  {
+   "id": "F-118",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Who could do it first: a candidate has to be (a) already technical enough to read a transcript and spot a failed run, (b) trusted by the client, and (c) have capacity. On the evidence available, the best first candidate is the person who already works with the firm's own agents day to day (doc 04 shows nightly inbox triage for AC and the daily briefing), and the senior team lead AC is both the named buyer-side voice on pricing (doc 01) and an executive who already runs agents. I cannot name the individual; the ledger holds no staffing roster. First manager is therefore a founder decision: pick one volunteer EA with an AI-comfortable client.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-117",
+    "E-130"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The principal should name the volunteer, and should ask AC first because AC's role changes (brief, 'Who decides').",
+   "driver": "team_execution",
+   "question": "choose_or_leave",
+   "extra": {
+    "basis": "inference",
+    "needs_principal": true
+   }
+  },
+  {
+   "id": "F-119",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Training: the manager needs about 30-40 hours before running client agents: 8-10h reading run transcripts and the failure modes in F-054 to F-057; 8h on the watchdog and heartbeat pattern; 6h on client-account access and permissions; 4h on the incident and escalation process; 8-10h shadowing Amanda on two builds and one fix. The firm already runs three-stage AI training for staff (doc 04), so the beginning and intermediate stages are done and the missing piece is operations (monitoring, incidents, change management), not prompt skill.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-054",
+    "F-055",
+    "F-056",
+    "F-057",
+    "E-117"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Budget 35 hours of paid training time per manager (about $2,600 loaded at $74/hr) in the pilot cost; the financial seat's pilot cost of $2,700-11,900 of manager time (F-041) does not mention training.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "training_hours": "30-40"
+   }
+  },
+  {
+   "id": "F-120",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Who builds after Amanda. Doc 01 decides 'Amanda builds first, then a dedicated team builder' but leaves who and how many clients one builder carries open. The brief's own numbers (F-033: about 150 builder hours and 25 founder hours a month for three clients) show Amanda is the constraint before any manager is. Market anchors for a builder (AI operations or enablement roles) are $130,000-160,000 in software (E-200, E-201), against the firm's $100/hr builder estimate (F-023) and $75-130 builder cost (F-028); a part-time contractor builder at $75-110/hr is affordable, a full-time salaried builder at market is not until recurring revenue is about $25,000 a month. The realistic first builder is an EA with AI skills who grows into it (the same person as the first manager) or a contract builder; a full-time hire waits for the go decision. Inference.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-023",
+    "F-028",
+    "F-033",
+    "E-200",
+    "E-201"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Keep the builder as a contractor or a part-time internal EA role through the pilot; hire only after the pilot shows 3 paying clients and the hours per agent figure.",
+   "driver": "team_execution",
+   "question": "choose_or_leave",
+   "extra": {
+    "gating_roles_note": "see extra.gating_roles"
+   }
+  },
+  {
+   "id": "F-121",
+   "persona": "employee",
+   "phase": 4,
+   "statement": "Hiring rate: the plan needs two new roles (manager, builder) filled from inside or by contract inside six months; the firm has never staffed these roles, and no hiring history or tenure data was supplied. Required against achieved cannot be derived, so this is a gap, not a finding of risk in itself. The first manager comes from existing staff, which sidesteps the market.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "E-202",
+    "E-204"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "No external hiring is needed before day 90; an internal move is the lowest-risk path.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "hiring_rate_required": "2 roles in 6 months (1 internal move, 1 contractor)",
+    "hiring_rate_achieved": "unknown"
+   }
+  },
+  {
+   "id": "F-122",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "Bootcamp alumni and their peers are the warmest channel and the only one with direct evidence of demand. Alumni are already paying members ($19-29/mo after 90 days, doc 03) and the draft 'Agent Care' package ($1,200/mo, F-032) is aimed at them. As referrers they would refer for reciprocity, not cash: a free skill build, a public case study, early access, or a discount on their own agent care. Cash fees from this group read as odd and invite disclosure questions. Whether alumni bring in other companies, as opposed to buying themselves, is untested; no alumni referral data was supplied.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-010",
+    "F-032"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Count alumni who run or influence a company budget and ask each of 10 for one named introduction during the pre-sale; that measures channel strength directly.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "channel_conflict": "none",
+    "what_the_channel_says": "No direct evidence; reasoning from the alumni membership offer and F-010 that the reachable market is existing clients and alumni.",
+    "sub_voice": "Alumni as referrers"
+   }
+  },
+  {
+   "id": "F-123",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "Fractional-executive networks, PE operating partners and EO/YPO-style peer groups would refer only what they can vouch for in one sentence and what does not touch their own revenue. The channel norm is about 10% of first-year billings, stepping to 5% in year two, with a 12-month cap (E-002); PE operating partners and member-run peer groups often cannot take cash at all and will want a portfolio rate card or a member discount instead. They will not refer an offer described as 'administrative builders and managers' (F-047) but would repeat 'EA + agents' (F-050). Fractional COO Collective's Dec 2026 license of agents to its members (E-033) shows this channel is already being served by a vendor and may prefer to license a library than to refer clients out.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-050",
+    "F-047",
+    "E-002",
+    "E-033"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Offer two terms side by side in the pilot: 10% of first-year fees for firms that can take cash, and a free discovery plus a portfolio price for those that cannot; do not commit to a fee structure before three conversations.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "channel_conflict": "latent",
+    "what_the_channel_says": "Referral norm in services is 5-15%, 10% most common, 12-month cap (T3, not specific to this niche).",
+    "sub_voice": "Fractional-executive and PE operating-partner networks"
+   }
+  },
+  {
+   "id": "F-124",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "The client's IT MSP is the highest-risk and highest-upside referrer. Speaking as an MSP: 48% of MSPs rank AI as clients' top need but only 13% earn meaningful revenue from it (F-011), Pax8's MIP program is explicitly pushing MSPs to build and run agents for their SMB clients and keep the customer relationship (E-001), and Pax8 pays for outcome-priced services delivered white-label. An MSP with that program would see an outside firm that runs executive-workflow agents either as a delivery subcontractor (useful, because it lacks executive-admin knowledge) or as a competitor for the same monthly line item. The MSP's honest answer depends on whether the firm touches the client's tenant: a firm that needs Global Admin consent and a service seat inside the client's Microsoft 365 (F-058) is a risk to the MSP's security posture and will be blocked or asked to go through the MSP.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-005",
+    "F-011",
+    "F-058",
+    "E-001"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Choose the pilot clients on Google or Notion, away from MSP-controlled M365 tenants (as options-tradeoffs already proposes), and approach one friendly MSP as a delivery partner only after the pilot shows hours per agent.",
+   "driver": "market_timing",
+   "question": "lands",
+   "extra": {
+    "channel_conflict": "latent",
+    "what_the_channel_says": "Trade press: MSPs retain the customer relationship and revenue under MIP; no referral fee published (G-056).",
+    "sub_voice": "IT MSP / Pax8 partner"
+   }
+  },
+  {
+   "id": "F-125",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "An MSP turns from referrer to competitor on four triggers: (1) the firm sells a 'managed agents' package at $3,000/mo that overlaps the MSP's own per-agent price band of $250-500 (F-006); (2) the firm asks the client for admin consent or credentials the MSP is responsible for; (3) the MSP's Pax8 or Microsoft program rewards it for bundling agents (Agent 365, MIP) so the firm's offer replaces a line it can earn margin on; (4) the first silent agent failure is blamed on the MSP's tenant. The mechanism is quiet: the MSP tells the client 'we can do that', and the client, who trusts its IT provider more than a vendor met at a bootcamp, stays put. Timing: this bites during the 6-month window only if the pilot clients have an MSP, which a 10-500 person company usually does.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-005",
+    "F-006",
+    "F-038",
+    "F-058"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Ask each pilot client who their IT provider is and whether the MSP is already talking about agents; log the answer as a competitive signal.",
+   "driver": "market_timing",
+   "question": "hurts",
+   "extra": {
+    "channel_conflict": "latent",
+    "what_the_channel_says": "No MSP statement about executive-admin agent providers found; reasoning from Pax8 MIP positioning.",
+    "sub_voice": "IT MSP / Pax8 partner"
+   }
+  },
+  {
+   "id": "F-126",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "Drips and other partner firms (peer service firms that already have the client relationship) would refer in both directions only with reciprocity: they send an executive who needs agents, the firm sends back EA, event or recruiting needs. A mutual referral with no fee and clear lanes (they own their service, the firm owns executive-workflow agents) is the stable form. What turns a peer firm into a competitor: it builds its own agent offer from the same platforms (Claude Partner Network membership is free and 40,000+ firms applied, E-003) or white-labels the firm's library. Partner firms also cannot send clients to a provider that holds client credentials without their own contract comfort.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-044",
+    "E-003"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Name 3 partner firms and ask each for one lane agreement; if one asks to white-label the library, treat it as the O6 test.",
+   "driver": "solution_differentiation",
+   "question": "choose_or_leave",
+   "extra": {
+    "channel_conflict": "latent",
+    "what_the_channel_says": "No evidence; sub-voice reasons from category norms and the firm's own relationships (not supplied).",
+    "sub_voice": "Drips and peer partner firms"
+   }
+  },
+  {
+   "id": "F-127",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "The firm's own channel is weaker than it looks because it depends on referrers the firm does not control and has not contracted. No partner agreement, referral terms or partner-sourced revenue was supplied (T1 absent), and the pitch's go-to-market is founder-led selling to existing clients and alumni. If every referral comes through the founder personally, the channel adds relationships but not capacity: the founder time budget (about 25 hours a month, F-033) is the real ceiling, and a referrer who brings ten clients in a month cannot be served.",
+   "confidence": "High",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-033",
+    "F-010"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "State a cap in the offer (for example 3 pilot slots) and say so to every referrer.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "channel_conflict": "none",
+    "what_the_channel_says": "Silent; no partner program exists yet.",
+    "sub_voice": "All referrer voices"
+   }
+  },
+  {
+   "id": "F-128",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "Anthropic's partner network is a discovery channel, not a referral channel: free membership, a public Services Partner Directory where buyers look for Claude firms, and tiers starting at Registered (E-003). Joining costs little and lists the firm where enterprise buyers search, but the evidence shows no referral payments and the audience is enterprise, not 10-500 person companies. This channel would help the firm look credible to an MSP or a PE operating partner doing diligence more than it would send leads.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-003",
+    "F-004"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Apply to the Claude Partner Network as a zero-cost credibility step; do not count it as pipeline.",
+   "driver": "market_timing",
+   "question": "lands",
+   "extra": {
+    "channel_conflict": "none",
+    "what_the_channel_says": "Partner network benefits are training, portal, directory; no referral fees reported.",
+    "sub_voice": "Platform directory (partner-seat note)"
+   }
   }
  ],
  "conflicts": [
@@ -4173,6 +6139,60 @@
    "ruling_id": null,
    "tier": "0",
    "tier_rationale": "Every margin and the pricing tiers rest on this number, and only the firm's own time logs can settle it."
+  },
+  {
+   "id": "C-005",
+   "description": "The draft retainer prices (Sustain $2,500, Build $4,500, Transform $6,500; maintenance-only $500-1,000; build $500-1,500 per skill) are presented as market-based, while the financial seat models the a la carte and maintenance prices at or below cost at an assumed $100 builder hour.",
+   "evidence_ids": [
+    "E-073",
+    "E-001",
+    "E-164"
+   ],
+   "values": [
+    {
+     "source_tier": "T1",
+     "value": "$500-1,500 per skill; $500-1,000/mo for ~10 skills (placeholders)"
+    },
+    {
+     "source_tier": "T3",
+     "value": "setup band $2,000-8,000; per-agent maintenance $150-250 with $500 minimum (modeled, D)"
+    }
+   ],
+   "confidence_real": "Moderate",
+   "likely_cause": "definition",
+   "public_disclosure_relevant": false,
+   "raised_by": "management",
+   "resolution": null,
+   "resolved_by": "unresolved",
+   "ruling_id": null,
+   "tier": "1",
+   "tier_rationale": "Settles whether the draft prices can be used as the pilot's starting point; hours per skill from the firm (G-003) would resolve it.",
+   "persona": "management"
+  },
+  {
+   "id": "C-006",
+   "description": "Claude Partner Network Services Track: launch date and Registered-tier requirements differ across third-party summaries.",
+   "evidence_ids": [
+    "E-186"
+   ],
+   "values": [
+    {
+     "source_tier": "T3",
+     "value": "Launched Jun 3, 2026; Registered has no certification or deployment minimums"
+    },
+    {
+     "source_tier": "T3",
+     "value": "Launched Jul 26, 2026; Registered carries a commitment to 10 certified practitioners"
+    }
+   ],
+   "confidence_real": "Moderate",
+   "likely_cause": "definition",
+   "public_disclosure_relevant": false,
+   "raised_by": "key-partner",
+   "resolution": null,
+   "resolved_by": null,
+   "ruling_id": null,
+   "persona": "key-partner"
   }
  ],
  "rulings": [
@@ -4224,7 +6244,7 @@
    "to": "key-partner",
    "item": "Copilot Cowork, Claude Cowork scheduled tasks and private plugin marketplaces, Notion Custom Agents: check how far each goes toward self-serve managed agents within 12 months.",
    "why": "F-004 platform threat",
-   "status": "open",
+   "status": "answered",
    "persona": "market-competitive"
   },
   {
@@ -4234,7 +6254,7 @@
    "to": "channel-partner",
    "item": "IT MSPs (Kaseya 48% demand vs 13% revenue; Pax8 MIP) as referral or delivery partners for executive-workflow agents.",
    "why": "F-005",
-   "status": "open",
+   "status": "answered",
    "persona": "market-competitive"
   },
   {
@@ -4314,7 +6334,7 @@
    "phase": 2,
    "item": "Agent-manager carrying capacity of ~60 Managed or ~25 Reviewed agents at $45-80 loaded per hour; check whether EAs at $28-40/hr will take the role and what pay step it needs.",
    "why": "Capacity and pay set the margin and the cannibalization story.",
-   "status": "open",
+   "status": "answered",
    "persona": "financial"
   },
   {
@@ -4334,7 +6354,7 @@
    "phase": 2,
    "item": "Test willingness to pay $450 per managed agent and $3,000/mo for a 5-agent package versus doc 01's $2,500-6,500 credit tiers.",
    "why": "No price has been put to a buyer; economics driver stays at 'modeled'.",
-   "status": "open",
+   "status": "answered",
    "persona": "financial"
   },
   {
@@ -4364,7 +6384,7 @@
    "to": "customer-buyer",
    "item": "React to two pilot offers: (a) existing EA client: agent add-on $1,500/mo for up to 3 managed agents reviewed by their own EA + $2,500 setup credited; (b) new company: $2,400/mo (20% off $3,000) + $2,500 discovery credited, 90 days then a 6-month term.",
    "why": "Price acceptance is the pre-sale's first threshold.",
-   "status": "open",
+   "status": "answered",
    "persona": "options-tradeoffs"
   },
   {
@@ -4374,7 +6394,7 @@
    "to": "employee",
    "item": "Weekly agent-manager routine in pilot_design (~25-60 min per agent per week incl. daily spot checks): will an EA take it on inside a flat plan, and what pay step does it need after the pilot?",
    "why": "Role change is one of the three hard-to-reverse moves deferred until after day 90.",
-   "status": "open",
+   "status": "answered",
    "persona": "options-tradeoffs"
   },
   {
@@ -4414,7 +6434,7 @@
    "to": "customer-buyer",
    "item": "Test 'EA + agents' against 'managed agents' and 'AI chief of staff' from the buyer's chair: which would the buyer repeat to a colleague, and what number do they name for each?",
    "why": "Findings 1-4 are inferred; the buyer seat holds the only chance of a first-person reaction before the pilot",
-   "status": "open",
+   "status": "answered",
    "persona": "product-positioning"
   },
   {
@@ -4500,7 +6520,7 @@
    "to": "key-partner",
    "item": "Platform view on a third party operating agents on client accounts under Anthropic, Microsoft and Google terms, and whether reseller or partner terms exist",
    "why": "Sources did not settle the reseller or agent-acting-for-others question for Microsoft or Anthropic (G-036, G-037)",
-   "status": "open",
+   "status": "answered",
    "persona": "regulatory-policy"
   },
   {
@@ -4512,6 +6532,106 @@
    "why": "F-065, F-067",
    "status": "open",
    "persona": "regulatory-policy"
+  },
+  {
+   "id": "H-034",
+   "phase": 4,
+   "from": "customer-buyer",
+   "to": "end-user",
+   "item": "Speak for the client's own in-house EA or ops lead: would they champion a Hamilton Raye agent add-on reviewed by the Hamilton Raye EA, or block it as overlap with what they already do in ChatGPT/Copilot?",
+   "why": "F-093: the client's EA is the most likely internal veto on the existing-client sale.",
+   "status": "open",
+   "persona": "customer-buyer"
+  },
+  {
+   "id": "H-035",
+   "phase": 4,
+   "from": "customer-buyer",
+   "to": "financial",
+   "item": "Model the Reviewed tier per client (one EA reviews all of a client's agents, e.g. +$900/mo flat) rather than $1,200 per agent.",
+   "why": "F-088: three Reviewed agents ($3,600) exceed 40 US EA hours (~$2,600, E-020), inviting 'why not more EA hours?'",
+   "status": "open",
+   "persona": "customer-buyer"
+  },
+  {
+   "id": "H-036",
+   "phase": 4,
+   "from": "end-user",
+   "to": "options-tradeoffs",
+   "item": "Add a user-side metric to the pilot: share of agent outputs opened, acted on, corrected, ignored, plus a monthly 'what ran and what it caught' receipt, and a named in-house-EA role where one exists.",
+   "why": "Renewal depends on the user noticing value; none of it is currently measured (F-040, F-041).",
+   "status": "open",
+   "persona": "end-user"
+  },
+  {
+   "id": "H-037",
+   "phase": 4,
+   "from": "key-partner",
+   "to": "financial",
+   "item": "Add a client-paid platform seat per agent manager per client (about $20-30/mo Claude Team; Copilot $21-30/mo plus usage) to the client's total cost, and do not price the managed tier on keep-alive/monitoring, which platforms are likely to absorb within 12-24 months",
+   "why": "F-105, F-109",
+   "status": "open",
+   "persona": "key-partner"
+  },
+  {
+   "id": "H-038",
+   "phase": 4,
+   "from": "key-partner",
+   "to": "options-tradeoffs",
+   "item": "Add to the pilot: apply to Claude Partner Network at Registered and the Notion consulting track (both free); make the pilot's 2 production deployments and 1 public client endorsement count toward Claude Select",
+   "why": "F-104, F-108",
+   "status": "open",
+   "persona": "key-partner"
+  },
+  {
+   "id": "H-039",
+   "phase": 4,
+   "from": "key-partner",
+   "to": "adversary",
+   "item": "Strongest platform case against the idea: Claude for Small Business ships generic admin workflows free with free trainer-led workshops, Workspace Studio and Copilot Cowork do the same for Google and Microsoft shops, and observability is arriving natively",
+   "why": "F-102, F-109",
+   "status": "open",
+   "persona": "key-partner"
+  },
+  {
+   "id": "H-040",
+   "phase": 4,
+   "from": "employee",
+   "to": "pre-mortem",
+   "item": "Early signals for the people-side failure: volunteer EA stalls on incident ownership, week 4-8 hours per agent above 3 per month, a senior EA declines the role, an executive complains about losing the EA.",
+   "why": "The pilot's stop thresholds should include staff signals.",
+   "status": "open",
+   "persona": "employee"
+  },
+  {
+   "id": "H-041",
+   "phase": 4,
+   "from": "employee",
+   "to": "financial",
+   "item": "Re-run the margin model with the manager at $70-75 loaded per hour, 15 agents per manager base case, 35 training hours per manager, and the Managed tier ($450) separated from Reviewed ($1,200).",
+   "why": "F-029's 60 agents per manager flatters the Managed tier; at 15 agents a dedicated manager does not pay for himself on Managed-only agents.",
+   "status": "open",
+   "persona": "employee"
+  },
+  {
+   "id": "H-042",
+   "phase": 4,
+   "from": "channel-partner",
+   "to": "customer-buyer",
+   "item": "Ask buyers who their IT provider is and whether they would ask that provider before hiring an outside agent manager.",
+   "why": "The MSP's influence over the buyer decides whether it is a referrer or a veto",
+   "status": "open",
+   "persona": "channel-partner"
+  },
+  {
+   "id": "H-043",
+   "phase": 4,
+   "from": "channel-partner",
+   "to": "key-partner",
+   "item": "Does Anthropic's Claude Partner Network or Pax8 MIP restrict or reward a services firm that operates agents in client-owned accounts alongside an MSP?",
+   "why": "Channel conflict with MSPs depends on platform program rules",
+   "status": "open",
+   "persona": "channel-partner"
   }
  ],
  "gaps": [
@@ -5022,6 +7142,215 @@
    "raised_to_principal": false,
    "principal_could_supply": "None; follow-up reading by counsel",
    "persona": "regulatory-policy"
+  },
+  {
+   "id": "G-042",
+   "expected": "A survey or dataset measuring SMB willingness to pay for outsourced management of AI agents (price, not trust)",
+   "why_expected": "Pax8, Salesforce and Upwork publish SMB AI surveys quarterly",
+   "searched": [
+    "web search: SMB AI spend surveys 2025-2026, Pax8 Pulse, Salesforce SMB trends, Upwork State of AI in SMBs"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "persona": "customer-buyer"
+  },
+  {
+   "id": "G-043",
+   "expected": "First-person buyer threads (Reddit r/smallbusiness, Clutch, G2 reviews) about paying a monthly retainer to maintain AI agents",
+   "why_expected": "seat brief starting points",
+   "searched": [
+    "web search: reddit small business AI automation retainer worth it"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "note": "Results were vendor blogs and Skool posts quoting buyers; duplicates G-029.",
+   "persona": "customer-buyer"
+  },
+  {
+   "id": "G-044",
+   "expected": "Each pilot candidate's current monthly spend with Hamilton Raye (EA hours x rate) and whether their own EA or IT provider would need to approve",
+   "why_expected": "The add-on is judged as a percentage of that bill (F-086)",
+   "searched": [
+    "documents 01-04",
+    "ledger"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Monthly EA bill and decision-makers for the 5-8 likeliest pilot clients (names stay with the principal)",
+   "persona": "customer-buyer"
+  },
+  {
+   "id": "G-045",
+   "expected": "Usage or engagement data on the firm's own running agents (opens, acts-on rate, corrections) and any executive feedback or complaints",
+   "why_expected": "The firm runs about 15 agents daily, including a nightly inbox triage for a named executive; a user-side record should exist",
+   "searched": "supplied documents 01-04, ledger",
+   "status": "open",
+   "fillable_by": "principal",
+   "persona": "end-user"
+  },
+  {
+   "id": "G-046",
+   "expected": "Primary studies of retention or abandonment for AI executive-assistant products, and the Reddit threads themselves",
+   "why_expected": "The category has many vendors; r/ExecutiveAssistants is named in the seat brief",
+   "searched": "web search, 5 queries; Reddit reached only through secondary articles",
+   "status": "open",
+   "fillable_by": "none (needs primary access)",
+   "persona": "end-user"
+  },
+  {
+   "id": "G-047",
+   "expected": "Any statement from an in-house EA at a prospective client about this offer",
+   "why_expected": "The seat is a bounded voice; the council does not contact clients",
+   "searched": "n/a",
+   "status": "open",
+   "fillable_by": "principal (one conversation with an EA client or alum)",
+   "persona": "end-user"
+  },
+  {
+   "id": "G-048",
+   "expected": "An Anthropic term, admin feature or partner provision letting a services firm hold delegated or service-account access to run and monitor agents in a customer's Claude org",
+   "why_expected": "MSP-style management needs it; Microsoft has GDAP for admin roles",
+   "searched": [
+    "Anthropic enterprise delegated service account partner manage customer organization",
+    "Anthropic commercial terms contractors acting on behalf of customer seats"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Ask the Claude account team or the Partner Network after applying: can a client add a Hamilton Raye staffer as a contractor seat that owns scheduled tasks, and what does the client admin see?",
+   "persona": "key-partner"
+  },
+  {
+   "id": "G-049",
+   "expected": "Primary text of the Claude Partner Network tier requirements and Registered-tier benefits",
+   "why_expected": "Needed to say what joining costs and gives",
+   "searched": [
+    "Claude Partner Network Services Track requirements Registered Select"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Apply at claude.com/partners (free) and record the Partner Hub requirements screen",
+   "persona": "key-partner"
+  },
+  {
+   "id": "G-050",
+   "expected": "Anthropic, Microsoft or Notion announcement dated Oct-Dec 2026 of org-owned or shared scheduled agents, or native failure alerts, for small-business plans",
+   "why_expected": "Would date when the keep-alive layer is absorbed",
+   "searched": [
+    "Anthropic December 2026 announcement Claude agents enterprise",
+    "Cowork teams shared scheduled tasks admin monitoring November December 2026"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "persona": "key-partner"
+  },
+  {
+   "id": "G-051",
+   "expected": "Official Microsoft licensing text on external consultants holding a customer's Copilot or Agent 365 license to operate agents",
+   "why_expected": "Many target clients run Microsoft 365",
+   "searched": [
+    "Microsoft 365 Copilot agent on behalf of partner guest user license terms"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Which suite each pilot candidate runs; for an M365 candidate, ask its MSP how it licenses contractors",
+   "persona": "key-partner"
+  },
+  {
+   "id": "G-052",
+   "expected": "Any statement from Hamilton Raye EAs or AC on willingness to become an agent manager, preferred pay step, and workload tolerance",
+   "why_expected": "The seat's central question; stakeholder claims need evidence",
+   "searched": [
+    "documents 01-04",
+    "brief.md"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "A 20-minute conversation with AC and one or two senior EAs (names stay with the principal)",
+   "tier": "1",
+   "tier_rationale": "Decides whether a manager exists for the pilot.",
+   "persona": "employee"
+  },
+  {
+   "id": "G-053",
+   "expected": "Current EA roster, tenure, pay and capacity, and which EA is closest to the firm's own agents",
+   "why_expected": "Needed to name the first manager and cost the pay step",
+   "searched": [
+    "documents 01-04",
+    "brief.md"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Roster with hourly pay and hours; builder cost per hour",
+   "tier": "1",
+   "tier_rationale": "Sets the loaded manager cost and the first-manager choice.",
+   "persona": "employee"
+  },
+  {
+   "id": "G-054",
+   "expected": "A salary survey or posting for 'AI operations coordinator' or EA-to-agent-manager at a services firm (not software)",
+   "why_expected": "The closest comparable to the pay step",
+   "searched": [
+    "web search x3: AI operations salary, AI automation specialist salary, agent operations postings"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "tier": "2",
+   "tier_rationale": "Pay step stays an inference without it.",
+   "persona": "employee"
+  },
+  {
+   "id": "G-055",
+   "expected": "Employer-review themes for EA/VA firms on AI role changes (BELAY, Boldly, Prialto)",
+   "why_expected": "How staff at comparables received AI changes",
+   "searched": [
+    "not searched: budget used on pay and postings"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "tier": "3",
+   "tier_rationale": null,
+   "persona": "employee"
+  },
+  {
+   "id": "G-056",
+   "expected": "Pax8 MIP/MIS partner terms: referral fees, margin, delivery subcontracting rules",
+   "why_expected": "A partner program usually publishes margin or incentive terms",
+   "searched": [
+    "Pax8 MIP referral fee 2026: trade press only, no rates"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": false,
+   "persona": "channel-partner"
+  },
+  {
+   "id": "G-057",
+   "expected": "Referral conventions of fractional-executive networks, PE operating-partner networks and EO/YPO-style groups",
+   "why_expected": "Channel norms would be visible in vendor-partner programs",
+   "searched": [
+    "referral fee fractional executive PE operating partner: only general consulting norms found"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": true,
+   "persona": "channel-partner"
+  },
+  {
+   "id": "G-058",
+   "expected": "Alumni counts, current referral sources, any existing referral or partner agreements, and Drips-related partner terms",
+   "why_expected": "T1 channel data decides whether distribution exists beyond the founder",
+   "searched": [
+    "documents 01-04: bootcamp pricing only; no referral data"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": true,
+   "persona": "channel-partner"
   }
  ],
  "questions": [],

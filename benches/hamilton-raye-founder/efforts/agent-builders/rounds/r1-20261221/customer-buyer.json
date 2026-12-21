@@ -1,0 +1,424 @@
+{
+ "persona_id": "customer-buyer",
+ "competence": "Moderate",
+ "competence_rationale": "Moderate on SMB AI spend, trust and churn surveys (vendor-sponsored T3, consistent across sources); Low on Hamilton Raye's own buyers: no buyer notes, pilot terms or payments exist, so every price reaction is reasoned from the seat and marked Inferred. WebFetch was not used; figures come from search summaries.",
+ "sub_voices": [
+  "existing Hamilton Raye EA client",
+  "bootcamp alumnus",
+  "new company with no EA"
+ ],
+ "evidence": [
+  {
+   "id": "customer-buyer-E-1",
+   "claim": "US small-business AI spend is small and mostly unbudgeted: Clarify Capital (n=363 owners, 2026) says 71% now pay for AI (41% a year earlier) and 59% have no set AI budget; Thryv 2026 survey (n=561) says 53% spend at least $100/month on AI tools; Ramp Winter 2026 spend data gives a median of $16 per employee per month on AI, and Ramp Spring 2026 says 50.4% of US businesses paid for AI services in March 2026.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://clarifycapital.com/small-business-ai-spending ; https://ramp.com/reports/2026-winter-business-spending-report ; https://assets.ramp.com/nextjs/files/spring-2026-business-spending-report.pdf ; Thryv figure via https://bolt.new/blog/the-small-businesses-winning-with-ai-arent-tech-companies (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-2",
+   "claim": "Salesforce SMB trends (n=3,100 SMB leaders, 18 markets, fieldwork Jul 28-Sep 1 2026): 89% expect AI investment to rise next year; 54% lack in-house agent-building expertise. Search summary also reports 76% of SMB leaders keep a human involved in every agentic AI project (source page among Salesforce/Upwork results; attribution not confirmed).",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://salesforce.com/news/stories/smb-ai-trends ; https://www.upwork.com/resources/state-of-ai-in-smbs (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-3",
+   "claim": "Pax8 SMB AI Pulse: March 2026 (n=400 US SMB leaders) 84% would trust an outside technology advisor to help implement AI; Q2 2026 share of SMBs increasing tech spend fell from 48.5% (Q1) to 42%; Q3 2026 (n=1,150, US/UK/DE/SE) 67% of AI-engaged firms have built at least one AI solution in regular use and 49% of those paying for AI got at least one bill or usage charge higher than expected.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://lite.aol.com/tech/story/0022/20260324/9677293.htm ; https://www.globenewswire.com/news-release/2026/07/13/3326217/0/en/Pax8-Research-Finds-Small-Businesses-All-in-on-AI-with-2-in-3-Projecting-Stronger-Competitive-Composure.html ; https://pax8.com/en-us/news-post/pax8-research-finds-small-businesses-are-building-ai-faster-than-they-can-govern-it/ (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-4",
+   "claim": "Trust limits on unsupervised agents: Bluevine/Centiment (n=942 owners, Apr 7-9 2026) data security and privacy is the top AI barrier at 33% (23% in 2025), accuracy distrust 31%, and 22% are completely confident AI can do low-level tasks without human supervision; Simply Business (n=1,047) 86% rate the ability to speak to a human as important in AI-led services; Small Business Expo (n=285) 14.4% would let an AI agent spend up to a preset limit.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.bluevine.com/blog/small-business-ai-trends-report-2026 ; https://www.simplybusiness.com/small-businesses-are-using-ai-but-theyre-not-letting-it-run-the-show-2026-outlook/ ; https://www.thesmallbusinessexpo.com/blog/the-trust-gap-small-businesses-are-using-ai-more-but-still-dont-fully-trust-it/ (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-5",
+   "claim": "Agency Management Institute 2026 survey of 400 client decision-makers (secondary write-up): only 29% expect AI to reduce agency fees; Setup 2025 survey: 61% of clients who ended an agency relationship cited dissatisfaction with value. An EA staffing co-founder told Fortune (2026) few clients have told him they are cutting EA roles.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://speckyboy.com/agency-charge-less-ai-assisted-solutions/ ; https://fortune.com/2026/07/05/ai-displacement-executive-assistants-secretaries-skills-adaptation/ (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-6",
+   "claim": "Retainer churn drivers named across MSP and automation-agency sources: value not seen early, unclear return, something breaking quietly, no clear reporting; JumpCloud SME surveys (2024-2025): cost is the most common reason SMEs stopped working with an MSP and the share who see their MSP as cost-effective fell from 58% to 41%. Kaseya 2026: MSPs reporting typical customer spend above $25,000/yr fell to 41% from 75%.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://ciela.ai/blogs/why-ai-automation-clients-churn-and-how-to-keep-them ; https://connectwise.com/blog/scalability/msp-client-retention---why-clients-fire-msps ; https://jumpcloud.com/blog/smbs-are-cutting-msp-contracts-how-to-prove-your-value ; https://www.itpro.com/uk/technology/artificial-intelligence/ai-demand-soars-as-traditional-deal-sizes-shrink-kaseya-reports (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-7",
+   "claim": "Who decides: Pax8 data (secondary) has SMB founders/owners driving AI decisions in 42% of firms; Techaisle: business management controls SMB cloud-application purchase authority over IT about 8:1; G2 enterprise LLM study: only 13% name finance/procurement/budget authority as the veto, the rest is security, legal and governance.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.secureworld.io/industry-news/smb-ai-governance-security ; https://techaisle.com/blog/326-smb-and-midmarket-bdms-control-cloud-business-applications-purchase ; https://learn.g2.com/tech-signals-who-approves-enterprise-llm-purchases (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-8",
+   "claim": "'AI chief of staff' price anchors seen by a buyer: Ambient lists $500/year (~$42/month) for startups/SMBs; a founder-focused service $500/month; a vendor blog cites Glassdoor 2026 US chief-of-staff total compensation $164K-304K, median ~$218K.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://www.ambient.us/pricing ; https://chiefof-website.pages.dev/founders ; https://gravity.fast/blog/ai-chief-of-staff/ (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-9",
+   "claim": "Upwork State of AI in SMBs 2026 (n=195 leaders at 10-99 employee firms): 62% plan to hire AI specialists as freelancers within three months; 74% report productivity gains from AI but most gains are under 25%.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.upwork.com/resources/state-of-ai-in-smbs ; https://www.upwork.com/resources/how-smbs-are-using-freelancers (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "customer-buyer-E-10",
+   "claim": "Vendor guides put SMB AI-automation retainers at $500-1,500/month (small business) and $1,500-4,000 (mid-market), support-only retainers at $500-2,000/month; one agency says it tells 'a fair number of people to just buy a software seat instead'.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "https://dev.to/jahanzaibai/what-do-ai-automation-services-actually-cost-the-2026-pricing-reality-595k ; https://dev.to/erik_anderson_c41dbafd423/ai-consulting-for-small-business-what-it-costs-and-when-to-skip-it-2iba (read via web-search summaries; WebFetch not used, full reports not opened)",
+   "retrieved": "2026-12-21T14:00Z",
+   "recorded_by": "customer-buyer",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "customer-buyer-F-1",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "lands",
+   "statement": "Every price on the table will be filed by the buyer under people and services, not AI software. Typical small-business AI spend is tens to low hundreds of dollars a month (median $16 per employee per month; 53% spend at least $100/month; 59% have no AI budget at all), so Agent Care at $1,200, Managed Agents at $3,000 and EA + Agents at $6,000 are 10-50x the line the buyer already has for AI. The buyer will compare them with EA hours ($2,600 for 40 hours at Boldly; $3,000-3,600 at Athena), an MSP operate fee ($950 at O365HQ) or a freelancer, which is the comparison F-003 and F-050 predicted.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "customer-buyer-E-1",
+    "E-020",
+    "E-126",
+    "E-003",
+    "E-037"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The pitch must come from the EA/services budget the buyer already spends, not ask for a new AI budget. For an existing EA client that budget exists; for a company with no EA it has to be created, which is the hard sale.",
+   "driver": "problem_demand",
+   "extra": {
+    "decision": "conditional: buy when it is priced as an increment to a services line the buyer already pays",
+    "total_cost_vs_alternative": "Existing EA client: +$1,500/mo on a ~$2,600-3,600/mo EA bill (+40-58%). New company: $3,000/mo vs ~$2,600/mo for 40 US EA hours or $950/mo MSP operate-only."
+   }
+  },
+  {
+   "id": "customer-buyer-F-2",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "lands",
+   "statement": "The human in the loop is what makes the price acceptable, not an add-on. Only 22% of owners are completely confident AI can do low-level tasks unsupervised, 86% want access to a human, data security is the top barrier (33%) and 14.4% would let an agent spend money. A CEO paying $1,200-3,000 a month is buying a named person who owns the agents and answers for them; the Reviewed tier and 'your EA checks it' are what I am paying for. This supports F-026 and F-053.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "customer-buyer-E-4",
+    "customer-buyer-E-2"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Lead every package with the named EA or agent manager and the review step; an unattended 'managed agents' offer sells against a $15-30 seat and loses.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "decision": "buy only with a named human reviewer and a stated data boundary (agents run in my accounts)"
+   }
+  },
+  {
+   "id": "customer-buyer-F-3",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "lands",
+   "statement": "Price by price, from the CEO/COO chair (no direct buyer evidence; reasoning from the seat and the ledger's comparables): discovery or setup credited to the build lands well and is standard (F-022). $450 per Managed agent lands, it sits inside the $500-2,000 support-retainer band I would be quoted elsewhere. $1,200 per Reviewed agent is the most fragile number: three of them ($3,600) cost more than 40 hours of a US EA, so I would ask 'why not just more EA hours?'. Agent Care $1,200 lands for a bootcamp alumnus who already has skills built. Managed Agents $3,000 is a pass at list for a new company and a maybe at $2,400 with a 90-day exit. EA + Agents $6,000 flat lands only for an existing client whose bill is already near it.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "customer-buyer-E-10",
+    "E-003",
+    "E-020",
+    "E-112",
+    "F-026",
+    "F-032",
+    "F-041"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Keep the per-agent Managed price and the credited discovery; reprice or rebundle the Reviewed tier (per client rather than per agent) before showing it.",
+   "driver": "economics",
+   "extra": {
+    "decision": "conditional: see extra.price_reactions",
+    "total_cost_vs_alternative": "Reviewed x3 = $3,600/mo vs ~$2,600/mo for 40 EA hours (Boldly)",
+    "price_reactions": {
+     "discovery_setup_credited": "buy; standard and fair",
+     "managed_per_agent_450": "buy; inside support-retainer band",
+     "reviewed_per_agent_1200": "conditional; fragile at 3+ agents vs EA hours; prefer per-client review fee",
+     "agent_care_1200": "buy for alumni/existing builds",
+     "managed_agents_3000": "pass at list for a new company; conditional at $2,400 pilot with 90-day exit",
+     "ea_plus_agents_6000": "buy only if near current EA bill; else CFO-level decision",
+     "pilot_addon_1500_ea_client": "buy, conditional on monthly report and 3-month term",
+     "pilot_standalone_2400": "conditional; hardest yes"
+    }
+   }
+  },
+  {
+   "id": "customer-buyer-F-4",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "choose_or_leave",
+   "statement": "What makes me renew is seeing work every month and never discovering a silent failure. Churn across MSPs and automation agencies traces to value not being visible, something breaking quietly and unclear reporting; cost is the top reason SMEs drop an MSP and the share who see their MSP as cost-effective fell from 58% to 41%. A management fee with no visible output is the first line cut at a budget review. This corroborates F-052 and F-055.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "customer-buyer-E-6",
+    "E-127"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The monthly deliverable (run log, what broke and was fixed, one improvement, hours returned) is a renewal requirement, and the heartbeat monitoring in F-055 is a sales feature, not an internal chore.",
+   "driver": "economics",
+   "extra": {
+    "decision": "renew if a monthly change report shows work and no failure was found by me first; leave on the first silent break"
+   }
+  },
+  {
+   "id": "customer-buyer-F-5",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "choose_or_leave",
+   "statement": "Budgets are tightening and AI bills surprise buyers: the share of SMBs increasing tech spend fell from 48.5% to 42% between Q1 and Q2 2026, and 49% of SMBs paying for AI got a bill higher than expected. A flat monthly fee with model usage capped inside it (F-025) is a reason to choose; usage-metered pass-through or overage I cannot predict is a reason to wait.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "customer-buyer-E-3"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Publish one flat number per package with the usage cap stated; keep overage rare and pre-approved.",
+   "driver": "economics",
+   "extra": {
+    "decision": "buy a flat fee; pass on metered usage"
+   }
+  },
+  {
+   "id": "customer-buyer-F-6",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "choose_or_leave",
+   "statement": "The three names, from the buyer's chair (no buyer test; reasoning from price anchors). 'EA + agents' is the one an existing client repeats to a peer and anchors on the EA bill they already pay. 'Managed agents' sounds like IT support for AI and pulls in the MSP comparison at $250-950. 'AI chief of staff' splits the anchor between a ~$42/month app (Ambient $500/year) and a ~$218K hire, and over-promises scope for admin agents; at $3,000-6,000 I would expect strategic work. For a company with no EA, 'EA + agents' reads as an expensive EA; 'agents we build and run, checked by an EA' reads better. Agrees with F-047 to F-053.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "customer-buyer-E-8",
+    "E-124",
+    "E-003",
+    "E-020",
+    "F-048",
+    "F-049",
+    "F-050"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Use 'EA + agents' for existing clients; test a second line for new companies; never 'AI chief of staff' as the category.",
+   "driver": "solution_differentiation",
+   "extra": {
+    "decision": "conditional: name decides which comparison I make"
+   }
+  },
+  {
+   "id": "customer-buyer-F-7",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "choose_or_leave",
+   "statement": "First buyer, by sub-voice (reasoning from seat and ledger; no Hamilton Raye buyer evidence). Existing EA client: most likely to buy, the $1,500 add-on reviewed by my own EA is a small step inside a relationship I trust. Bootcamp alumnus: would buy Agent Care at $1,200 to keep skills I already paid to build from going stale (doc 02 says they are unmaintained otherwise). New company with no EA: least likely; I have an MSP and can hire a freelancer (62% of 10-99 employee SMBs plan to hire AI freelancers), and 84% of owners would trust an outside advisor, which my MSP already is. Supports F-037 and F-046's order.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "customer-buyer-E-3",
+    "customer-buyer-E-9",
+    "E-115",
+    "F-037",
+    "F-046"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Sell the pilot first to existing EA clients and alumni with handed-over skills; one new-company slot is the stretch, as F-038 says.",
+   "driver": "problem_demand",
+   "extra": {
+    "decision": "existing EA client: buy (conditional on monthly report); alumnus: buy Agent Care; new company: pass at $3,000 list, conditional at $2,400 pilot"
+   }
+  },
+  {
+   "id": "customer-buyer-F-8",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "hurts",
+   "statement": "Who else must agree, and how they stop it. My own EA or ops lead must see the agents as help, not as the start of replacing them (76.9% of admins already use AI, F-007); if they say 'I already do this in ChatGPT', the add-on dies. In a Microsoft shop my IT provider must grant admin consent (F-058) and can quietly slow-walk it while pitching its own managed AI (F-005). Above roughly $3,000 a month my CFO or partner asks for a term I can leave. Owners drive AI decisions in about 42% of SMBs, but security and governance, not budget, hold most vetoes in the bigger firms.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "customer-buyer-E-7",
+    "E-027",
+    "F-007",
+    "F-058",
+    "F-005"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Sell through the client's EA as the champion, offer the IT provider a defined role, and keep a 3-month minimum with no exit penalty (F-034).",
+   "driver": "solution_differentiation",
+   "extra": {
+    "decision": "conditional: EA champion plus IT consent"
+   }
+  },
+  {
+   "id": "customer-buyer-F-9",
+   "persona": "customer-buyer",
+   "phase": 4,
+   "question": "hurts",
+   "statement": "Fear that I will demand a lower EA bill once agents exist is probably overstated: only 29% of agency clients expect AI to cut fees and 61% of those who leave cite value, not price. What hurts is hourly billing itself: if I see hours fall I will pay less, as F-030 says. On a flat plan I care about outcomes, not hours. This partly eases the risk in doc 03 and F-030 rather than contesting it.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "customer-buyer-E-5",
+    "E-075",
+    "E-098",
+    "F-030"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Move agent clients onto the flat plan at the same time as the add-on; do not publish hours saved while billing hourly.",
+   "driver": "economics",
+   "extra": {
+    "decision": "buy: flat plan + agents"
+   }
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  {
+   "id": "customer-buyer-G-1",
+   "expected": "A survey or dataset measuring SMB willingness to pay for outsourced management of AI agents (price, not trust)",
+   "why_expected": "Pax8, Salesforce and Upwork publish SMB AI surveys quarterly",
+   "searched": [
+    "web search: SMB AI spend surveys 2025-2026, Pax8 Pulse, Salesforce SMB trends, Upwork State of AI in SMBs"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null
+  },
+  {
+   "id": "customer-buyer-G-2",
+   "expected": "First-person buyer threads (Reddit r/smallbusiness, Clutch, G2 reviews) about paying a monthly retainer to maintain AI agents",
+   "why_expected": "seat brief starting points",
+   "searched": [
+    "web search: reddit small business AI automation retainer worth it"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "note": "Results were vendor blogs and Skool posts quoting buyers; duplicates G-029."
+  },
+  {
+   "id": "customer-buyer-G-3",
+   "expected": "Each pilot candidate's current monthly spend with Hamilton Raye (EA hours x rate) and whether their own EA or IT provider would need to approve",
+   "why_expected": "The add-on is judged as a percentage of that bill (customer-buyer-F-1)",
+   "searched": [
+    "documents 01-04",
+    "ledger"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Monthly EA bill and decision-makers for the 5-8 likeliest pilot clients (names stay with the principal)"
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "customer-buyer-H-1",
+   "phase": 4,
+   "from": "customer-buyer",
+   "to": "end-user",
+   "item": "Speak for the client's own in-house EA or ops lead: would they champion a Hamilton Raye agent add-on reviewed by the Hamilton Raye EA, or block it as overlap with what they already do in ChatGPT/Copilot?",
+   "why": "customer-buyer-F-8: the client's EA is the most likely internal veto on the existing-client sale.",
+   "status": "open",
+   "persona": "customer-buyer"
+  },
+  {
+   "id": "customer-buyer-H-2",
+   "phase": 4,
+   "from": "customer-buyer",
+   "to": "financial",
+   "item": "Model the Reviewed tier per client (one EA reviews all of a client's agents, e.g. +$900/mo flat) rather than $1,200 per agent.",
+   "why": "customer-buyer-F-3: three Reviewed agents ($3,600) exceed 40 US EA hours (~$2,600, E-020), inviting 'why not more EA hours?'",
+   "status": "open",
+   "persona": "customer-buyer"
+  }
+ ],
+ "handoff_answers": [
+  {
+   "handoff_id": "H-015",
+   "answer": "$450 per Managed agent: acceptable, inside the $500-2,000 support-retainer band and below the $950 MSP operate fee for one agent. $3,000/mo for a 5-agent package: a pass at list for a new company with no EA (compared with ~$2,600 for 40 EA hours), conditional at a $2,400 pilot with a 90-day exit; acceptable for an existing client only folded into the flat EA plan. Against doc 01's $2,500-6,500 credit tiers, the buyer prefers per-agent and package prices because credits do not say what runs each month. All Inferred: no price has been put to a Hamilton Raye buyer. See customer-buyer-F-3, F-7.",
+   "status": "answered"
+  },
+  {
+   "handoff_id": "H-018",
+   "answer": "(a) Existing EA client, $1,500/mo for up to 3 agents reviewed by their own EA + $2,500 setup credited: most likely yes, conditional on library agents live within weeks, a monthly change report and no lock-in beyond 3 months; the buyer frames it as +40-58% on the EA bill and asks what hours come back. (b) New company, $2,400/mo + $2,500 discovery credited, 90 days then 6-month term: the hardest yes; acceptable only with the 90-day exit stated, the named reviewer, and agents run in the buyer's own accounts. Expect one yes in three or fewer asks for (b). Inferred; see customer-buyer-F-1, F-3, F-7.",
+   "status": "answered"
+  },
+  {
+   "handoff_id": "H-023",
+   "answer": "'EA + agents' is the one an existing client repeats; number named is the EA bill plus a few hundred to ~$1,500. 'Managed agents' is heard as IT; number named $250-950 (MSP anchor). 'AI chief of staff' is heard as either a ~$42/month app or a ~$218K hire; no usable number in between. For a company with no EA, test 'agents we build and run, checked by an EA'. Inferred, anchors from customer-buyer-E-8, E-124, E-003, E-020; see customer-buyer-F-6.",
+   "status": "answered"
+  }
+ ],
+ "view": "Speaking as a CEO or COO of a 10-500 person company: if I already have a Hamilton Raye EA, I would say yes to $1,500 a month for three agents my EA checks, because I am buying more from people I trust, not a new AI budget I do not have (most firms like mine spend about $16 a head a month on AI and have no AI budget at all). I would not pay $3,000 for 'managed agents' from a firm I do not know when 40 hours of a US EA costs about $2,600 and my IT provider will quote $950 to run agents, and I would not pay $1,200 per reviewed agent once I have three of them. I keep paying only if every month shows me what ran, what broke and what got better, and I never find a failure before you do. 'EA + agents' I could repeat to a peer; 'AI chief of staff' sounds like a $40 app or a $200K hire. Before I sign, my own EA has to see this as help, and in a Microsoft shop my IT provider has to grant access. The fastest way to lose me is a quiet break or a fee with nothing to show for it."
+}

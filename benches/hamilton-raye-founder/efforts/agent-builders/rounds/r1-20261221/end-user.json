@@ -1,0 +1,290 @@
+{
+ "persona_id": "end-user",
+ "competence": "Low",
+ "competence_rationale": "No user-side data exists in the supplied material; evidence is secondhand T3 on adjacent products (email assistants, generic AI tools), with Reddit not read directly. Findings are mostly Inferred and reasoned from seat; only the error-tolerance and measurement-gap findings are headline.",
+ "evidence": [
+  {
+   "id": "end-user-E-1",
+   "claim": "Gartner research, cited secondhand by Userflow (a vendor blog), says often less than half, and sometimes under a third, of purchased AI tool licenses see active use after several months; generic one-size-fits-all output is named as a driver. Primary Gartner figure not located.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "Userflow, 'AI assistant product adoption' blog (search result, 2026-12-21)",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "end-user-E-2",
+   "claim": "Sequoia generative-AI app report (2023), cited via Voicebot: generative AI apps see steep drop-off after signup because users do not find enough value to return daily. Consumer apps, 2023; directional only.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "voicebot.ai, 'Generative AI Apps Struggle With Retention and Engagement', 2023-10-03",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "end-user-E-3",
+   "claim": "EA community discussion as reported by secondary articles (Reddit not read directly): EAs trust AI to fix or reword a draft they wrote, not to write it from scratch; one EA ran a quality check and found many mistakes; the most-upvoted skeptical reply warns against trusting AI prioritization of an executive's inbox; a vendor-adjacent guide says the 20% of mail an auto-reply misses is the 20% the EA role exists for.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "theaicareerlab.com 'Why Most AI Email Assistants Fail for Executive Assistants'; jobrise.io 'AI for Executive Assistants' (search result summary, 2026-12-21); vendor content",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "end-user-E-4",
+   "claim": "One Reddit EA reported a boss who suggested AI could replace assistants and asked her to use AI to replace herself (secondhand, via article summary, not verified at source).",
+   "source_tier": "T3",
+   "reliability": "E",
+   "locator": "search result summary of jobrise/theaicareerlab articles, 2026-12-21",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "end-user-E-5",
+   "claim": "Fortune (2026-06-22, Kristin Stoller): layoffs of EAs at large firms (PwC and McKinsey named in one snippet) coexist with the view of a staffing co-CEO that the best assistants will become proxies for the executives they support, 'less assistant, more executive'. Fortune also reports a Payscale finding that EA pay is rising; the primary Payscale EA data was not found.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "fortune.com/2026/06/22/executive-assistant-ai-era-more-responsibilities-proxy-human/ (search result summary)",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "end-user-E-6",
+   "claim": "Email-assistant category design: most AI email tools default to drafting for human approval; Fyxer says every email needs review before it goes out; a Lindy comparison says Fyxer-style sorting 'has to earn your trust' and mislabeled important mail forces manual folder checks. No search result reported a specific wrong-send incident.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "missiveapp.com blog; lindy.ai 'Fyxer vs Superhuman' (search result summary, vendor content)",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "end-user-E-7",
+   "claim": "Superhuman auto-drafts: one independent review accepted 4 of 30 AI drafts without manual edits; Superhuman's co-founder reported 40% of auto-drafts sent within a day, 60% of those unedited. Figures conflict and come from a reviewer and a vendor respectively.",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "techpoint.africa 'I tested Superhuman AI'; techcrunch.com 2026-07-14 (search result summary)",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "end-user-E-8",
+   "claim": "ASAP State of the Profession 2026 as already in the ledger: 76.9% of administrative professionals use AI at work. In-house EAs are therefore already AI users, not bystanders.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "ledger E-027",
+   "retrieved": "2026-12-21T04:10Z",
+   "recorded_by": "end-user",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "end-user-F-1",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "Voice of the executive: I will open a daily briefing, inbox summary or follow-up list only if it saves me more attention than it costs, on day one and in week eight. The category pattern is steep early drop-off (Gartner via Userflow: often under half of licenses actively used after several months; Sequoia 2023: low return after signup), and both sources point at generic, one-size output. An executive who already works through a human EA has the opposite starting point: someone who knows how I like things. The offer lands if it is that person's judgment delivered faster, and fails if it reads like any chatbot summary. All sources are T3 and secondhand; no EA-executive-specific retention number exists.",
+   "confidence": "Moderate",
+   "evidence_strength": "Indicated",
+   "evidence_ids": [
+    "end-user-E-1",
+    "end-user-E-2",
+    "F-007",
+    "F-053"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The pitch's claim of EA know-how as the difference is the thing the executive can feel; it must show in the first week's output (their names, their priorities, their tone), or the product is judged as generic.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "chosen_by": "other",
+    "engagement_vs_norm": "no category figure for EA agents; generic AI tools: often under 50% of licenses active after several months (E-1, secondhand)"
+   }
+  },
+  {
+   "id": "end-user-F-2",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "What makes it stick past month two, from the executive's seat, inferred from the category evidence and the firm's own design: (1) it removes a recurring annoyance without adding a step, so output arrives in the channel already used (email, Slack, calendar) and needs no new app; (2) it improves without being asked, and someone tells me what changed; (3) when it fails, a named person answers in the same hour. What makes me stop opening it: summaries that repeat what I already saw, items I must correct three weeks running, and any month in which I cannot say what it did. The managed layer is worth paying for only if I would notice if it were taken away after a month (the seat's test); a silent agent that works fails that test, so the management fee needs a visible monthly line of what ran, what changed and what was caught. No direct evidence on EA-agent retention; reasoning from E-1, E-2 and F-052.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "end-user-E-1",
+    "end-user-E-2",
+    "F-052",
+    "F-055"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Renewal depends on visible value: a one-page monthly receipt (runs, catches, fixes, changes) belongs in the offer, and costs little because the firm needs the run log anyway (G-019, G-033).",
+   "driver": "economics",
+   "question": "choose_or_leave"
+  },
+  {
+   "id": "end-user-F-3",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "Unforgivable errors, in the executive's order: (1) a wrong or premature email sent in my name; (2) a missed or double-booked meeting; (3) a confidential item routed to the wrong person; (4) a triaged-away message that turns out to matter. The EA community's reported pattern matches: trust is for fixing a draft, not originating one, and aggressive archiving or auto-reply is the career-ending risk (E-3, T3 secondhand). Category design agrees: tools stage drafts and a human sends (E-6). One such error ends the account faster than ten good weeks build it, because it hits the executive's own reputation. So the pilot's rule is draft and stage, never send or delete, until a measured error rate exists; sending autonomy is earned per workflow. Note the firm's own liability findings (F-067, F-069) mean the contract cannot carry this risk, only the process can.",
+   "confidence": "High",
+   "evidence_strength": "Indicated",
+   "evidence_ids": [
+    "end-user-E-3",
+    "end-user-E-6",
+    "F-055",
+    "F-067",
+    "F-069"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Human-approves-send is a design requirement for the first 90 days, not a feature; it also keeps the offer inside the draft-for-approval norm that buyers already accept.",
+   "driver": "capital_risk",
+   "question": "hurts"
+  },
+  {
+   "id": "end-user-F-4",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "Does knowing a Hamilton Raye EA reviews the output change trust? Yes, and it is the offer's best differentiator against Copilot, Claude Cowork and other self-serve tools, which have approval checkpoints but no accountable human who knows the executive. The evidence is indirect: the category's two human-in-the-loop AI scheduling pioneers did not scale as standalone products (F-008), so the review layer is valued but has been hard to price alone; and the EA-community pattern shows people trust AI plus a competent human, not AI alone (E-3, E-6). Caveat from the executive's seat: review is trusted only if it is fast and invisible. If review adds a day of delay, I will route around it. If it is disclosed as 'an EA checks it before it reaches you' I trust it more; if disclosed as 'an EA checks it sometimes', I trust it less than nothing.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-008",
+    "F-004",
+    "end-user-E-3",
+    "end-user-E-6"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "State the review promise precisely (which outputs, within what time) in the contract and the monthly receipt; vague review language is worse than none.",
+   "driver": "solution_differentiation",
+   "question": "lands"
+  },
+  {
+   "id": "end-user-F-5",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "Voice of the client's in-house EA (brief sub-voice): I may see the agent as a threat, and my choice to adopt it decides whether it works. Reported EA sentiment is mixed rather than hostile: 76.9% of administrative professionals already use AI (F-007, E-8), Fortune frames the role as shifting toward executive proxy and Payscale is reported to show rising EA pay (E-5), yet individual EAs report bosses suggesting AI replace them (E-4). Mechanisms by which an unconvinced in-house EA hurts the effort: withholding context and preferences the agents need; not forwarding exceptions; quietly routing the executive around the agent; or reporting every agent error upward. Mechanisms by which they help: they become the agent owner, supply the preferences, and carry the review. Which one happens depends on whether the offer is framed as upgrading the EA or replacing them. Evidence is T3 and secondhand; no direct EA interview.",
+   "confidence": "Moderate",
+   "evidence_strength": "Indicated",
+   "evidence_ids": [
+    "end-user-E-3",
+    "end-user-E-4",
+    "end-user-E-5",
+    "end-user-E-8",
+    "F-007"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Sell to the executive and the EA together, give the in-house EA the role of agent owner, and avoid hours-saved claims that read as headcount claims (the firm already holds back such claims, doc 03). Where the client has no in-house EA, this risk largely disappears.",
+   "driver": "team_execution",
+   "question": "hurts"
+  },
+  {
+   "id": "end-user-F-6",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "The warmest first user is an executive who already has a Hamilton Raye EA, or one with no EA, not one with an in-house EA who did not ask for this. For existing clients the daily user already knows and trusts the firm's people, so the human review is a known quantity; for an executive with an in-house EA who was not consulted, the product is chosen by someone other than the user and the user (the EA) has the most to lose. This supports the options seat's direction (F-037) from the user side. No direct evidence; reasoning from F-037, E-3 and E-4.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-037",
+    "end-user-E-3",
+    "end-user-E-4"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Pilot selection criterion: the daily user chose it, and any in-house EA is a named participant from day one.",
+   "driver": "problem_demand",
+   "question": "choose_or_leave"
+  },
+  {
+   "id": "end-user-F-7",
+   "persona": "end-user",
+   "phase": 4,
+   "statement": "The existing firm's own agents have no user-side evidence in the supplied material: no run log, no error rate, no record of whether the executive acts on the output (management seat found the same, G-019, G-033). This is the seat's red flag: all evidence comes from the buyer or builder, none from a user watched using it. Superhuman's auto-draft data shows how wide the plausible range is: 4 of 30 drafts usable unedited in one review versus 40% sent within a day in the vendor's account (E-7), so acceptance rates for assistant output are unknown until measured and vendor claims should not be used.",
+   "confidence": "High",
+   "evidence_strength": "Indicated",
+   "evidence_ids": [
+    "end-user-E-7",
+    "G-019",
+    "G-033",
+    "F-040"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Before selling, measure for 30 days on the firm's own executives: share of agent outputs opened, acted on, corrected, and ignored. That is the first user-side data and it is free.",
+   "driver": "solution_differentiation",
+   "question": "hurts",
+   "extra": {
+    "engagement_vs_norm": "not measured; vendor range for draft acceptance 13% (4/30) to 60% of sent drafts unedited, not comparable"
+   }
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  {
+   "id": "end-user-G-1",
+   "expected": "Usage or engagement data on the firm's own running agents (opens, acts-on rate, corrections) and any executive feedback or complaints",
+   "why_expected": "The firm runs about 15 agents daily, including a nightly inbox triage for a named executive; a user-side record should exist",
+   "searched": "supplied documents 01-04, ledger",
+   "status": "open",
+   "fillable_by": "principal",
+   "persona": "end-user"
+  },
+  {
+   "id": "end-user-G-2",
+   "expected": "Primary studies of retention or abandonment for AI executive-assistant products, and the Reddit threads themselves",
+   "why_expected": "The category has many vendors; r/ExecutiveAssistants is named in the seat brief",
+   "searched": "web search, 5 queries; Reddit reached only through secondary articles",
+   "status": "open",
+   "fillable_by": "none (needs primary access)",
+   "persona": "end-user"
+  },
+  {
+   "id": "end-user-G-3",
+   "expected": "Any statement from an in-house EA at a prospective client about this offer",
+   "why_expected": "The seat is a bounded voice; the council does not contact clients",
+   "searched": "n/a",
+   "status": "open",
+   "fillable_by": "principal (one conversation with an EA client or alum)",
+   "persona": "end-user"
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "end-user-H-1",
+   "phase": 4,
+   "from": "end-user",
+   "to": "options-tradeoffs",
+   "item": "Add a user-side metric to the pilot: share of agent outputs opened, acted on, corrected, ignored, plus a monthly 'what ran and what it caught' receipt, and a named in-house-EA role where one exists.",
+   "why": "Renewal depends on the user noticing value; none of it is currently measured (F-040, F-041).",
+   "status": "open",
+   "persona": "end-user"
+  }
+ ],
+ "handoff_answers": [],
+ "view": "Speaking as the executive who gets this output every day: I will keep it if it quietly does a few things the way my EA would, arrives where I already work, and someone tells me monthly what it did and what it caught. I will stop opening it when it repeats what I already know or I correct the same thing three weeks running. The unforgivable errors are a wrong email sent in my name and a missed or double-booked meeting; one of those and the account is over, so for the first 90 days it drafts and stages and a person presses send. Knowing a Hamilton Raye EA reviews the work raises my trust, as long as the review is fast and the promise is specific; it is the one thing a self-serve tool cannot give me. Speaking briefly as the client's in-house EA: if this arrives as a replacement I will starve it of context and steer my boss around it, and if I am made the agent owner I will make it better than you can. The biggest thing I could do to this effort is quietly stop using it while still being billed. Nothing in the material shows any user using the firm's agents yet, so measure that first. Confidence is Low on the numbers and Moderate on the pattern; the sources are secondhand and vendor-heavy."
+}

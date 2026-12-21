@@ -1,0 +1,275 @@
+{
+ "persona_id": "channel-partner",
+ "competence": "Low",
+ "competence_rationale": "No T1 channel data supplied (no referral agreements, alumni counts or partner terms); MSP and referral-fee evidence is T3 from search summaries; sentiment is inferred from category norms and the supplied ledger.",
+ "evidence": [
+  {
+   "id": "channel-partner-E-1",
+   "claim": "Pax8 launched the Managed Intelligence Provider (MIP) program and Managed Intelligence Services at Beyond 2026 (June 2026); MIS is delivered by Pax8 Professional Services alongside the partner or white-label, the partner keeps the customer relationship and revenue; MIS pricing is outcome-priced; Agent Gateway (preview) gives MSPs one control point over clients' agents. Trade press names no referral fee or commission rate and Pax8's own partner terms were not found.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.channelinsider.com/channel-business/channel-analysis/pax8-marketplace-mip-program-ai-services/ ; https://www.channele2e.com/news/pax8-wants-msps-to-turn-smb-ai-demand-into-managed-services",
+   "retrieved": "2026-12-21T03:00Z",
+   "recorded_by": "channel-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "channel-partner-E-2",
+   "claim": "Consulting and agency referral fees: 5-15% common (one source 5-20%); 10% of revenue is the most common anchor, 5% second; professional services often pay 10-15% of first-year billings; 12-month caps or a step-down (10% year one, 5% year two, 0% after) are typical; collect a W-9 for 1099; disclose the fee to the client before they decide. Sources are SaaS, agency and general consulting blogs, not PE or fractional networks.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://consultingsuccess.com/consulting-referral-fees ; https://sakasandcompany.com/agency-sales-referral-fees/ ; https://referralhero.com/blog/finders-fees",
+   "retrieved": "2026-12-21T03:00Z",
+   "recorded_by": "channel-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "channel-partner-E-3",
+   "claim": "Claude Partner Network (March 2026, $100M initial): free membership, Partner Portal, public Services Partner Directory where buyers look for Claude firms; Services Track tiers added June 2026 starting at 'Registered', promotions Jan 1 and Jul 1; certifications belong to individuals; trade press reports 40,000+ applicants and 10,000+ certified consultants. No referral payment to partners reported.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://www.anthropic.com/news/claude-partner-network ; https://www.anthropic.com/news/services-track-partner-hub ; https://www.channelinsider.com/ai/anthropic-claude-partner-network-launch/",
+   "retrieved": "2026-12-21T03:00Z",
+   "recorded_by": "channel-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "channel-partner-F-1",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "Bootcamp alumni and their peers are the warmest channel and the only one with direct evidence of demand. Alumni are already paying members ($19-29/mo after 90 days, doc 03) and the draft 'Agent Care' package ($1,200/mo, F-032) is aimed at them. As referrers they would refer for reciprocity, not cash: a free skill build, a public case study, early access, or a discount on their own agent care. Cash fees from this group read as odd and invite disclosure questions. Whether alumni bring in other companies, as opposed to buying themselves, is untested; no alumni referral data was supplied.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-010",
+    "F-032"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Count alumni who run or influence a company budget and ask each of 10 for one named introduction during the pre-sale; that measures channel strength directly.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "channel_conflict": "none",
+    "what_the_channel_says": "No direct evidence; reasoning from the alumni membership offer and F-010 that the reachable market is existing clients and alumni.",
+    "sub_voice": "Alumni as referrers"
+   }
+  },
+  {
+   "id": "channel-partner-F-2",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "Fractional-executive networks, PE operating partners and EO/YPO-style peer groups would refer only what they can vouch for in one sentence and what does not touch their own revenue. The channel norm is about 10% of first-year billings, stepping to 5% in year two, with a 12-month cap (E-002); PE operating partners and member-run peer groups often cannot take cash at all and will want a portfolio rate card or a member discount instead. They will not refer an offer described as 'administrative builders and managers' (F-047) but would repeat 'EA + agents' (F-050). Fractional COO Collective's Dec 2026 license of agents to its members (E-033) shows this channel is already being served by a vendor and may prefer to license a library than to refer clients out.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-050",
+    "F-047",
+    "E-002",
+    "E-033"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Offer two terms side by side in the pilot: 10% of first-year fees for firms that can take cash, and a free discovery plus a portfolio price for those that cannot; do not commit to a fee structure before three conversations.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "channel_conflict": "latent",
+    "what_the_channel_says": "Referral norm in services is 5-15%, 10% most common, 12-month cap (T3, not specific to this niche).",
+    "sub_voice": "Fractional-executive and PE operating-partner networks"
+   }
+  },
+  {
+   "id": "channel-partner-F-3",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "The client's IT MSP is the highest-risk and highest-upside referrer. Speaking as an MSP: 48% of MSPs rank AI as clients' top need but only 13% earn meaningful revenue from it (F-011), Pax8's MIP program is explicitly pushing MSPs to build and run agents for their SMB clients and keep the customer relationship (E-001), and Pax8 pays for outcome-priced services delivered white-label. An MSP with that program would see an outside firm that runs executive-workflow agents either as a delivery subcontractor (useful, because it lacks executive-admin knowledge) or as a competitor for the same monthly line item. The MSP's honest answer depends on whether the firm touches the client's tenant: a firm that needs Global Admin consent and a service seat inside the client's Microsoft 365 (F-058) is a risk to the MSP's security posture and will be blocked or asked to go through the MSP.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-005",
+    "F-011",
+    "F-058",
+    "E-001"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Choose the pilot clients on Google or Notion, away from MSP-controlled M365 tenants (as options-tradeoffs already proposes), and approach one friendly MSP as a delivery partner only after the pilot shows hours per agent.",
+   "driver": "market_timing",
+   "question": "lands",
+   "extra": {
+    "channel_conflict": "latent",
+    "what_the_channel_says": "Trade press: MSPs retain the customer relationship and revenue under MIP; no referral fee published (G-1).",
+    "sub_voice": "IT MSP / Pax8 partner"
+   }
+  },
+  {
+   "id": "channel-partner-F-4",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "An MSP turns from referrer to competitor on four triggers: (1) the firm sells a 'managed agents' package at $3,000/mo that overlaps the MSP's own per-agent price band of $250-500 (F-006); (2) the firm asks the client for admin consent or credentials the MSP is responsible for; (3) the MSP's Pax8 or Microsoft program rewards it for bundling agents (Agent 365, MIP) so the firm's offer replaces a line it can earn margin on; (4) the first silent agent failure is blamed on the MSP's tenant. The mechanism is quiet: the MSP tells the client 'we can do that', and the client, who trusts its IT provider more than a vendor met at a bootcamp, stays put. Timing: this bites during the 6-month window only if the pilot clients have an MSP, which a 10-500 person company usually does.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-005",
+    "F-006",
+    "F-038",
+    "F-058"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Ask each pilot client who their IT provider is and whether the MSP is already talking about agents; log the answer as a competitive signal.",
+   "driver": "market_timing",
+   "question": "hurts",
+   "extra": {
+    "channel_conflict": "latent",
+    "what_the_channel_says": "No MSP statement about executive-admin agent providers found; reasoning from Pax8 MIP positioning.",
+    "sub_voice": "IT MSP / Pax8 partner"
+   }
+  },
+  {
+   "id": "channel-partner-F-5",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "Drips and other partner firms (peer service firms that already have the client relationship) would refer in both directions only with reciprocity: they send an executive who needs agents, the firm sends back EA, event or recruiting needs. A mutual referral with no fee and clear lanes (they own their service, the firm owns executive-workflow agents) is the stable form. What turns a peer firm into a competitor: it builds its own agent offer from the same platforms (Claude Partner Network membership is free and 40,000+ firms applied, E-003) or white-labels the firm's library. Partner firms also cannot send clients to a provider that holds client credentials without their own contract comfort.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-044",
+    "E-003"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Name 3 partner firms and ask each for one lane agreement; if one asks to white-label the library, treat it as the O6 test.",
+   "driver": "solution_differentiation",
+   "question": "choose_or_leave",
+   "extra": {
+    "channel_conflict": "latent",
+    "what_the_channel_says": "No evidence; sub-voice reasons from category norms and the firm's own relationships (not supplied).",
+    "sub_voice": "Drips and peer partner firms"
+   }
+  },
+  {
+   "id": "channel-partner-F-6",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "The firm's own channel is weaker than it looks because it depends on referrers the firm does not control and has not contracted. No partner agreement, referral terms or partner-sourced revenue was supplied (T1 absent), and the pitch's go-to-market is founder-led selling to existing clients and alumni. If every referral comes through the founder personally, the channel adds relationships but not capacity: the founder time budget (about 25 hours a month, F-033) is the real ceiling, and a referrer who brings ten clients in a month cannot be served.",
+   "confidence": "High",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-033",
+    "F-010"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "State a cap in the offer (for example 3 pilot slots) and say so to every referrer.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "channel_conflict": "none",
+    "what_the_channel_says": "Silent; no partner program exists yet.",
+    "sub_voice": "All referrer voices"
+   }
+  },
+  {
+   "id": "channel-partner-F-7",
+   "persona": "channel-partner",
+   "phase": 4,
+   "statement": "Anthropic's partner network is a discovery channel, not a referral channel: free membership, a public Services Partner Directory where buyers look for Claude firms, and tiers starting at Registered (E-003). Joining costs little and lists the firm where enterprise buyers search, but the evidence shows no referral payments and the audience is enterprise, not 10-500 person companies. This channel would help the firm look credible to an MSP or a PE operating partner doing diligence more than it would send leads.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "E-003",
+    "F-004"
+   ],
+   "status": "supported",
+   "contested_by": [],
+   "so_what": "Apply to the Claude Partner Network as a zero-cost credibility step; do not count it as pipeline.",
+   "driver": "market_timing",
+   "question": "lands",
+   "extra": {
+    "channel_conflict": "none",
+    "what_the_channel_says": "Partner network benefits are training, portal, directory; no referral fees reported.",
+    "sub_voice": "Platform directory (partner-seat note)"
+   }
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  {
+   "id": "channel-partner-G-1",
+   "expected": "Pax8 MIP/MIS partner terms: referral fees, margin, delivery subcontracting rules",
+   "why_expected": "A partner program usually publishes margin or incentive terms",
+   "searched": [
+    "Pax8 MIP referral fee 2026: trade press only, no rates"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": false
+  },
+  {
+   "id": "channel-partner-G-2",
+   "expected": "Referral conventions of fractional-executive networks, PE operating-partner networks and EO/YPO-style groups",
+   "why_expected": "Channel norms would be visible in vendor-partner programs",
+   "searched": [
+    "referral fee fractional executive PE operating partner: only general consulting norms found"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": true
+  },
+  {
+   "id": "channel-partner-G-3",
+   "expected": "Alumni counts, current referral sources, any existing referral or partner agreements, and Drips-related partner terms",
+   "why_expected": "T1 channel data decides whether distribution exists beyond the founder",
+   "searched": [
+    "documents 01-04: bootcamp pricing only; no referral data"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": true
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "channel-partner-H-1",
+   "phase": 4,
+   "from": "channel-partner",
+   "to": "customer-buyer",
+   "item": "Ask buyers who their IT provider is and whether they would ask that provider before hiring an outside agent manager.",
+   "why": "The MSP's influence over the buyer decides whether it is a referrer or a veto",
+   "status": "open"
+  },
+  {
+   "id": "channel-partner-H-2",
+   "phase": 4,
+   "from": "channel-partner",
+   "to": "key-partner",
+   "item": "Does Anthropic's Claude Partner Network or Pax8 MIP restrict or reward a services firm that operates agents in client-owned accounts alongside an MSP?",
+   "why": "Channel conflict with MSPs depends on platform program rules",
+   "status": "open"
+  }
+ ],
+ "handoff_answers": [
+  {
+   "handoff_id": "H-005",
+   "answer": "Yes, conditionally. IT MSPs could be referral or delivery partners only if the firm stays out of the MSP's security perimeter (client-owned Google or Notion accounts, no admin consent in M365) and sells executive-workflow agents the MSP cannot build. Pax8 MIP lets MSPs keep the customer and revenue and use Pax8 professional services white-label (E-001), so many MSPs will see the offer as competing for the same line; no referral fee is published (G-1). Treat the MSP as latent competition until one agrees to terms.",
+   "status": "answered",
+   "evidence_ids": [
+    "E-001",
+    "F-005",
+    "F-011",
+    "F-058"
+   ]
+  }
+ ],
+ "view": "Speaking as the people who could bring this firm clients: alumni, an IT MSP, a peer firm like Drips, and a fractional-executive or private-equity operating-partner network. Alumni would refer for a free build or a case study, not cash. Peer firms and networks would refer if they can say it in one sentence, 'EA plus agents we run', and get either about 10% of first-year fees (5% in year two) or a member rate, depending on whether they can take money. The MSP is where this turns. Its vendor, Pax8, is telling it to build and run agents for its own clients and keep the revenue, so if the firm needs admin access to the client's Microsoft tenant or prices a managed package against the MSP's per-agent band, the MSP will say 'we can do that' and the client will believe its IT provider. We would send you business once we have seen it work, but none of us has seen it demonstrated, and no one has signed a partner agreement. Until the pilot shows hours per agent and a cap on how many clients you can serve, the channel is a list of friendly introductions, not distribution."
+}

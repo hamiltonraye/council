@@ -1,0 +1,471 @@
+{
+ "persona_id": "management",
+ "competence": "High",
+ "competence_rationale": "Supplied plans, briefs and four Notion snapshots cover the stated position closely; no direct statements from the founder beyond intake and these documents, so the 'would say' wording is the principal's own and not inferred.",
+ "evidence": [
+  {
+   "id": "management-E-1",
+   "claim": "Pitch as stated at intake: Hamilton Raye knows how executives' admin work should run, already builds and runs its own agents, most companies cannot build or maintain agents, and agents break as tools and models change; a firm that builds from real EA expertise and then manages becomes more valuable and less hours-bound than an EA agency, and the bootcamp becomes a pipeline.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "brief.md, 'The case as its proponents state it'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "management-E-2",
+   "claim": "Founder's framing at intake: become 'administrative builders and managers', building agents from the firm's knowledge and experience and managing them for companies, which would change how the firm operates; stated concerns are pricing every piece, who else does this, and a cheap test.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "brief.md, 'Goal and path' and 'Stated concerns'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "management-E-3",
+   "claim": "Beliefs the founder wants tested: companies pay monthly to have agents managed, EA know-how differentiates against AI agencies and vendors, delivery at healthy margin with Amanda building first, platforms will not make the managed layer unnecessary, and it strengthens rather than cannibalizes the EA business.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "brief.md, 'Beliefs to test'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "management-E-4",
+   "claim": "Doc 01 retainer draft: Sustain $2,500, Build $4,500, Transform $6,500 a month in credits; maintenance-only $500-1,000 flat for about 10 skills; open items listed by the draft itself: hours per credit, builder cost, who the builder is, clients per builder, overlap with the EA retainer; status 'draft, prices are placeholders'.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/01-post-bootcamp-retainer.md, 'Recommended tiers', 'Open'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "management-E-5",
+   "claim": "Docs 02 and 03 state their own limits: bootcamp prices are placeholder ranges with no statement that any client paid them; the EA bootcamp page says 'every dollar figure is a proposal to test', the wins log is not started, and public hours-saved claims are to be held back because of hourly billing and the flat-rate move.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/02-exec-bootcamp-pricing.md; documents/03-ea-bootcamp-pricing.md, 'Billing context'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "management-E-6",
+   "claim": "Doc 04: the firm has built and runs about 15 named skills across Notion, Slack, Gmail, Calendar, Attio, PandaDoc and QuickBooks, including a nightly inbox triage for one executive; build hours, run cost and error rates are not recorded. Doc 02 states that a handed-over skill is not maintained unless a retainer says so.",
+   "source_tier": "T1",
+   "reliability": "C",
+   "locator": "documents/04-ai-at-hamilton-raye-and-agent-library.md; documents/02, 'Skill Building Plan'",
+   "retrieved": "2026-12-21T03:30Z",
+   "recorded_by": "management",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "management-F-1",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 1, 'the firm already builds and runs agents from real EA expertise'. Holds. The library is large and multi-connector, including a nightly inbox triage for one named executive, which is the nearest thing to a managed agent the firm already operates. What the pitch cannot yet show is any run log, hours or error rate for them, so 'we can run them for others' is proven in kind but not in cost.",
+   "confidence": "High",
+   "evidence_strength": "Strong",
+   "evidence_ids": [
+    "management-E-6",
+    "E-002",
+    "E-076",
+    "E-117"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The strongest credential is real and should lead the pitch; the missing log (G-019, G-033) is the free first step.",
+   "driver": "team_execution",
+   "question": "lands",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-040",
+     "F-054",
+     "G-019",
+     "G-033"
+    ]
+   }
+  },
+  {
+   "id": "management-F-2",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 2, 'most companies cannot build or maintain agents themselves, and agents break'. Partly holds, partly outdated. Maintenance burden is real (model retirements, connector changes, no native failure alerts, F-055, F-056) and 73% of small firms say they need help (F-019). But platforms now ship self-serve scheduled agents on every paid plan (F-004) and 76.9% of admins already use AI (F-007), so 'cannot build' is weakening; 'will not keep them running' is the stronger version.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "management-E-1",
+    "E-004"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Reframe the problem from 'they cannot build' to 'nobody owns keeping them working'. That is the claim the evidence supports.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-004",
+     "F-007",
+     "F-019",
+     "F-055",
+     "F-056"
+    ]
+   }
+  },
+  {
+   "id": "management-F-3",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 3, 'companies will pay monthly for someone to manage agents, not just build them'. No buyer evidence. Operate-only fees are published ($250 per system, $950-2,000 a month, F-001, F-006) but the managed IT precedent shows only 13% of MSPs earn meaningful revenue from managed AI (F-011), AI agency retainers often end once the build is done (F-015), and buyer commentary doubts maintenance retainers for untouched agents (F-052). No client of the firm has paid a management fee.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "management-E-3",
+    "E-004"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "This is the core belief and the least proven. The 90-day paid pilot with a priced management line (F-041) is what turns it into evidence.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-001",
+     "F-011",
+     "F-015",
+     "F-052",
+     "F-041"
+    ]
+   }
+  },
+  {
+   "id": "management-F-4",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 4, 'a firm that builds and manages becomes more valuable and less hours-bound than an EA agency'. Holds in direction, with a cap. Recurring managed revenue is the precedent for higher multiples (F-012) and one agent manager could carry about $27-30K a month of revenue against about $7.8K for an hourly EA (F-029). But the capacity model is contested (C-004, technical-feasibility finds 6-15 agents per person, F-059), managed-services gross margin tops out near 46-50% (F-013), and the 50% margin clause in the milestone sits at that ceiling.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "management-E-1",
+    "E-004"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Leverage is plausible, not shown. The pitch should say 'less hours-bound if hours per agent hold' and carry C-004 rather than the larger capacity figure.",
+   "driver": "economics",
+   "question": "lands",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-012",
+     "F-013",
+     "F-029",
+     "F-059",
+     "C-004"
+    ]
+   }
+  },
+  {
+   "id": "management-F-5",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 5, 'EA know-how differentiates us from AI agencies and software vendors'. Holds in a narrow sense. No large EA or VA firm sells build-and-manage agents (F-002, F-014) and generic agencies do not carry executive-admin knowledge, so the niche is unoccupied. But the ledger finds no buyer proof that the know-how changes a purchase decision (F-051), and the best-placed rival for the same wallet is the client's IT provider (F-005). The pitch must not claim to have invented the category (F-001).",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "management-E-3",
+    "E-002"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Differentiation is a positioning story today. It becomes a fact only if buyers repeat it back in their own words (G-027).",
+   "driver": "solution_differentiation",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-001",
+     "F-002",
+     "F-005",
+     "F-014",
+     "F-051"
+    ]
+   }
+  },
+  {
+   "id": "management-F-6",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 6, 'administrative builders and managers' as the name of the thing. Needs reframing. The product-positioning seat finds it describes the supplier's role, not the buyer's outcome, and buyers translate it to 'AI consultant' or 'IT contractor' and compare it with $950-2,000 operate fees (F-047). 'Managed agents' has no agreed meaning (F-048). 'EA + agents', one flat monthly fee, is the phrase buyers repeat most easily (F-050, F-053), and it is the founder's own flat-rate move. The founder's phrase works as an internal operating model, not a sales line.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "management-E-2"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Keep 'administrative builders and managers' for the team and use 'your EA team, plus agents we build and run' with buyers.",
+   "driver": "solution_differentiation",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "contradicted",
+    "mirror_ids": [
+     "F-047",
+     "F-048",
+     "F-050",
+     "F-053"
+    ]
+   }
+  },
+  {
+   "id": "management-F-7",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 7, the draft credit tiers ($2,500 / $4,500 / $6,500 a month). Needs reframing. The market prices build-then-manage as discovery plus build plus monthly management, not credits (F-022); credits hide the recurring management fee and are the weakest of the four briefed options (F-039); the a la carte $500-1,500 build price is below the $2,000-8,000 setup band (F-023); and maintenance-only at $500-1,000 for ten skills is at or below cost (F-024). The draft is labelled placeholders and its own open list names the missing hours, so this is a gap the doc already admits, not a hidden one.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "management-E-4",
+    "E-073"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Move to the three-part shape and per-agent management pricing (F-026, F-032) and test the numbers in the pilot. AC's own t-shirt-size and discovery-in-the-offer inputs already point there (E-116).",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "contradicted",
+    "mirror_ids": [
+     "F-022",
+     "F-023",
+     "F-024",
+     "F-039",
+     "F-026",
+     "F-032"
+    ]
+   }
+  },
+  {
+   "id": "management-F-8",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 8, 'Amanda builds first, then a dedicated team builder, at a healthy margin'. No evidence either way. Hours per skill, builder cost per hour and clients per builder are unsupplied (G-003, G-018), the model breaks on delivery hours (F-027, F-040), and the plan needs about 150 builder hours and 25 founder hours a month for three clients while Amanda is also lead bootcamp facilitator on a 1:3 ratio (F-033, E-004, E-005). The founder's own time is the scarcest unpriced input.",
+   "confidence": "High",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "management-E-4",
+    "management-E-5",
+    "E-004"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Capacity is the likeliest quiet failure. It needs a logged number, then an explicit founder-hours budget Jan-May 2027 (G-023).",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-027",
+     "F-033",
+     "F-040",
+     "G-003",
+     "G-018",
+     "G-023"
+    ]
+   }
+  },
+  {
+   "id": "management-F-9",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 9, 'it strengthens rather than cannibalizes the EA business'. Conditionally holds. The model says agents add revenue only when billed, and under pure hourly billing a client who automates simply buys fewer hours (F-030). The firm's own page already says as much: it holds back any hours-saved claim because of hourly billing and the flat-rate move (E-075, E-114). The upgrade path inside the flat plan is the only option where agents add rather than displace (F-037). The EA hourly rate, client count and flat-plan price are all unsupplied (G-001, G-002, G-022).",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "management-E-3",
+    "management-E-5",
+    "E-075",
+    "E-114"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The cannibalization belief cannot be confirmed until the flat-rate plan is priced. The pitch should be sequenced behind that decision, not beside it.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-030",
+     "F-037",
+     "F-043",
+     "G-001",
+     "G-002",
+     "G-022"
+    ]
+   }
+  },
+  {
+   "id": "management-F-10",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 10, 'platform vendors will not make the managed layer unnecessary within the horizon'. Weakly supported at best. Platforms already ship the build layer to end users (F-004) and Claude scheduled tasks are tied to one person's seat with no native failure alerts (F-054, F-055), which is the gap a managed layer fills today. Nothing in the ledger says that gap stays open for 12 months, and the founder's own library is built on the platforms that would close it.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "management-E-3"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The managed layer's value is the operating gap, which is time-limited. Contract for 3-month terms and keep the library portable.",
+   "driver": "market_timing",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "supported",
+    "mirror_ids": [
+     "F-004",
+     "F-054",
+     "F-055",
+     "F-060"
+    ]
+   }
+  },
+  {
+   "id": "management-F-11",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Claim 11, 'the bootcamp turns into the pipeline'. Plausible, untested. Doc 01 cites usage stalling 4-8 weeks after a workshop, which is the demand argument for a follow-on (secondary, flagged 'verify'). The bootcamp prices are placeholders with no stated paid client, the EA bootcamp has no wins log, and the firm's own conversion history from bootcamp to build is not recorded (G-014). The warm list of existing EA clients and alumni is the reachable market for the milestone (F-010), and its size is unknown (G-021).",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "management-E-1",
+    "management-E-5",
+    "E-004"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "This is the right first buyer on the evidence but the pipeline has no conversion rate. The pre-sale gate (F-041) produces it.",
+   "driver": "problem_demand",
+   "question": "lands",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-010",
+     "F-041",
+     "G-014",
+     "G-021"
+    ]
+   }
+  },
+  {
+   "id": "management-F-12",
+   "persona": "management",
+   "phase": 4,
+   "statement": "What the pitch has stopped saying, or never says. It does not name the IT provider as the rival (F-005), does not give hours per agent, does not state who carries liability for an agent's mistake (F-067, F-069), and does not say how agents run in client-owned accounts, which doc 02 itself treats as outside the firm's control (E-077, F-054, F-061). The doc 03 caution against hours-saved claims also means the firm cannot currently prove its own value in numbers (E-005). These are omissions, not contradictions.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "management-E-5",
+    "management-E-6",
+    "E-077"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Access, liability and insurance are the three gates before a first paid client (F-072); the pitch should state them as part of the offer.",
+   "driver": "capital_risk",
+   "question": "choose_or_leave",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-005",
+     "F-054",
+     "F-061",
+     "F-067",
+     "F-069",
+     "F-072"
+    ]
+   }
+  },
+  {
+   "id": "management-F-13",
+   "persona": "management",
+   "phase": 4,
+   "statement": "Founder-side risks that could hurt the effort: one person is builder, facilitator and seller, the senior team's roles change (AC's input is the only recorded team view, G-026), the retainer draft has not moved since Oct 26 and the pitch has no customer conversation behind it yet, and the founder's own money and time at risk are not stated. A precedent in this category (Zirtual) shows a firm changing its operating model faster than its cash could follow (F-017).",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "management-E-2",
+    "management-E-4",
+    "E-116"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Treat the pilot as the first customer conversation, and write down the founder-hours and cash-at-risk budget before it starts.",
+   "driver": "team_execution",
+   "question": "hurts",
+   "extra": {
+    "mirror": "silent",
+    "mirror_ids": [
+     "F-017",
+     "F-033",
+     "G-023",
+     "G-026"
+    ]
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "management-C-1",
+   "description": "The draft retainer prices (Sustain $2,500, Build $4,500, Transform $6,500; maintenance-only $500-1,000; build $500-1,500 per skill) are presented as market-based, while the financial seat models the a la carte and maintenance prices at or below cost at an assumed $100 builder hour.",
+   "evidence_ids": [
+    "E-073",
+    "E-001",
+    "management-E-4"
+   ],
+   "values": [
+    {
+     "source_tier": "T1",
+     "value": "$500-1,500 per skill; $500-1,000/mo for ~10 skills (placeholders)"
+    },
+    {
+     "source_tier": "T3",
+     "value": "setup band $2,000-8,000; per-agent maintenance $150-250 with $500 minimum (modeled, D)"
+    }
+   ],
+   "confidence_real": "Moderate",
+   "likely_cause": "definition",
+   "public_disclosure_relevant": false,
+   "raised_by": "management",
+   "resolution": null,
+   "resolved_by": "unresolved",
+   "ruling_id": null,
+   "tier": "1",
+   "tier_rationale": "Settles whether the draft prices can be used as the pilot's starting point; hours per skill from the firm (G-003) would resolve it."
+  }
+ ],
+ "gaps": [],
+ "handoffs": [],
+ "handoff_answers": [],
+ "view": "We already do this for ourselves and for named executives: about fifteen agents running across Notion, Slack, Gmail, Calendar and our CRM, built from how an executive's day really runs, and nobody else in the EA world sells building and running them. Most companies will not keep agents working as models, connectors and plans change, so we build them, run them, and put an EA in the loop where judgment matters, which makes us worth more than an hours-billed agency and turns each bootcamp into a pipeline of clients. Our first buyers are the executives and alumni who already trust us, at a flat monthly fee. Where that holds: the niche is genuinely empty among EA firms, our library is real, and recurring managed revenue is the precedent that makes service firms more valuable. Where it does not yet: nobody has paid us a management fee, we do not know how many hours an agent costs us a month or who builds when Amanda is facilitating, the phrase 'administrative builders and managers' is not how a buyer would say it (they hear AI consultant or IT contractor), the credit tiers need to become discovery, build and per-agent management, and the cannibalization answer waits on the flat-rate EA price. The biggest thing we could do to this is stretch one founder across a build, a bootcamp calendar and a changing EA business before the first number is logged. Mirror's note: the pitch holds on credentials, niche and direction; it is silent or contradicted on demand for management, hours per agent, margin, name and price shape, and nothing in it has been shown with customer evidence."
+}

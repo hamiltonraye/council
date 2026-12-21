@@ -1,0 +1,592 @@
+{
+ "persona_id": "key-partner",
+ "competence": "Moderate",
+ "competence_rationale": "Platform announcements and partner programs were retrievable through search summaries from vendor pages and trade press; no contract or partner agreement text was read, WebFetch was not used (blocked earlier in this round), and partner-tier thresholds and Microsoft licensing points rest on third-party or forum sources. Statements of Anthropic intent are inferred from public actions, not from inside knowledge.",
+ "retrieval_note": "20 of 25 web searches used, Dec 2025-Dec 2026 announcements; all evidence from search-result summaries, pages not opened. Did not redo analysts' platform research (E-013 to E-017, E-131 to E-148); cited it by ID.",
+ "evidence": [
+  {
+   "id": "key-partner-E-1",
+   "claim": "Anthropic launched the Claude Partner Network in March 2026 with an initial $100M commitment for 2026; membership is free and any organization bringing Claude to market may apply; launch partners named include Accenture, Deloitte, PwC, KPMG, Slalom, Tribe AI and Turing; secondary reports cite 40,000+ firms applied and 10,000+ certified consultants.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "anthropic.com/news/claude-partner-network; claude.com/partners; channelinsider.com/ai/anthropic-claude-partner-network-launch (via web-search summary; pages not opened, WebFetch not used)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-2",
+   "claim": "Claude Partner Network Services Track and Partner Hub (June 2026): new applicants enter at Registered; Select tier reported as 10 certified practitioners, 2 client deployments in production and 1 public customer endorsement; Preferred 100+ certified, 15+ joint customers, 3+ public stories; commentators note the bar is the same for a two-person practice and a global firm. Sources disagree on launch date (Jun 3 vs Jul 26, 2026) and on whether Registered carries a 10-practitioner commitment.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "anthropic.com/news/services-track-partner-hub; channelinsider.com claude-partner-network-services-track; kanerika.com tier requirements; likeone.ai services-track guide (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-3",
+   "claim": "Claude Managed Agents launched in public beta on Apr 8, 2026: Anthropic-hosted runtime for cloud agents, priced at standard token rates plus $0.08 per session-hour, available through the direct Claude API; multi-agent coordination in research preview.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "claude.com/blog/claude-managed-agents; helpnetsecurity.com 2026/04/09; thenewstack.io (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-4",
+   "claim": "Claude for Small Business launched May 13, 2026: a plugin inside Claude Cowork connecting QuickBooks, PayPal, HubSpot, Canva, Docusign, Google Workspace and Microsoft 365, with ready-made agentic workflows (15 per Anthropic, 30 per TechRadar) across finance, operations, sales, marketing, HR and customer service; user approves before anything is sent, posted or paid; no extra charge beyond Claude licenses (Axios). A Sept 2026 update reports 150+ organizations trained as Approved Claude SMB Trainers running 750+ free workshops, a free SMB tour with Tenex.co, and 14 integration partners hosting webinars.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "anthropic.com/news/claude-for-small-business; axios.com 2026/05/13; techcrunch.com 2026/05/13; claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs (via web-search summary; trainer figures from a non-English locale copy)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-5",
+   "claim": "Anthropic, Blackstone, Hellman & Friedman and Goldman Sachs announced (May 4, 2026) a roughly $1.5B AI services company to embed engineers and build custom Claude tools in mid-sized, largely investor-owned companies (early targets community banks, regional hospitals, mid-sized manufacturers); it joins the Claude Partner Network. OpenAI formed a rival PE joint venture.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "fortune.com 2026/05/04; axios.com 2026/05/04; anthropic.com/news/enterprise-ai-services-company (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-6",
+   "claim": "Secondary reports: Anthropic is funding a Claude Frontier Academy ($100M) to train 10,000 deployed engineers by end of 2027; early cohorts drawn from Accenture, Bain, Capgemini, Deloitte, McKinsey and similar; no route for independent small firms stated.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "smallbiztrends.com anthropic-commits-100-million-to-train-10000-ai-deployment-engineers (via web-search summary; primary announcement not found)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-7",
+   "claim": "Claude Cowork on Team/Enterprise: owners can switch Cowork on or off org-wide (on by default); OpenTelemetry export is available on Team and Enterprise for SIEM pipelines; org approval settings do not apply to scheduled tasks (a run uses saved always-allow preferences); no documented shared or org-owned scheduled tasks were found.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "support.claude.com/en/articles/13455879; claude.com/docs/cowork/team-enterprise-legacy; claude.com/resources/articles/cowork-for-enterprise (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-8",
+   "claim": "Claude plugin directory: open to all Cowork and Claude Code users; submissions must be public repositories (closed-source not accepted), get automated review, and since a Sept 2026 portal can be submitted by developers on paid plans. Private plugin marketplaces (Git repos) distribute to a subset of users and are not reviewed by Anthropic.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "claude.com/docs/plugins/submit; claude.com/changelog/claude-directory-submission-portal; claude.com/docs/plugins/overview (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-9",
+   "claim": "Claude Marketplace (limited preview, launched about March 2026): enterprise customers apply part of an existing Anthropic commitment to buy partner software; Anthropic invoices; launch partners Snowflake, GitLab, Harvey, Rogo, Replit, Lovable; Anthropic said it does not currently plan to take a commission.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "claude.com/platform/claude-marketplace; venturebeat.com; digitalcommerce360.com 2026/03/16 (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-10",
+   "claim": "Microsoft partner materials (Sept 2026) list Copilot and Cowork services openings including agent development, governance, FinOps for AI, change management and 'ongoing managed services'; a Copilot Cowork plugin guide covers packaging skills and connectors as Microsoft 365 apps. The Microsoft 365 Copilot specialization requires an active Solutions Partner designation and 1,000 MAU growth of M365 Copilot in the trailing 12 months. A Copilot Agents voucher program (from July 1, 2026) gives nominated customers services credit redeemable only with eligible program partners.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "partner.microsoft.com/blog/article/ai-at-work-marketing-moment-sept-2026; partner.microsoft.com/partnership/specialization/microsoft-copilot; partner.microsoft.com/blog/article/whats-new-for-partners-2026-issue-3 (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-11",
+   "claim": "Microsoft licensing: Agent 365 is licensed per user, tied to the user benefiting from or responsible for the agent's actions, covering agents using delegated access; a Microsoft Q&A answer says B2B guest accounts cannot be assigned a Copilot license; a Microsoft Learn module lists external consultants as people an organization may assign its own licenses to. Copilot Cowork needs an M365 Copilot Business or M365 Copilot license plus usage-based billing.",
+   "source_tier": "T2",
+   "reliability": "C",
+   "locator": "microsoft.com/licensing/faqs/122; learn.microsoft.com/en-us/answers/questions/5847621; learn.microsoft.com/training get-started-no-code-copilot-agents-sharepoint; pax8.com/blog/microsoft-copilot-cowork (via web-search summary; guest-license point is a forum answer)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-12",
+   "claim": "Pax8 lists Microsoft Agent 365 on its marketplace from May 1, 2026 as a governance layer MSPs use to observe and secure client agents (agent registry, usage analytics); Pax8 also says it holds Anthropic authorization to provide Claude to MSP customers through Amazon Bedrock (Apr 2026).",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "pax8.com/blog/microsoft-agent-365; pax8.com/blog/claude-smbs-amazon-bedrock (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-13",
+   "claim": "Google Workspace Studio (announced Dec 3, 2025; rolled out to all Rapid and Scheduled Release domains by Mar 19, 2026): no-code agents built by describing a task in plain language, shareable like Workspace files, with third-party connectors (Asana, Jira, Salesforce, Mailchimp) and Apps Script extension.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "workspaceupdates.googleblog.com/2025/12/workspace-studio.html; workspace.google.com/blog introducing-google-workspace-studio; 9to5google.com 2025/12/03 (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-14",
+   "claim": "Notion runs a Solutions Partner program with a Consulting Partner track whose services explicitly include implementation, training and 'ongoing managed support'; requirements are three badges, Administrator and Service Specialist certifications and client experience; Notion offers customers a free 30-minute session with a certified expert on Custom Agents and lists a 'Partner-Powered Custom Agents' template collection.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "notion.com/help/become-a-notion-partner; notion.com/consulting-partner-program; notion.com/md/booktimewithcustomagentexpert; notion.com/templates/collections/partner-powered-custom-agents (via web-search summary; undated)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "key-partner-E-15",
+   "claim": "Zapier kept and formalized its services channel after shipping self-serve automation and AI: Zapier Experts became the Solution Partner Program (Jan 27, 2025) with a directory, referrals and co-marketing for agencies and consultants.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "zapier.com/blog/solution-partner-program (via web-search summary)",
+   "retrieved": "2026-12-21T04:30Z",
+   "recorded_by": "key-partner",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "key-partner-F-1",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Speaking as Anthropic's partnerships lead: the small-business line is going self-serve on the exact workflows Hamilton Raye's Tier 1 library targets. Claude for Small Business (May 2026) ships ready-made workflows inside Cowork across finance, operations and sales with Google Workspace, M365, QuickBooks and HubSpot connected, at no charge beyond the Claude seat, and is distributed through free workshops run by 150+ approved trainers. Combined with Cowork scheduled tasks on every paid plan (F-004), a generic briefing, inbox-triage or recurring-report agent is something Anthropic now gives away.",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "key-partner-E-4",
+    "E-015",
+    "F-004"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Anything Hamilton Raye sells as 'we build you an agent' for generic admin work competes with a free first-party plugin and free workshops; the build fee has to be justified by executive-specific design, not by the agent existing.",
+   "driver": "solution_differentiation",
+   "question": "lands",
+   "extra": {
+    "line_of_business": "Anthropic: Claude for Small Business / Cowork (SMB)",
+    "stance": "competitor",
+    "mechanism": "first-party bundling of generic workflows",
+    "timing": "already shipped (May 2026)"
+   }
+  },
+  {
+   "id": "key-partner-F-2",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Anthropic's own services push goes up-market, not down: the Claude Partner Network launched with Accenture, Deloitte, PwC and KPMG; the $1.5B Blackstone/Goldman/H&F services company embeds engineers in mid-sized, PE-owned firms such as community banks and regional hospitals; the deployed-engineer academy draws from large consultancies. Nothing found shows Anthropic staffing implementation or ongoing management for 10-500 person companies' executive offices; for small firms it relies on free training and partners.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "key-partner-E-1",
+    "key-partner-E-5",
+    "key-partner-E-6",
+    "key-partner-E-4"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The human-run layer for small companies' executive admin is a gap Anthropic is leaving to partners, which is the opening for this idea; the overlap risk is at the top of the 10-500 band if the PE venture reaches PE-owned mid-market firms.",
+   "driver": "market_timing",
+   "question": "lands",
+   "extra": {
+    "line_of_business": "Anthropic: partner and services channel",
+    "stance": "partner",
+    "timing": "12-24 months; the JV could reach the upper end of the buyer band"
+   }
+  },
+  {
+   "id": "key-partner-F-3",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "There is a program Hamilton Raye can join now at no cost: the Claude Partner Network accepts any organization bringing Claude to market, entering at Registered. The next tier (Select) is reported at 10 certified practitioners, 2 production client deployments and 1 public customer endorsement, with no size discount. A 2-3 person firm can meet the deployment and endorsement items with a successful pilot but not the 10-practitioner item within 12 months unless its EAs certify. The founder has not been recorded as applying.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "key-partner-E-1",
+    "key-partner-E-2"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Apply at Registered now (free, listing and training); treat the pilot's 2 production deployments and 1 endorsement as the Select evidence; certifying the EA team is the only route to Select and doubles as staff training. Tier thresholds rest on third-party summaries and must be checked on claude.com/partners.",
+   "driver": "team_execution",
+   "question": "choose_or_leave",
+   "extra": {
+    "line_of_business": "Anthropic: Claude Partner Network Services Track",
+    "stance": "partner",
+    "program": "Claude Partner Network (Registered, Select)"
+   }
+  },
+  {
+   "id": "key-partner-F-4",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Answer to H-032: no Anthropic clause, program or product feature was found that lets a third party run or monitor agents inside a customer's Claude organization as a delegated or service account; scheduled tasks belong to an individual account and act as that user (E-131), and the published rule found is that third parties may not route Free/Pro/Max credentials for their users (E-144). Microsoft ties agent licensing to the user responsible for the agent, guest accounts cannot hold Copilot licenses (forum answer), and an organization may assign its own licenses to external consultants; GDAP covers admin roles, not running a user's agents (E-139). The pattern both platforms appear to permit is the client buying a seat in its own org for the Hamilton Raye agent manager (as the client's contractor), or the agent being owned by a client user with the firm advising.",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "evidence_ids": [
+    "key-partner-E-11",
+    "E-131",
+    "E-144",
+    "E-139",
+    "E-145"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "Every managed client carries a client-paid seat for the agent manager (about $20-30 a month on Claude Team or $21-30 plus usage on Copilot) and the firm's people log in as the client's contractors; the engagement contract should say so. Confirm with the Anthropic account team before the first paid client.",
+   "driver": "economics",
+   "question": "choose_or_leave",
+   "extra": {
+    "line_of_business": "Anthropic Commercial Terms; Microsoft 365 licensing",
+    "stance": "replaceable vendor",
+    "program": "no delegated-partner access model found"
+   }
+  },
+  {
+   "id": "key-partner-F-5",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Speaking as Microsoft's partner lead: Microsoft openly invites partners to sell 'ongoing managed services' around Copilot Cowork and agents and funds customer services through Copilot Agents vouchers, but its Copilot specialization requires a Solutions Partner designation and 1,000 monthly active user growth, and vouchers go only to eligible listed partners. Those gates fit IT MSPs (who now get Agent 365 and agent registries through Pax8), not a two-person EA firm.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "key-partner-E-10",
+    "key-partner-E-11",
+    "key-partner-E-12",
+    "F-005",
+    "F-058"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "For Microsoft 365 clients Hamilton Raye's route is to sit beside the client's MSP (the MSP holds the tenant, licenses and governance; the firm designs and reviews executive workflows), per F-044, rather than to join Microsoft's program directly.",
+   "driver": "market_timing",
+   "question": "choose_or_leave",
+   "extra": {
+    "line_of_business": "Microsoft: Copilot / Cowork partner ecosystem",
+    "stance": "partner",
+    "mechanism": "partner via MSP, not direct"
+   }
+  },
+  {
+   "id": "key-partner-F-6",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Distribution through Anthropic's own storefronts is closed to a proprietary library: the public plugin directory accepts only public, open-source repositories, private marketplaces are admin-managed inside each client org, and Claude Marketplace is an enterprise-commitment storefront with six large launch partners. The firm's skill library can ship only as a private marketplace installed in each client org or as services.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "key-partner-E-8",
+    "key-partner-E-9",
+    "E-134"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "The library is not a product Anthropic will distribute for the firm; its value is captured through the service relationship, and anything published to the public directory becomes free for everyone, including rivals.",
+   "driver": "solution_differentiation",
+   "question": "hurts",
+   "extra": {
+    "line_of_business": "Anthropic: plugin directory and Claude Marketplace",
+    "stance": "replaceable vendor",
+    "mechanism": "storefront rules"
+   }
+  },
+  {
+   "id": "key-partner-F-7",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Notion and Google sit on opposite sides. Notion runs a Consulting Partner track whose services explicitly include 'ongoing managed support', offers customers a free session with a certified expert on Custom Agents, and showcases partner-built agents: it wants exactly this kind of partner. Google Workspace Studio (GA through March 2026) lets any user build and share agents in plain language, absorbing simple build for Google clients and offering no comparable services listing in what was found.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "key-partner-E-14",
+    "key-partner-E-13",
+    "E-017",
+    "E-140"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Notion certification is the cheapest credible partner badge for a Notion-native firm and a referral source; Google clients will expect simple agents to be free.",
+   "driver": "market_timing",
+   "question": "lands",
+   "extra": {
+    "line_of_business": "Notion Solutions Partners; Google Workspace",
+    "stance": "partner",
+    "note": "Notion partner; Google competitor on build"
+   }
+  },
+  {
+   "id": "key-partner-F-8",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "What the platforms will absorb next, within 12-24 months (inference from trajectory, not from announced roadmaps): the monitoring and keep-alive layer that F-055 says is missing today. The pieces are already arriving: OpenTelemetry export on Claude Team and Enterprise, Notion per-run logs and credit alerts, Microsoft's Agent 365 registry, Anthropic's hosted Managed Agents runtime. Shared or org-owned scheduled tasks and native failure alerts are the obvious next step; no announcement of them was found.",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "key-partner-E-7",
+    "key-partner-E-3",
+    "E-140",
+    "key-partner-E-12",
+    "F-055"
+   ],
+   "status": "open",
+   "contested_by": [],
+   "so_what": "A price built on 'we keep your agents running' erodes inside the horizon; the watchdog the firm builds for the pilot is temporary scaffolding, not the moat. Price the managed tier on judgment, review and outcomes instead.",
+   "driver": "solution_differentiation",
+   "question": "hurts",
+   "extra": {
+    "line_of_business": "All platforms: agent operations",
+    "stance": "competitor",
+    "timing": "12-24 months, inferred",
+    "mechanism": "native observability and org-owned agents"
+   }
+  },
+  {
+   "id": "key-partner-F-9",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Net platform position: the platforms make the build of generic agents and basic keep-alive close to free, but every one of them is spending to recruit human services partners because small-firm adoption lags (73% of small businesses say they need help to implement AI, F-019): Anthropic's free partner network and trainers, Microsoft's managed-services pitch and vouchers, Notion's managed-support partners, Zapier's Solution Partner directory. Platforms create demand for a human-run adoption and accountability layer while absorbing the plumbing. The founder's belief that platforms will not make the managed layer unnecessary holds for the judgment layer and fails for the plumbing layer.",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "key-partner-E-1",
+    "key-partner-E-4",
+    "key-partner-E-10",
+    "key-partner-E-14",
+    "key-partner-E-15",
+    "F-019",
+    "F-004"
+   ],
+   "status": "headline",
+   "contested_by": [],
+   "so_what": "Position and price the offer as executive-office judgment plus accountability (an EA who designs, reviews and answers for the agents), not as agent hosting or maintenance; that is the part each platform is paying partners to supply.",
+   "driver": "solution_differentiation",
+   "question": "choose_or_leave",
+   "extra": {
+    "line_of_business": "All platforms",
+    "stance": "partner",
+    "note": "partner for services, competitor for software"
+   }
+  },
+  {
+   "id": "key-partner-F-10",
+   "persona": "key-partner",
+   "phase": 4,
+   "statement": "Fallback if a platform cuts access or changes terms on 30 days' notice: because agents run on client-owned accounts (F-062), no platform can switch off Hamilton Raye as a vendor; the real exposure is feature churn on preview surfaces (scheduled tasks, connectors; F-056) and usage-policy changes for finance-type agents (F-063). The mitigation is portability: keep agent logic in plain skills and SOPs the firm owns, run on at most two platforms (Claude and Notion; F-060), and keep the human EA able to do the task manually.",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "evidence_ids": [
+    "F-062",
+    "F-056",
+    "F-063",
+    "F-060"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The platform-risk red flag (margin one fee away from zero) does not apply: the client pays the platform, the firm sells labor and judgment. Concentration risk is product churn, handled by portable skills.",
+   "driver": "capital_risk",
+   "question": "hurts",
+   "extra": {
+    "line_of_business": "Anthropic, Notion",
+    "stance": "replaceable vendor",
+    "mechanism": "term or feature change"
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "key-partner-C-1",
+   "description": "Claude Partner Network Services Track: launch date and Registered-tier requirements differ across third-party summaries.",
+   "evidence_ids": [
+    "key-partner-E-2"
+   ],
+   "values": [
+    {
+     "source_tier": "T3",
+     "value": "Launched Jun 3, 2026; Registered has no certification or deployment minimums"
+    },
+    {
+     "source_tier": "T3",
+     "value": "Launched Jul 26, 2026; Registered carries a commitment to 10 certified practitioners"
+    }
+   ],
+   "confidence_real": "Moderate",
+   "likely_cause": "definition",
+   "public_disclosure_relevant": false,
+   "raised_by": "key-partner",
+   "resolution": null,
+   "resolved_by": null,
+   "ruling_id": null
+  }
+ ],
+ "gaps": [
+  {
+   "id": "key-partner-G-1",
+   "expected": "An Anthropic term, admin feature or partner provision letting a services firm hold delegated or service-account access to run and monitor agents in a customer's Claude org",
+   "why_expected": "MSP-style management needs it; Microsoft has GDAP for admin roles",
+   "searched": [
+    "Anthropic enterprise delegated service account partner manage customer organization",
+    "Anthropic commercial terms contractors acting on behalf of customer seats"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Ask the Claude account team or the Partner Network after applying: can a client add a Hamilton Raye staffer as a contractor seat that owns scheduled tasks, and what does the client admin see?",
+   "persona": "key-partner"
+  },
+  {
+   "id": "key-partner-G-2",
+   "expected": "Primary text of the Claude Partner Network tier requirements and Registered-tier benefits",
+   "why_expected": "Needed to say what joining costs and gives",
+   "searched": [
+    "Claude Partner Network Services Track requirements Registered Select"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Apply at claude.com/partners (free) and record the Partner Hub requirements screen",
+   "persona": "key-partner"
+  },
+  {
+   "id": "key-partner-G-3",
+   "expected": "Anthropic, Microsoft or Notion announcement dated Oct-Dec 2026 of org-owned or shared scheduled agents, or native failure alerts, for small-business plans",
+   "why_expected": "Would date when the keep-alive layer is absorbed",
+   "searched": [
+    "Anthropic December 2026 announcement Claude agents enterprise",
+    "Cowork teams shared scheduled tasks admin monitoring November December 2026"
+   ],
+   "status": "not_found",
+   "raised_to_principal": false,
+   "principal_could_supply": null,
+   "persona": "key-partner"
+  },
+  {
+   "id": "key-partner-G-4",
+   "expected": "Official Microsoft licensing text on external consultants holding a customer's Copilot or Agent 365 license to operate agents",
+   "why_expected": "Many target clients run Microsoft 365",
+   "searched": [
+    "Microsoft 365 Copilot agent on behalf of partner guest user license terms"
+   ],
+   "status": "not_found",
+   "raised_to_principal": true,
+   "principal_could_supply": "Which suite each pilot candidate runs; for an M365 candidate, ask its MSP how it licenses contractors",
+   "persona": "key-partner"
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "key-partner-H-1",
+   "phase": 4,
+   "from": "key-partner",
+   "to": "financial",
+   "item": "Add a client-paid platform seat per agent manager per client (about $20-30/mo Claude Team; Copilot $21-30/mo plus usage) to the client's total cost, and do not price the managed tier on keep-alive/monitoring, which platforms are likely to absorb within 12-24 months",
+   "why": "key-partner-F-4, key-partner-F-8",
+   "status": "open"
+  },
+  {
+   "id": "key-partner-H-2",
+   "phase": 4,
+   "from": "key-partner",
+   "to": "options-tradeoffs",
+   "item": "Add to the pilot: apply to Claude Partner Network at Registered and the Notion consulting track (both free); make the pilot's 2 production deployments and 1 public client endorsement count toward Claude Select",
+   "why": "key-partner-F-3, key-partner-F-7",
+   "status": "open"
+  },
+  {
+   "id": "key-partner-H-3",
+   "phase": 4,
+   "from": "key-partner",
+   "to": "adversary",
+   "item": "Strongest platform case against the idea: Claude for Small Business ships generic admin workflows free with free trainer-led workshops, Workspace Studio and Copilot Cowork do the same for Google and Microsoft shops, and observability is arriving natively",
+   "why": "key-partner-F-1, key-partner-F-8",
+   "status": "open"
+  }
+ ],
+ "handoff_answers": [
+  {
+   "handoff_id": "H-004",
+   "status": "answered",
+   "answer": "key-partner-F-1, F-7, F-8, F-9: Claude for Small Business plus Cowork scheduled tasks, Copilot Cowork and Workspace Studio already make generic self-serve agents free; monitoring is the next layer likely absorbed in 12-24 months (inferred)."
+  },
+  {
+   "handoff_id": "H-032",
+   "status": "answered",
+   "answer": "key-partner-F-4, F-3, F-5: no delegated-partner access found at Anthropic or for Copilot agents; pattern is a client-paid contractor seat; Claude Partner Network (free Registered entry) and Notion consulting track exist; Microsoft's direct programs fit MSPs, not this firm."
+  }
+ ],
+ "partner_table": [
+  {
+   "line": "Anthropic Claude for Small Business / Cowork",
+   "value_of_subject": "Adoption and retention of Claude seats in small firms; a services partner that keeps agents in use",
+   "strategic_fit": "High for adoption; overlaps on generic workflows",
+   "threat": "Competitor on build: free first-party workflows and free workshops"
+  },
+  {
+   "line": "Anthropic Claude Partner Network",
+   "value_of_subject": "One more Registered partner; would count only at Select (10 certified, 2 deployments, 1 endorsement)",
+   "strategic_fit": "Moderate: program exists and is free to join",
+   "threat": "Low; Anthropic's own services go to enterprise and PE mid-market"
+  },
+  {
+   "line": "Anthropic plugin directory / Claude Marketplace",
+   "value_of_subject": "None unless the library is open-sourced",
+   "strategic_fit": "Low",
+   "threat": "Open-source rule means anything published is free to rivals"
+  },
+  {
+   "line": "Microsoft Copilot / Cowork / Agent 365",
+   "value_of_subject": "Small: below specialization thresholds; useful only beside a client's MSP",
+   "strategic_fit": "Low direct, moderate via MSP",
+   "threat": "MSPs tooled by Pax8 and Agent 365 own the M365 managed-agent wallet"
+  },
+  {
+   "line": "Google Workspace Studio",
+   "value_of_subject": "Little; no services listing found",
+   "strategic_fit": "Low",
+   "threat": "Plain-language agent building absorbs simple builds"
+  },
+  {
+   "line": "Notion Custom Agents / Solutions Partners",
+   "value_of_subject": "A certified consulting partner doing managed support is what the program asks for",
+   "strategic_fit": "High",
+   "threat": "Low; credits billed to client"
+  }
+ ],
+ "view": "Speaking first for Anthropic's partnerships team: I want this firm, but not for the reason its pitch gives. We already give away the generic agent: Claude for Small Business puts ready-made finance, operations and sales workflows into Cowork at no extra charge, scheduled tasks run on every paid plan, and 150-plus approved trainers teach small businesses to use them for free. What we do not have, and are not building for 10-500 person companies, is someone who sits in the executive office, decides which agents are worth running, reviews what they produce and answers for it when one misfires; our own services money goes to Accenture-scale partners and a PE-backed venture aimed at mid-market. So the firm can join the Claude Partner Network today for free, earn Select with two production clients and a public endorsement if it certifies its EAs, and should expect us to absorb monitoring and keep-alive within 12 to 24 months; a price built on 'we keep it running' will not last. We have no delegated-access model for a partner inside a client's org, so the client buys a seat for the agent manager. Microsoft says much the same but routes the work through MSPs that clear its Copilot thresholds; Google gives building away; Notion actively wants a certified partner doing managed support. The biggest thing any of us could do to this idea is ship the free, good-enough version of each Tier 1 agent, which we largely have; the thing that would make us back it is proof, from two clients, that a human-led layer keeps executives using agents after the workshop glow fades."
+}
