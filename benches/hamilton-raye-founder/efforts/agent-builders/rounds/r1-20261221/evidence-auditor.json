@@ -1,0 +1,1346 @@
+{
+ "persona_id": "evidence-auditor",
+ "competence": "Moderate",
+ "competence_rationale": "All four supplied documents were in the effort folder and were read against the records. No web locator could be opened as a page: 28 verifications were second retrievals through search summaries and one fetch was refused, so about 0% of the 199 web records were page-verified and about 14% were re-retrieved. Checked: all 66 headlines, all 31 findings by the four Low-competence seats, 14 other supporting findings.",
+ "evidence": [
+  {
+   "id": "evidence-auditor-E-1",
+   "claim": "Verification of E-003: the O365HQ page lists Managed AI Agent Operations and Optimization at $950 per month, 30-day term, fixed price, no lock-in, operating existing Copilot Studio or Foundry agents only (new builds are a separate engagement), monthly operations report and change log, first response within one business hour; provider IT Partner LLC. The same site lists a fractional Chief AI Officer retainer at $1,950 per month. Holds as recorded. It is one small Microsoft partner's list price, not a market rate.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://o365hq.com/services/managed-ai-agent-operations ; https://o365hq.com/services/fractional-chief-ai-officer-vcaio-retainer (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-2",
+   "claim": "Correction to E-005: INSIDEA's managed operations 'Maintain' tier from $2,000 a month is confirmed (quality monitoring, drift detection, cost tracking, minor prompt tuning, eval updates, Slack on-call; ongoing 12+ months; Core and Strategic tiers scoped at proposal). The build price is misread in E-005 and F-001: the agents page lists light agents at $14,500, standard agents at $24,500 and enterprise agents at $48,000+, so builds start from $14,500, not 'from $24,500 per agent'. INSIDEA's pricing page separately says AI engagements start from a $2,000 discovery sprint.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://insidea.com/ai/managed-operations ; https://insidea.com/ai/agents ; https://insidea.com/ai/pricing (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": "E-005"
+  },
+  {
+   "id": "evidence-auditor-E-3",
+   "claim": "Correction to E-006: two further searches found no public source for Alpenglow AI at $1,200 setup per system and $250 a month per system. The only Alpenglow-specific public figure found is a $175 per hour average on a DesignRush profile; a $250 figure in the results belongs to a different firm (OVAMIND, $250 per hour). E-006's locator (the aiagentsdirectory listing) was not shown to carry the figures, and the financial seat's E-090 reached the same result. The $1,200 and $250 figures therefore rest only on doc 01 (E-001, E-074; T1, reliability C) and conflict C-002 stays open.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.designrush.com/agency/profile/alpenglow-ai ; https://aiagentsdirectory.com/agency/alpenglow-ai (figures not found); search 2026-12-21",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": "E-006"
+  },
+  {
+   "id": "evidence-auditor-E-4",
+   "claim": "Verification of E-007: a Gumroad listing for MondayAgents shows $2,499 a month, billed monthly, unlimited automations, simple workflows in 5-7 days, pause or cancel anytime. No independent review, company record or client evidence was found, and it is unrelated to monday.com. The price holds as a listing; it is not evidence that anyone buys at that price.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://mondayagents.gumroad.com/l/aiagents (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-5",
+   "claim": "Verification of E-012 and E-038 (answers H-010): Kaseya's press release of 2026-04-14 on its 2026 State of the MSP Report (survey of more than 1,000 MSPs worldwide) says 48% of MSPs rank AI and automation as the top client need for 2026, ahead of security and backup, and 13% currently generate meaningful revenue from those services. 'Meaningful' is not defined in the release; the full PDF was not read. The ITPro article (E-039) is coverage of the same release, so E-038 and E-039 are one origin, not two independent sources. Kaseya is a vendor that sells to MSPs.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.kaseya.com/press-release/ai-emerges-as-the-key-to-scaling-msp-operations-as-growth-gets-harder/ ; https://www.kaseya.com/wp-content/uploads/dlm_uploads/2026/04/Kaseya_2026-State-of-the-MSP_report_2026.pdf (not read) (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-6",
+   "claim": "Verification of the Pax8 dates (E-010, E-040, E-207, E-211): the term 'Managed Intelligence Provider' comes from Pax8's June 2025 report; the MIP Program and Managed Intelligence Services were launched by press release dated 2026-06-08 at Beyond 2026, with wider availability planned for July 2026 (whether that happened was not confirmed). 8os and 8bot were announced on 2026-10-19 at Beyond EMEA in Copenhagen with limited early access, general availability 'early next year' (the 8bot product page says January 2027) and pricing to be announced; one report says the beta terms limit early access to evaluation and exclude production use. F-005 (June 2026) and F-011 (June 2025) are both right because they refer to the program and the report respectively.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.pax8.com/en-us/news-post/pax8-launches-managed-intelligence-solutions-to-help-partners-monetize-ai-and-deliver-real-outcomes-for-their-clients/ ; https://www.channelinsider.com/channel-business/channel-analysis/pax8-marketplace-mip-program-ai-services/ ; https://pax8.com/en-us/news-post/pax8-launches-8os-the-first-agentic-workforce-operating-system-for-partners-and-their-small-business-customers/ ; https://itdaily.com/news/software/pax8-8os-8bot-ai-agents-sme/ (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-7",
+   "claim": "Verification of E-021, E-049 and E-126: Athena's own pricing page lists a full-time dedicated EA at $3,000 a month on a 12-month commitment billed monthly, or $3,600 a month starting with a 90-day commitment and then month to month. Third-party sites repeat both figures.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.athena.com/pricing ; https://wingassistant.com/wing-vs-athena/ (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-8",
+   "claim": "Verification of E-020: Boldly's 40-hour plan is listed at about $2,600 a month by most sources (60/80/100 hours at $3,900/$5,200/$6,500; 40-hour minimum), with $2,520 on two third-party sites. A December 2026 price was not confirmed.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://pricingsaas.com/companies/boldly ; https://www.lindy.ai/blog/virtual-assistant-for-executives ; https://boldly.com/blog/how-much-does-an-executive-assistant-cost/ (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-9",
+   "claim": "Correction to E-024: Magic's $99 a week 'Magic Agent' plan (AI agent with hand-off to human assistants, no deposit, no long-term contract) is confirmed. A second Magic page (Magic Claw) lists a 'Managed Agents' tier at $99 a week with the first month free, described as custom AI agents built by human technicians, with a dedicated team that monitors the agent after setup. E-024 and F-002 describe Magic's agent as generic, not custom. On this page a VA firm with a claimed 10,000+ small-business customers already sells building and monitoring custom agents as a named product at about $429 a month. Read from a search summary of the vendor's page only; what 'custom' covers was not verified.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://getmagic.com/ai-agent-lp/ ; https://getmagic.com/claw/ ; https://getmagic.com/blog/magic-vs-wing/ (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": "E-024"
+  },
+  {
+   "id": "evidence-auditor-E-10",
+   "claim": "Verification of E-188 and E-210: Anthropic's blog post of 2026-09-15 says more than 150 organizations trained as Approved Claude SMB Trainers will run over 750 workshops in their own communities, and 14 integration partners host free webinars; the spring tour with Tenex ran free half-day workshops for more than 1,000 owners and operators. Fast Company reported one month of Claude Max for tour attendees; the same perk for trainer-run workshops appears only on third-party event pages. Totals may have changed since September.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs ; https://www.fastcompany.com/91540953/anthropic-launches-claude-for-small-business ; https://www.anthropic.com/news/claude-for-small-business (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-11",
+   "claim": "Verification of E-186 and E-209, bearing on C-006: Anthropic's own announcement of the Services Track and Partner Hub is dated 2026-06-03 (the 2026-07-26 date comes from one third-party guide). Select tier is reported by Qz and Kanerika as 10 certified practitioners, 2 client deployments in production and 1 public customer endorsement. Whether Registered carries any practitioner commitment still differs between third-party sources; Anthropic says the detailed tier requirements are at claude.com/partners, which was not read.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.anthropic.com/news/services-track-partner-hub ; https://qz.com/anthropic-claude-partner-network-services-track-hub-enterprise-060326 ; https://kanerika.com/blogs/claude-partner-network-tier-requirements-partner-benefits-and-buyer-guidance/ (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-12",
+   "claim": "Correction to E-146: the effective date of Anthropic's 2026 Usage Policy update, 2026-11-12, is confirmed (announcement reported as 2026-10-08). Anthropic's announcement says the High-risk Use Case Requirements have not changed in the updated version; the section was rewritten to answer more directly whether a use case has them, and the requirements apply when a model's outputs are consumer-facing, not to business-to-business interactions. The update also added rules on autonomous physical actions and on abusive behavior toward models. F-063's wording that the update 'tightened' the high-risk requirements is not supported by the primary announcement; the list of new high-risk categories comes from secondary sites only. Policy text still not read.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.anthropic.com/news/2026-usage-policy-update ; https://aiweekly.co/alerts/anthropic-usage-policy-adds-claude-cruelty-ban-effective-nov-12 (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": "E-146"
+  },
+  {
+   "id": "evidence-auditor-E-13",
+   "claim": "Correction to E-152: Colorado's SB 24-205 never took effect. SB 26-189, signed 2026-05-14, repeals and replaces it with a narrower law that applies to automated decision-making technology used to make consequential decisions, effective 2027-01-01, with a 60-day notice-and-cure provision that sunsets after three years. The Colorado Attorney General agreed to stay enforcement of SB 24-205 or any replacement until the court rules on xAI's motion for a preliminary injunction; the state of that litigation in December 2026 was not confirmed. Several law-firm alerts agree on the repeal, the signing date and the effective date.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.nortonrosefulbright.com/en/insights/publications/2026/05/colorado-enacts-revised-ai-law ; https://www.dwt.com/blogs/privacy--security-law-blog/2026/05/colorado-ai-act-repeal-new-transparency-law ; https://www.afslaw.com/perspectives/alerts/colorado-replaces-its-landmark-ai-act-new-framework-what-developers-and (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": "E-152"
+  },
+  {
+   "id": "evidence-auditor-E-14",
+   "claim": "Verification of E-151: the California Privacy Protection Agency's announcement of 2025-09-23 says the regulations take effect 2026-01-01 and that businesses using ADMT to make significant decisions must comply with the ADMT requirements beginning 2027-01-01 (or on first use after that date). Risk-assessment duties began 2026-01-01 with first submissions due 2028-04-01. Holds as recorded.",
+   "source_tier": "T2",
+   "reliability": "B",
+   "locator": "https://www.cppa.ca.gov/announcements/2025/20250923.html ; https://www.dlapiper.com/en/insights/publications/2025/09/ccpa-2025-updated-regulations (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-15",
+   "claim": "Verification of E-085: BLS reports private-industry employer costs of $46.89 per hour worked in June 2026, wages and salaries $32.82, 70.0% of costs; released 2026-09-09. The September 2026 release should now exist and was not checked; from the December 2026 data BLS removes workers' compensation costs from the series.",
+   "source_tier": "T2",
+   "reliability": "A",
+   "locator": "https://www.bls.gov/opub/ted/2026/compensation-costs-for-private-industry-workers-averaged-46-89-per-hour-worked-in-june-2026.htm ; https://www.bls.gov/news.release/ecec.nr0.htm (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-16",
+   "claim": "Partial correction to E-086: a Gusto-hosted Hamilton Raye posting for a remote part-time Dedicated Executive Assistant lists $28-32 per hour, with medical, dental and vision at 30+ hours a week, 401(k) and accrued PTO. The $35-40 per hour full-time figure in E-086 was not found in two searches (the full-time posting exists; another firm posting says only 'competitive hourly rate'). jobs.gusto.com could not be opened from this session. The upper end of the wage input to E-102 is therefore unverified until the principal supplies pay rates (G-018, G-053).",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://jobs.gusto.com/postings/hamilton-raye-dedicated-executive-assistant-52558ce1-4117-4061-a490-aa96032ebf68 ; https://jobs.gusto.com/postings/hamilton-raye-dedicated-executive-assistant-cb2afec7-662f-4fdc-b92a-dbcb8a98db6b (host not reachable; search summary only)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": "E-086"
+  },
+  {
+   "id": "evidence-auditor-E-17",
+   "claim": "Verification of E-212: Microsoft's blog of 2026-06-16 announces general availability of Copilot Cowork worldwide, with billing in Copilot Credits from that day (pay-as-you-go $0.01 per credit; prepaid option; preview tenants not billed until 2026-07-01) and admin spending limits by tenant, group and user. Holds as recorded.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available ; https://www.microsoft.com/licensing/guidance/Copilot-Credits (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-18",
+   "claim": "Verification of E-043 and E-044: ConnectWise Service Leadership's Q2 2024 release gives average managed-services gross margin of 46.2% (confirmed) and a worldwide average MSP adjusted EBITDA of 14.1%, the highest in eight quarters; best-in-class providers are reported at 19-20%+ adjusted EBITDA. The 8.4% median in F-013 is Q1 2023 data per E-044 and was not found again; F-013 quotes it without its date beside a 2024 margin figure.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://connectwise.com/company/press/releases/2024-08-06-service-leadership-q2-data-report ; https://connectwise.com/company/press/releases/service-leadership-announces-findings-of-its-19th-annual-it-solution-provider-industry-profitability-report (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-19",
+   "claim": "Verification of E-057 (answers H-010): First Page Sage's page (dated September 2026) lists, for agencies with 1 to 10 employees, 88.4% average monthly client retention, 22.8% of clients retained after 12 months and an 8.6-month average client lifetime; across all agency types the average client stays 12.3 months. The 88.4% is a monthly rate and E-072 uses it as one. The sample size of 418 agencies was not confirmed in this retrieval. The population is marketing agencies, not admin or agent retainers.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/ (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-20",
+   "claim": "Verification of E-058 (answers H-010): the Focus Digital churn page exists in at least two versions in search results: retainer agencies at 2.47% monthly, 25.9% annual, 40.4 months (said to be revised October 2026), and 1.6% monthly, 18% annual, 56 months. A third party cites 2.1% monthly and 25% annual for the same publisher. The source is unstable and its method was not seen; E-058 should stay reliability C and should not carry half of a base-rate range on its own.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://focus-digital.co/average-marketing-agency-churn/ ; https://agiled.app/statistics/client-retention-statistics (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-21",
+   "claim": "Verification of E-053 (answers H-010): the $80K a month AI agency with under 30% kept as profit, three full-time developers and constant client hand-holding is confirmed only in secondary write-ups (a blog post and two digests of one YouTube video, attributed in one URL to Arseny Shatokhin); one summary adds 15 active clients. All trace to one self-report by a creator who sells content to agency founders. It is one anecdote, not a benchmark.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://growwstacks.com/blog/why-im-shutting-down-my-80k-month-ai-agency/ ; https://recapio.com/digest/ai-agency-is-a-trap-i-m-shutting-it-down-by-arseny-shatokhin ; https://videohighlight.com/v/gtz08vvqKF8 (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-22",
+   "claim": "Verification of E-157: Verisk/ISO introduced three optional generative-AI exclusion endorsements for commercial general liability on 2026-01-01 (CG 40 47, CG 40 48, CG 35 08), confirmed by several trade sources. One 2026 article counts 2,369 exclusion records in force across 49 states by mid-2026; E-157's '4,000+ filings across 49 states and DC' was not reproduced. A Berkley absolute AI exclusion for D&O, E&O and fiduciary lines is confirmed; the form number PC 51380 is not. Nothing found is specific to an EA or services firm's policy, and the firm's own policy was not supplied (G-061).",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://www.insurancejournal.com/magazines/mag-features/2026/12/07/894423.htm ; https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx ; https://www.independentagent.com/vu_resource/verisk-to-roll-out-new-general-liability-exclusions-for-generative-ai-exposures/ (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-23",
+   "claim": "Verification of E-167 and E-170: Ramp's Winter 2026 report page states the median business spends $16 on AI per employee per month (reference month appears to be September 2025; a later Ramp figure is $16.10-16.22 among businesses paying for AI). Bluevine's 2026 report (Centiment, n=942, 2026-04-07 to 04-09, owners of firms with 2-249 employees and $50,000 to $5 million revenue, stated as not representative) confirms data security 33% and accuracy distrust 31% as top barriers; the '22% completely confident' figure was not found directly, though syndicated coverage of the same survey says 78% do not trust AI to perform basic tasks. The Simply Business 86% and Small Business Expo 14.4% figures were not re-checked. These surveys cover mostly very small firms, not CEOs of 10-500 person companies.",
+   "source_tier": "T3",
+   "reliability": "B",
+   "locator": "https://ramp.com/reports/2026-winter-business-spending-report ; https://www.bluevine.com/blog/small-business-ai-trends-report-2026 ; https://stacker.com/stories/small-business/34-small-businesses-dont-trust-ai-basic-tasks (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-24",
+   "claim": "Verification of E-045 and E-046: the exact bands in F-012 (6-8x at about 50% recurring, 9-12x at 70%+, 4-7x staffing-like) were not reproduced. Advisor sources found give 8-11x EBITDA at 75% recurring and 10-15x at 85%+, time-and-materials and staff-augmentation revenue at 2-4 turns below a recurring-heavy book, a median of about 8.9x across 120 MSP transactions and 5-8x for smaller firms. The direction (more recurring revenue, higher multiple) holds across independent advisors; the specific bands are indicative, and the sources sell M&A advice.",
+   "source_tier": "T3",
+   "reliability": "C",
+   "locator": "https://www.ctacquisitions.com/guides/msp-ma-multiples-2026/ ; https://aventis-advisors.com/msp-valuation-multiples/ ; https://www.channelinsider.com/channel-business/mergers-and-acquisitions/msp-ma-recurring-revenue-operational-maturity/ (re-retrieved by the auditor through a web-search summary on 2026-12-21; page not opened)",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-25",
+   "claim": "Tier audit: 23 evidence records are tiered T2 but are vendor or platform pages (product blogs, help-center articles, partner-program pages, commercial terms, press releases) or an analyst press release, which the ledger defines as T3 (websites, vendor and analyst reports). T2 is reserved for regulators, registers, filings, statutes, official statistics and peer-reviewed research, and bench.md names no exception. Records: E-014, E-015, E-017, E-065, E-139, E-144, E-145, E-147, E-148, E-185, E-187, E-188, E-191, E-192, E-193, E-194, E-195, E-197, E-198, E-199, E-209, E-210, E-212. A vendor's own page is good evidence of what the vendor says about its own product or terms (reliability A or B) and stays usable; the tier changes, the grade does not. Genuine T2 in the file: E-036, E-066 (Census), E-084, E-085 (BLS), E-098 (St. Louis Fed), E-158 (Copyright Office), E-159 (FTC). In addition, 151 of 221 evidence records say in their locator that they were read from a search summary or snippet, not the page.",
+   "source_tier": "T1",
+   "reliability": "A",
+   "locator": "ledger.json, evidence array, source_tier and locator fields, read 2026-12-21",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  },
+  {
+   "id": "evidence-auditor-E-26",
+   "claim": "Recalculation of the financial seat's model (E-102, E-107, E-110, E-111, E-112, E-113, E-072). All arithmetic reproduces from the stated inputs. Three issues: (1) E-112 costs the 40 EA hours in the EA + Agents package at the pre-utilization loaded rate ($40/48/57) but costs agent-manager hours at the utilization-adjusted rate ($45/60/80); on one consistent basis the package costs $2,555/3,373/4,453 and contribution is 57/44/26%, not 61/52/41%, so it falls under 50% at the mid case. E-111 uses the same pre-utilization $48 for gross profit lost. (2) E-102's mid case is $48 / 0.75 = $64, rounded down to $60. (3) E-113's 150 builder hours and 25 hours a month are the same hours (153 hours over 6 months); F-080, F-136 and F-127 restate them as '150 builder hours and 25 founder hours a month', which double-counts, while E-113 itself leaves out selling time and management hours. Every input other than the BLS loading (E-085) and the part-time wage (E-086) is an assumption: delivery hours per agent (E-104), builder wage (E-103), utilization, bill rates (G-001).",
+   "source_tier": "T3",
+   "reliability": "D",
+   "locator": "auditor recalculation from ledger records E-102 to E-113 and E-072",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null,
+   "calc": "E-107: Managed (450 - (2.25h x 45/60/80 + 25)) / 450 = 72/64/54%, reproduces; at 3h + $50 = 59/49/36%, reproduces. E-110: 173 x 0.8 = 138.4h; / 2.25 = 61; / 5.5 = 25, reproduces. E-112 Agent Care 7.25h x 45/60/80 + 75 = 401/510/655, reproduces; Managed Agents 15h x 45/60/80 + 2h x 75/100/130 + 125 = 950/1,225/1,585, reproduces. EA + Agents as filed: 40h x 40/48/57 + 9h x 45/60/80 + (10h x 75/100/130)/3 + 100 = 2,355/2,893/3,533. Consistent basis: 40h x 45/60/80 = 1,800/2,400/3,200; + 405/540/720 + 250/333/433 + 100 = 2,555/3,373/4,453; CM = (6,000 - cost)/6,000 = 57.4/43.8/25.8%. E-072: 0.884^6 = 0.477; P(>=2 of 3) = 3p^2(1-p) + p^3 = 0.466; with p = 0.741^0.5 = 0.861 gives 0.947; both reproduce. F-021 base rate: 0.50 x 0.70 x 0.675 = 0.236, range 0.45 x 0.47 x 0.60 = 0.127 to 0.55 x 0.95 x 0.75 = 0.392; reproduces. Assumes the EA hours in the package are delivered hours that carry the same utilization loading as manager hours."
+  },
+  {
+   "id": "evidence-auditor-E-27",
+   "claim": "Re-verification of the single source behind E-002, E-076, E-117, E-130 and E-160 (all doc 04): the skills installed in the firm's Claude organization, as listed in this session on 2026-12-21, include a daily chief-of-staff briefing, a nightly inbox triage for one executive, evening transcript task capture, travel planner and tracker, discovery-call recap into the CRM, contract and proposal drafters, client onboarding and a skill-request intake. That confirms the library exists and is installed. It does not show run history, failures, hours or whether any executive acts on the output. The five records are one source recorded five times.",
+   "source_tier": "T1",
+   "reliability": "A",
+   "locator": "session skills list, 2026-12-21; documents/04-ai-at-hamilton-raye-and-agent-library.md",
+   "retrieved": "2026-12-21T01:47Z",
+   "recorded_by": "evidence-auditor",
+   "carried_from": null,
+   "reverified": null,
+   "supersedes": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "evidence-auditor-F-1",
+   "persona": "evidence-auditor",
+   "phase": 8,
+   "statement": "Audit of round r1-20261221. Of 66 headline findings, 43 hold and 23 are demoted (F-011, F-028, F-037, F-041, F-047, F-048, F-049, F-050, F-053, F-059, F-072, F-075, F-080, F-081, F-095, F-097, F-101, F-114, F-115, F-116, F-120, F-136, F-137): 17 were filed below the threshold (Inferred, Single-source, Low confidence or a grade the ledger does not have) and 6 fail after checking. Of the 43 that hold, 16 carry a correction or a lowered grade. The competitor prices the verdict will use are confirmed on the vendors' own pages through a second retrieval: O365HQ $950 a month, INSIDEA from $2,000 a month, MondayAgents $2,499 a month, Athena $3,000 or $3,600, Boldly about $2,600 for 40 hours, Magic $99 a week. Three price points need correcting: INSIDEA builds start at $14,500 (not from $24,500), Alpenglow's $1,200 setup and $250 a month exist only in doc 01, and Magic also lists a 'Managed Agents' tier ($99 a week, custom agents built and monitored by its staff), which contradicts the finding that no EA or VA firm sells this as a product. Kaseya's 48% and 13% hold but are one vendor survey reported twice. Pax8 dates hold (program 2026-06-08, 8os 2026-10-19, availability early 2027). Claude for Small Business trainer figures hold as of 2026-09-15. Regulatory dates: Anthropic policy 2026-11-12 holds, but the high-risk requirements were not tightened and apply to consumer-facing outputs; California ADMT 2027-01-01 holds; Colorado's 2024 act was repealed and replaced by SB 26-189, effective 2027-01-01. The financial model's arithmetic reproduces, with one costing inconsistency that takes the EA + Agents package to 44% contribution at the mid case; the $45-80 loaded cost is a model on one verified wage posting and a BLS ratio. The 25% base rate is a constructed estimate: only one of its three factors has a source, and that source measures marketing-agency retention. No finding in the file rests on a buyer, a user or a staff member of this firm; every demand, usage and staff-sentiment finding is inferred or drawn from surveys of other populations.",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "evidence_ids": [
+    "evidence-auditor-E-1",
+    "evidence-auditor-E-2",
+    "evidence-auditor-E-3",
+    "evidence-auditor-E-4",
+    "evidence-auditor-E-5",
+    "evidence-auditor-E-6",
+    "evidence-auditor-E-7",
+    "evidence-auditor-E-8",
+    "evidence-auditor-E-9",
+    "evidence-auditor-E-10",
+    "evidence-auditor-E-11",
+    "evidence-auditor-E-12",
+    "evidence-auditor-E-13",
+    "evidence-auditor-E-14",
+    "evidence-auditor-E-15",
+    "evidence-auditor-E-16",
+    "evidence-auditor-E-17",
+    "evidence-auditor-E-18",
+    "evidence-auditor-E-19",
+    "evidence-auditor-E-20",
+    "evidence-auditor-E-21",
+    "evidence-auditor-E-22",
+    "evidence-auditor-E-23",
+    "evidence-auditor-E-24",
+    "evidence-auditor-E-25",
+    "evidence-auditor-E-26",
+    "evidence-auditor-E-27"
+   ],
+   "status": "supporting",
+   "contested_by": [],
+   "so_what": "The market map and the platform picture are the solid part of the file: third-party, fresh, and mostly confirmed on a second pass. The demand, unit-economics and team parts are models and seat reasoning with no supplied data behind them, so the outlook should carry the widest band the rules allow, and the fastest way to narrow it is supplied data: a 30-day hours and failure log on the firm's own agents, current EA pay and bill rates, and one paid pre-sale conversation recorded in the buyer's words.",
+   "driver": "economics",
+   "extra": {
+    "headlines_checked": 66,
+    "held": [
+     "F-005",
+     "F-022",
+     "F-025",
+     "F-036",
+     "F-038",
+     "F-054",
+     "F-055",
+     "F-056",
+     "F-058",
+     "F-062",
+     "F-065",
+     "F-067",
+     "F-068",
+     "F-079",
+     "F-086",
+     "F-089",
+     "F-102",
+     "F-103",
+     "F-106",
+     "F-107",
+     "F-108",
+     "F-110",
+     "F-130",
+     "F-131",
+     "F-132",
+     "F-133",
+     "F-135",
+     "F-001",
+     "F-002",
+     "F-003",
+     "F-004",
+     "F-012",
+     "F-013",
+     "F-014",
+     "F-015",
+     "F-023",
+     "F-035",
+     "F-040",
+     "F-069",
+     "F-073",
+     "F-087",
+     "F-104",
+     "F-129"
+    ],
+    "downgraded": [
+     "F-001",
+     "F-002",
+     "F-003",
+     "F-004",
+     "F-012",
+     "F-013",
+     "F-014",
+     "F-015",
+     "F-023",
+     "F-035",
+     "F-040",
+     "F-069",
+     "F-073",
+     "F-087",
+     "F-104",
+     "F-129"
+    ],
+    "demoted": [
+     "F-011",
+     "F-028",
+     "F-037",
+     "F-041",
+     "F-047",
+     "F-048",
+     "F-049",
+     "F-050",
+     "F-053",
+     "F-059",
+     "F-072",
+     "F-075",
+     "F-080",
+     "F-081",
+     "F-095",
+     "F-097",
+     "F-101",
+     "F-114",
+     "F-115",
+     "F-116",
+     "F-120",
+     "F-136",
+     "F-137"
+    ],
+    "supporting_sampled": [
+     "F-006",
+     "F-016",
+     "F-021",
+     "F-024",
+     "F-026",
+     "F-027",
+     "F-029",
+     "F-030",
+     "F-032",
+     "F-033",
+     "F-063",
+     "F-066",
+     "F-134",
+     "F-138"
+    ],
+    "supporting_sampled_note": "14 of 71 supporting findings (20%) across market-competitive, valuation-precedent, financial, regulatory-policy, adversary and pre-mortem, plus all 19 non-headline findings of the four Low-competence seats. Results: financial calcs reproduce with one inconsistency (E-26); F-063 and F-066 corrected (E-12, E-13); four channel-partner findings cite the wrong evidence IDs; pre-mortem stories are graded Corroborated on Inferred inputs.",
+    "low_rated_checked": {
+     "product-positioning": [
+      "F-047",
+      "F-048",
+      "F-049",
+      "F-050",
+      "F-051",
+      "F-052",
+      "F-053"
+     ],
+     "end-user": [
+      "F-095",
+      "F-096",
+      "F-097",
+      "F-098",
+      "F-099",
+      "F-100",
+      "F-101"
+     ],
+     "employee": [
+      "F-112",
+      "F-113",
+      "F-114",
+      "F-115",
+      "F-116",
+      "F-117",
+      "F-118",
+      "F-119",
+      "F-120",
+      "F-121"
+     ],
+     "channel-partner": [
+      "F-122",
+      "F-123",
+      "F-124",
+      "F-125",
+      "F-126",
+      "F-127",
+      "F-128"
+     ]
+    },
+    "low_rated_result": "All 12 headlines filed by the four Low-competence seats are demoted. None of the four seats holds a headline after audit.",
+    "stakeholder_sections_thin": [
+     "end-user",
+     "employee",
+     "channel-partner",
+     "product-positioning (analyst, but its buyer-language claims are sentiment)",
+     "customer-buyer (survey-backed, but no buyer of this firm and survey populations are mostly firms under 250 staff and $5M revenue)",
+     "management claim 3 (F-075: no buyer evidence)"
+    ],
+    "correlated_exposure": [
+     {
+      "record": "E-104 (delivery hours per agent per month, modeled, reliability D, no supplied data)",
+      "findings": [
+       "F-024",
+       "F-026",
+       "F-027",
+       "F-029",
+       "F-030",
+       "F-032",
+       "F-033",
+       "F-037",
+       "F-040",
+       "F-041",
+       "F-114",
+       "F-134",
+       "F-136",
+       "F-139"
+      ],
+      "note": "Every unit-economics number and the capacity conflict C-004 descend from this one assumption; fourteen findings are one guess."
+     },
+     {
+      "record": "E-012 / E-038 (Kaseya 48% and 13%, one vendor survey; E-039 is the same release)",
+      "findings": [
+       "F-005",
+       "F-011",
+       "F-021",
+       "F-075",
+       "F-124",
+       "F-129"
+      ]
+     },
+     {
+      "record": "E-003 (O365HQ $950 a month, one small Microsoft partner's list price; verified)",
+      "findings": [
+       "F-001",
+       "F-003",
+       "F-005",
+       "F-006",
+       "F-047",
+       "F-048",
+       "F-086",
+       "F-088",
+       "F-091"
+      ],
+      "note": "The most cited record in the file (11 citations, two of them citation errors). It is one vendor; 'operate-only runs $950-2,000' is two vendors."
+     },
+     {
+      "record": "doc 04 (recorded five times: E-002, E-076, E-117, E-130, E-160)",
+      "findings": [
+       "F-040",
+       "F-054",
+       "F-073",
+       "F-135"
+      ],
+      "note": "One supplied snapshot, itself built from the installed skills list."
+     },
+     {
+      "record": "E-001 / E-074 / E-006 (Alpenglow $1,200 + $250, doc 01 only)",
+      "findings": [
+       "F-001",
+       "F-003",
+       "F-006",
+       "F-038",
+       "F-048"
+      ]
+     }
+    ],
+    "weakest_load_bearing": {
+     "record": "E-072",
+     "why": "The modeled renewal probability (0.47 to 0.95, midpoint 0.70, from two marketing-agency pages, one unstable) is the only sourced factor inside the 25% base rate in F-021; the other two factors are unsourced guesses.",
+     "score_effect": "If the chair treats the base rate as a neutral prior (50%) as skills/scoring directs when no useful rung has a published rate, the outlook moves by roughly 20 to 25 points at a typical driver index; no other record moves it by more than about 5.",
+     "weakest_inside_the_drivers": "E-104 (hours per agent): if real hours are double the modeled 2.25, the Managed tier falls under the milestone's 50% margin at mid cost and the economics driver drops by about 2 points (roughly 2 to 4 points of outlook)."
+    },
+    "recommended_band": {
+     "plus_minus": 25,
+     "floor": 20,
+     "rationale": "Per skills/scoring step 4: start 5; +3 because more than half the headlines rest on T3 (51 of 66 are majority-T3; 73% are T3-only, Inferred or cite no evidence record); +3 because headlines were demoted; +4 because load-bearing gaps are open (hours per agent G-003/G-019/G-024, rates G-001/G-018, no buyer evidence G-014/G-027); +5 because the base rate is a constructed estimate with no published rate at a useful rung. That is 20 before any unassessed driver. problem_demand and capital_risk have no Corroborated or supplied finding about this firm's demand or finances (no buyer evidence; accounting data not read), and economics is modeled only on the cost side; two unassessed drivers add 6, which reaches the cap of 25. The chair decides which drivers are unassessed; the band should not be narrower than 20."
+    },
+    "t3_or_inferred_share": {
+     "of_headlines_as_filed": "73% (48 of 66): 40 rest only on T3 evidence once vendor pages are re-tiered, 16 are graded Inferred or carry a non-ledger grade, 2 cite no evidence record; categories overlap",
+     "majority_t3": "77% (51 of 66)",
+     "of_headlines_held": "67% (29 of 43)",
+     "as_labelled_before_retiering": "25 of 66 T3-only"
+    },
+    "search_summary_share": "151 of 221 evidence records (68%) say they were read from a search summary or snippet. The auditor's own 28 verifications were also search retrievals; WebFetch to jobs.gusto.com was refused. A second retrieval that agrees raises confidence that the figure is on the page; it is not a page read.",
+    "base_rate_note": "The proposed 25% (range 15-40%) is arithmetically sound and honestly labelled Low/Inferred by its seat. It should be shown as the council's constructed estimate, not as a published base rate.",
+    "numbers_to_double_check": [
+     "Alpenglow $1,200 setup and $250 a month (doc 01 only)",
+     "Hamilton Raye full-time EA pay $35-40 an hour (not found publicly)",
+     "Bluevine 22% 'completely confident' figure",
+     "Verisk filings count (2,369 vs 4,000+)",
+     "First Page Sage sample of 418 agencies",
+     "Focus Digital churn figures (two versions live)",
+     "Magic 'Managed Agents' tier terms (what custom covers; first month free)",
+     "Colorado litigation status after May 2026",
+     "Claude Partner Network Registered-tier requirements"
+    ],
+    "searches_used": 28
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "evidence-auditor-C-1",
+   "description": "Whether a VA or EA firm already sells building and managing custom agents as a named product. F-002 and F-014 say none was found and describe Magic's agent as generic; a second Magic page lists a 'Managed Agents' tier at $99 a week, custom agents built by human technicians and monitored by a dedicated team.",
+   "evidence_ids": [
+    "E-024",
+    "evidence-auditor-E-9"
+   ],
+   "values": [
+    {
+     "source_tier": "T3",
+     "value": "Magic Agent $99 a week: generic AI agent with human fallback, not custom (E-024)"
+    },
+    {
+     "source_tier": "T3",
+     "value": "Magic 'Managed Agents' $99 a week, first month free: custom AI agents built and monitored by Magic staff (getmagic.com/claw)"
+    }
+   ],
+   "confidence_real": "Moderate",
+   "likely_cause": "scope",
+   "public_disclosure_relevant": false,
+   "raised_by": "evidence-auditor",
+   "resolution": null,
+   "resolved_by": null,
+   "ruling_id": null,
+   "tier": "1",
+   "tier_rationale": "It decides whether 'no EA firm sells this' can be said in the verdict and where the price anchor sits ($429 a month)."
+  }
+ ],
+ "gaps": [
+  {
+   "id": "evidence-auditor-G-1",
+   "expected": "Page-level reads of the web locators behind headline findings (vendor pricing pages, Kaseya PDF, Anthropic policy text, the firm's own job postings)",
+   "why_expected": "The charter asks whether each locator resolves and the source says what the record claims",
+   "searched": "28 web searches re-retrieving the load-bearing figures; WebFetch to jobs.gusto.com refused (host not in the session's allowed network domains)",
+   "status": "open",
+   "raised_to_principal": false,
+   "principal_could_supply": "Partly: the firm's own EA pay rates and bill rates (already G-001, G-018, G-053). The rest needs page access in the session's network settings."
+  },
+  {
+   "id": "evidence-auditor-G-2",
+   "expected": "The source page or screenshot behind doc 01's Alpenglow figures ($750 audit, $1,200 setup per system, $250 a month per system), pulled 2026-10-26",
+   "why_expected": "The figures appear in five findings and no public source carries them now (C-002)",
+   "searched": "Three searches across two seats; DesignRush and aiagentsdirectory listings",
+   "status": "open",
+   "raised_to_principal": true,
+   "principal_could_supply": "Yes: the URL or screenshot used on 2026-10-26"
+  }
+ ],
+ "handoffs": [
+  {
+   "id": "evidence-auditor-H-1",
+   "phase": 8,
+   "from": "evidence-auditor",
+   "to": "chair",
+   "item": "Apply the 23 demotions, the 16 grade changes, the four citation fixes (F-123, F-124, F-126, F-128), the status and grade value fixes, and the re-tiering of 23 vendor-page records from T2 to T3 listed in this file's demotions, downgrades and corrections arrays.",
+   "why": "Records are append-only; the chair applies audit outcomes at merge.",
+   "status": "open"
+  },
+  {
+   "id": "evidence-auditor-H-2",
+   "phase": 8,
+   "from": "evidence-auditor",
+   "to": "chair",
+   "item": "Decide and state the base-rate basis: neutral prior (50%) per skills/scoring, or the seat's constructed 25% shown as an estimate. Either way add the 5-point band penalty and say which was used.",
+   "why": "It is the largest single lever on the outlook (about 20 to 25 points) and rests on E-072.",
+   "status": "open"
+  },
+  {
+   "id": "evidence-auditor-H-3",
+   "phase": 8,
+   "from": "evidence-auditor",
+   "to": "chair",
+   "item": "Restate F-002 and F-014 in the assessment to reflect Magic's Managed Agents tier, and carry C-1 of this file to the requests list as a check the principal or a next round can close by reading the page.",
+   "why": "The verdict would otherwise say no EA or VA firm sells this.",
+   "status": "open"
+  }
+ ],
+ "handoff_answers": [
+  {
+   "handoff_id": "H-010",
+   "status": "answered",
+   "answer": "Kaseya 48%/13% confirmed on the press release, n more than 1,000, 'meaningful' undefined, ITPro is the same origin (evidence-auditor-E-5). First Page Sage 88.4% monthly and 8.6 months confirmed for 1-10 staff agencies; n=418 not confirmed (evidence-auditor-E-19). Focus Digital page has two live versions; keep at reliability C (evidence-auditor-E-20). The $80K agency is one self-report seen only through secondary write-ups (evidence-auditor-E-21). Base-rate arithmetic reproduces (evidence-auditor-E-26)."
+  },
+  {
+   "handoff_id": "H-046",
+   "status": "answered",
+   "answer": "Confirmed. The channel-partner file used zero-padded IDs for its own records, which the merge does not remap: F-124 E-001 should be E-207, F-128 and F-126 E-003 should be E-209, F-123 E-002 should be E-208. No other seat's file has the error."
+  }
+ ],
+ "contests": [
+  {
+   "finding_id": "F-011",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Single-source). The two sources are one origin: E-039 is press coverage of the Kaseya release in E-038 (auditor E-5). 'Meaningful revenue' is undefined, the survey is a vendor's, and the seat's own E-069 (GTIA: 35% of UK and Ireland IT providers earn 11-25% of revenue from AI services) points the other way. The 48%/13% figures stay usable inside F-005."
+  },
+  {
+   "finding_id": "F-028",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). A modeled cost (E-102, E-103 are reliability D). Verified inputs: BLS loading (auditor E-15) and the $28-32 part-time posting (auditor E-16). Not verified: the $35-40 full-time wage, utilization, benefits loading for this firm, whether EAs are employees or contractors; builder cost is an estimate with no wage data. Mid case computes to $64, not $60 (auditor E-26)."
+  },
+  {
+   "finding_id": "F-037",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Its distinguishing numbers ($1,350 a month and about $870 contribution) come from F-030 and E-111, a model on assumed bill rates (G-001) and assumed hours per agent (E-104). The 'only direct precedent' claim also needs revisiting after auditor E-9. The qualitative point (hours-saved shrink an hourly bill, E-114) is supplied evidence and stands as supporting."
+  },
+  {
+   "finding_id": "F-041",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred; a pilot design with modeled hours and costs (E-119, E-122 reliability D). Below the headline threshold as filed."
+  },
+  {
+   "finding_id": "F-047",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred by a Low-competence seat; states what a CEO would say back with no buyer language behind it (G-027). The E-128 citation in the text does not carry the price it is cited for."
+  },
+  {
+   "finding_id": "F-048",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Single-source). Low-competence seat. The claim that the term has no agreed meaning rests on one composite record (E-125, reliability C); the buyer's reaction ('is this IT support for AI?') is asserted with no buyer evidence, which the seat's own F-051 concedes."
+  },
+  {
+   "finding_id": "F-049",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Single-source). Filed as Single-source by a Low-competence seat; below the headline threshold as filed."
+  },
+  {
+   "finding_id": "F-050",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Low-competence seat. The prices in it are verified (auditor E-7, E-8, E-9) but the claim itself, that buyers repeat 'EA + agents' most easily, has no buyer test; the seat's own F-051 says no framing has buyer-side proof."
+  },
+  {
+   "finding_id": "F-053",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred by a Low-competence seat; a naming recommendation, not an evidenced finding."
+  },
+  {
+   "finding_id": "F-059",
+   "note": "evidence-auditor: DEMOTED from headline to open (confidence Low, evidence strength Inferred). Filed as Low and Inferred; it is one side of the unresolved conflict C-004 and stays open until the firm's own logs exist (G-019, G-024)."
+  },
+  {
+   "finding_id": "F-072",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred; a summary of the seat's other findings. Its Colorado line is out of date (auditor E-13)."
+  },
+  {
+   "finding_id": "F-075",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred. It records the absence of buyer evidence; absence found after search is a gap (G-014) and a request to the principal, not a headline."
+  },
+  {
+   "finding_id": "F-080",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as High confidence on Inferred evidence, which the threshold does not allow. It also double-counts E-113's hours (auditor E-26)."
+  },
+  {
+   "finding_id": "F-081",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred; rests on the modeled cannibalization case (F-030, E-111)."
+  },
+  {
+   "finding_id": "F-095",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). 'Indicated' is not a ledger grade. Evidence is two secondhand records graded D (a vendor blog citing Gartner, a 2023 consumer-app report). No user of the firm's agents was observed or quoted."
+  },
+  {
+   "finding_id": "F-097",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). 'Indicated' is not a ledger grade and confidence was High on reliability-D secondhand evidence (Reddit discussion reported by vendor articles). Sentiment asserted from the seat."
+  },
+  {
+   "finding_id": "F-101",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). 'Indicated' is not a ledger grade. The point that no user-side evidence was supplied is a gap (G-019, G-033); the Superhuman figures conflict with each other and are reliability D."
+  },
+  {
+   "finding_id": "F-114",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred by a Low-competence seat; arithmetic on two modeled capacities (C-004)."
+  },
+  {
+   "finding_id": "F-115",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred with no direct evidence record; staff sentiment asserted from the seat. No statement from any Hamilton Raye EA was supplied (G-052)."
+  },
+  {
+   "finding_id": "F-116",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). Filed as Inferred; staff and client sentiment asserted from the seat (G-052)."
+  },
+  {
+   "finding_id": "F-120",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Low, evidence strength Inferred). Filed as Low and Inferred; below the headline threshold as filed. Repeats the double-counted hours."
+  },
+  {
+   "finding_id": "F-136",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Single-source). The only direct evidence is one supplied record (E-116: the firm itself names founder capacity as a risk). The hour counts are modeled (F-033, F-041) and '150 builder hours and 25 founder hours a month' double-counts E-113 (auditor E-26). 'Every rival has more of them' is asserted."
+  },
+  {
+   "finding_id": "F-137",
+   "note": "evidence-auditor: DEMOTED from headline to supporting (confidence Moderate, evidence strength Inferred). 'Moderate' is not an evidence-strength grade. The case is built almost entirely on other findings, several of them Inferred (F-030, F-037, F-045)."
+  },
+  {
+   "finding_id": "F-001",
+   "note": "evidence-auditor: headline kept at High/Corroborated. Held. O365HQ $950, INSIDEA $2,000 and MondayAgents $2,499 are verified on the vendors' own pages (auditor E-1, E-2, E-4). Two corrections: INSIDEA builds start from $14,500 (standard $24,500), and the Alpenglow $1,200 + $250 figures rest on doc 01 only (auditor E-3, C-002)."
+  },
+  {
+   "finding_id": "F-002",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held with a correction. Magic lists a 'Managed Agents' tier at $99 a week described as custom AI agents built by human technicians and monitored by a dedicated team (auditor E-9). The statement that no large EA or VA firm sells building and managing custom agents as a named product should be restated as: one of those checked (Magic) does, at about $429 a month; none of the US premium EA firms does."
+  },
+  {
+   "finding_id": "F-003",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held. Boldly, Athena, Magic, O365HQ and INSIDEA rungs verified (auditor E-1, E-2, E-7, E-8, E-9). The $250 per system rung is unverified (auditor E-3)."
+  },
+  {
+   "finding_id": "F-004",
+   "note": "evidence-auditor: headline kept at High/Corroborated. Evidence strength lowered from Strong: the four records are vendor pages (T3 after re-tiering, auditor E-25), graded B and C, read from search summaries. Copilot Cowork general availability is verified (auditor E-17)."
+  },
+  {
+   "finding_id": "F-012",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held on direction only. The specific multiple bands were not reproduced (auditor E-24) and come from advisors who sell M&A services; quote as indicative."
+  },
+  {
+   "finding_id": "F-013",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held on the 46.2% gross-margin figure (auditor E-18). The 8.4% median adjusted EBITDA is Q1 2023 data (Q2 2024 average was 14.1%) and the $80K agency is one self-report (auditor E-21). A managed-services gross margin is not the same measure as the milestone's contribution margin on the managed portion, so 'caps' overstates it."
+  },
+  {
+   "finding_id": "F-014",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held with the same correction as F-002 (auditor E-9): Magic's Managed Agents tier is a VA firm selling built-and-monitored custom agents. Athena's price is verified (auditor E-7)."
+  },
+  {
+   "finding_id": "F-015",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held as a qualitative pattern across four independent operator accounts. Each number in it is a single self-report (auditor E-21), and the seat itself rejected these sources for the base rate as biased."
+  },
+  {
+   "finding_id": "F-023",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held for the comparison of the draft $500-1,500 against published setup bands. The hours covered and the Medium and Large prices are modeled (E-103, E-106, E-109, reliability D) and should be read as estimates."
+  },
+  {
+   "finding_id": "F-035",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Confidence lowered from High: this is a framing judgment resting on one supplied record and other findings, one of them Inferred (F-032)."
+  },
+  {
+   "finding_id": "F-040",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Confidence lowered from High. 'Has never logged' should read 'no log was supplied': doc 04 is silent, which is absence in one document (auditor E-27)."
+  },
+  {
+   "finding_id": "F-069",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held. The ISO forms and a Berkley absolute exclusion are confirmed by several trade sources (auditor E-22); the '4,000+ filings' count and the Berkley form number are not. The firm's own policy was not supplied (G-061)."
+  },
+  {
+   "finding_id": "F-073",
+   "note": "evidence-auditor: headline kept at High/Corroborated. Evidence strength lowered from Strong: four records from the firm's own documents, graded B and C, are one origin (auditor E-27). 'Builds' is confirmed by the installed library; 'runs' has no run log behind it."
+  },
+  {
+   "finding_id": "F-087",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held. 33% and 31% confirmed; the 22% figure not found directly (auditor E-23). The survey populations are mostly very small firms, not the 10-500 person buyer."
+  },
+  {
+   "finding_id": "F-104",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held. Select-tier thresholds confirmed by two secondary sources; Services Track launch date is 2026-06-03 per Anthropic (auditor E-11). Registered-tier requirements remain unconfirmed (C-006, G-049)."
+  },
+  {
+   "finding_id": "F-129",
+   "note": "evidence-auditor: headline kept at Moderate/Corroborated. Held. The 8os and 8bot announcement date and the early-2027 availability are verified (auditor E-6); one report says early access excludes production use and no price exists yet, so the timing in the finding is a forecast."
+  },
+  {
+   "finding_id": "F-063",
+   "note": "evidence-auditor: Anthropic's announcement says the high-risk requirements did not change; the section was rewritten and applies to consumer-facing outputs, not business-to-business use (evidence-auditor-E-12). 'Tightened' is not supported. Date 2026-11-12 confirmed."
+  },
+  {
+   "finding_id": "F-066",
+   "note": "evidence-auditor: California dates confirmed (evidence-auditor-E-14). Colorado: SB 24-205 was repealed and replaced by SB 26-189, signed 2026-05-14, effective 2027-01-01, narrower scope, enforcement stayed pending the xAI motion (evidence-auditor-E-13). Replace 'delayed, restructured and in litigation; status unconfirmed' with that."
+  },
+  {
+   "finding_id": "F-021",
+   "note": "evidence-auditor: arithmetic reproduces (evidence-auditor-E-26) but two of three factors (45-55% acquisition, 0.6-0.75 margin) have no source, and the renewal factor runs from 0.47 to 0.95 depending on which marketing-agency page is used, one of which is unstable (evidence-auditor-E-19, E-20). By skills/scoring this is 'no published rate at any useful rung': the 25% is a constructed estimate and carries the neutral-prior band penalty whichever number the chair uses."
+  },
+  {
+   "finding_id": "F-032",
+   "note": "evidence-auditor: the EA + Agents package margin is 57/44/26% on a consistent cost basis, not 61/52/41% (evidence-auditor-E-26)."
+  },
+  {
+   "finding_id": "F-033",
+   "note": "evidence-auditor: 150 builder hours and 25 hours a month are the same hours; later findings double-count them (evidence-auditor-E-26)."
+  },
+  {
+   "finding_id": "F-006",
+   "note": "evidence-auditor: the $250 per system figure attributed to Alpenglow is unverified in any public source (evidence-auditor-E-3)."
+  },
+  {
+   "finding_id": "F-123",
+   "note": "evidence-auditor: citation error. 'E-002' in this finding is the seat's own temp ID and should read E-208 (referral-fee norms); ledger E-002 is the firm's agent library."
+  },
+  {
+   "finding_id": "F-124",
+   "note": "evidence-auditor: citation error (answers H-046). 'E-001' should read E-207 (Pax8 MIP), corroborated by E-010 and evidence-auditor-E-6; ledger E-001 is the firm's draft tiers. Status 'supported' is not a ledger status; read as supporting."
+  },
+  {
+   "finding_id": "F-126",
+   "note": "evidence-auditor: citation error. 'E-003' should read E-209 (Claude Partner Network); ledger E-003 is O365HQ pricing."
+  },
+  {
+   "finding_id": "F-128",
+   "note": "evidence-auditor: citation error (answers H-046). 'E-003' should read E-209, corroborated by E-185 and evidence-auditor-E-11. With the right records the finding is Corroborated; status 'supported' should read supporting."
+  },
+  {
+   "finding_id": "F-099",
+   "note": "evidence-auditor: 'Indicated' is not a ledger grade; read as Inferred."
+  },
+  {
+   "finding_id": "F-134",
+   "note": "evidence-auditor: 'Moderate' is not an evidence-strength grade; the finding rests on modeled records (reliability D) and reads as Inferred."
+  },
+  {
+   "finding_id": "F-138",
+   "note": "evidence-auditor: a pre-mortem story built on Inferred findings (F-075, F-052, F-042) is Inferred, not Corroborated. Same for F-139, F-140 and F-141."
+  }
+ ],
+ "demotions": [
+  {
+   "finding_id": "F-011",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "reason": "The two sources are one origin: E-039 is press coverage of the Kaseya release in E-038 (auditor E-5). 'Meaningful revenue' is undefined, the survey is a vendor's, and the seat's own E-069 (GTIA: 35% of UK and Ireland IT providers earn 11-25% of revenue from AI services) points the other way. The 48%/13% figures stay usable inside F-005.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-028",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "A modeled cost (E-102, E-103 are reliability D). Verified inputs: BLS loading (auditor E-15) and the $28-32 part-time posting (auditor E-16). Not verified: the $35-40 full-time wage, utilization, benefits loading for this firm, whether EAs are employees or contractors; builder cost is an estimate with no wage data. Mid case computes to $64, not $60 (auditor E-26).",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-037",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Its distinguishing numbers ($1,350 a month and about $870 contribution) come from F-030 and E-111, a model on assumed bill rates (G-001) and assumed hours per agent (E-104). The 'only direct precedent' claim also needs revisiting after auditor E-9. The qualitative point (hours-saved shrink an hourly bill, E-114) is supplied evidence and stands as supporting.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-041",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred; a pilot design with modeled hours and costs (E-119, E-122 reliability D). Below the headline threshold as filed.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-047",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred by a Low-competence seat; states what a CEO would say back with no buyer language behind it (G-027). The E-128 citation in the text does not carry the price it is cited for.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-048",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "reason": "Low-competence seat. The claim that the term has no agreed meaning rests on one composite record (E-125, reliability C); the buyer's reaction ('is this IT support for AI?') is asserted with no buyer evidence, which the seat's own F-051 concedes.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-049",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "reason": "Filed as Single-source by a Low-competence seat; below the headline threshold as filed.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-050",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Low-competence seat. The prices in it are verified (auditor E-7, E-8, E-9) but the claim itself, that buyers repeat 'EA + agents' most easily, has no buyer test; the seat's own F-051 says no framing has buyer-side proof.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-053",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred by a Low-competence seat; a naming recommendation, not an evidenced finding.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-059",
+   "from_status": "headline",
+   "to_status": "open",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Low and Inferred; it is one side of the unresolved conflict C-004 and stays open until the firm's own logs exist (G-019, G-024).",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-072",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred; a summary of the seat's other findings. Its Colorado line is out of date (auditor E-13).",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-075",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred. It records the absence of buyer evidence; absence found after search is a gap (G-014) and a request to the principal, not a headline.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-080",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as High confidence on Inferred evidence, which the threshold does not allow. It also double-counts E-113's hours (auditor E-26).",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-081",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred; rests on the modeled cannibalization case (F-030, E-111).",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-095",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "'Indicated' is not a ledger grade. Evidence is two secondhand records graded D (a vendor blog citing Gartner, a 2023 consumer-app report). No user of the firm's agents was observed or quoted.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-097",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "'Indicated' is not a ledger grade and confidence was High on reliability-D secondhand evidence (Reddit discussion reported by vendor articles). Sentiment asserted from the seat.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-101",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "'Indicated' is not a ledger grade. The point that no user-side evidence was supplied is a gap (G-019, G-033); the Superhuman figures conflict with each other and are reliability D.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-114",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred by a Low-competence seat; arithmetic on two modeled capacities (C-004).",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-115",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred with no direct evidence record; staff sentiment asserted from the seat. No statement from any Hamilton Raye EA was supplied (G-052).",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-116",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Inferred; staff and client sentiment asserted from the seat (G-052).",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-120",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Low",
+   "evidence_strength": "Inferred",
+   "reason": "Filed as Low and Inferred; below the headline threshold as filed. Repeats the double-counted hours.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-136",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Single-source",
+   "reason": "The only direct evidence is one supplied record (E-116: the firm itself names founder capacity as a risk). The hour counts are modeled (F-033, F-041) and '150 builder hours and 25 founder hours a month' double-counts E-113 (auditor E-26). 'Every rival has more of them' is asserted.",
+   "restorable_by": "principal only, through a judgment-call record"
+  },
+  {
+   "finding_id": "F-137",
+   "from_status": "headline",
+   "to_status": "supporting",
+   "confidence": "Moderate",
+   "evidence_strength": "Inferred",
+   "reason": "'Moderate' is not an evidence-strength grade. The case is built almost entirely on other findings, several of them Inferred (F-030, F-037, F-045).",
+   "restorable_by": "principal only, through a judgment-call record"
+  }
+ ],
+ "downgrades": [
+  {
+   "finding_id": "F-001",
+   "status": "headline",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "note": "Held. O365HQ $950, INSIDEA $2,000 and MondayAgents $2,499 are verified on the vendors' own pages (auditor E-1, E-2, E-4). Two corrections: INSIDEA builds start from $14,500 (standard $24,500), and the Alpenglow $1,200 + $250 figures rest on doc 01 only (auditor E-3, C-002)."
+  },
+  {
+   "finding_id": "F-002",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held with a correction. Magic lists a 'Managed Agents' tier at $99 a week described as custom AI agents built by human technicians and monitored by a dedicated team (auditor E-9). The statement that no large EA or VA firm sells building and managing custom agents as a named product should be restated as: one of those checked (Magic) does, at about $429 a month; none of the US premium EA firms does."
+  },
+  {
+   "finding_id": "F-003",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held. Boldly, Athena, Magic, O365HQ and INSIDEA rungs verified (auditor E-1, E-2, E-7, E-8, E-9). The $250 per system rung is unverified (auditor E-3)."
+  },
+  {
+   "finding_id": "F-004",
+   "status": "headline",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "note": "Evidence strength lowered from Strong: the four records are vendor pages (T3 after re-tiering, auditor E-25), graded B and C, read from search summaries. Copilot Cowork general availability is verified (auditor E-17)."
+  },
+  {
+   "finding_id": "F-012",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held on direction only. The specific multiple bands were not reproduced (auditor E-24) and come from advisors who sell M&A services; quote as indicative."
+  },
+  {
+   "finding_id": "F-013",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held on the 46.2% gross-margin figure (auditor E-18). The 8.4% median adjusted EBITDA is Q1 2023 data (Q2 2024 average was 14.1%) and the $80K agency is one self-report (auditor E-21). A managed-services gross margin is not the same measure as the milestone's contribution margin on the managed portion, so 'caps' overstates it."
+  },
+  {
+   "finding_id": "F-014",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held with the same correction as F-002 (auditor E-9): Magic's Managed Agents tier is a VA firm selling built-and-monitored custom agents. Athena's price is verified (auditor E-7)."
+  },
+  {
+   "finding_id": "F-015",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held as a qualitative pattern across four independent operator accounts. Each number in it is a single self-report (auditor E-21), and the seat itself rejected these sources for the base rate as biased."
+  },
+  {
+   "finding_id": "F-023",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held for the comparison of the draft $500-1,500 against published setup bands. The hours covered and the Medium and Large prices are modeled (E-103, E-106, E-109, reliability D) and should be read as estimates."
+  },
+  {
+   "finding_id": "F-035",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Confidence lowered from High: this is a framing judgment resting on one supplied record and other findings, one of them Inferred (F-032)."
+  },
+  {
+   "finding_id": "F-040",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Confidence lowered from High. 'Has never logged' should read 'no log was supplied': doc 04 is silent, which is absence in one document (auditor E-27)."
+  },
+  {
+   "finding_id": "F-069",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held. The ISO forms and a Berkley absolute exclusion are confirmed by several trade sources (auditor E-22); the '4,000+ filings' count and the Berkley form number are not. The firm's own policy was not supplied (G-061)."
+  },
+  {
+   "finding_id": "F-073",
+   "status": "headline",
+   "confidence": "High",
+   "evidence_strength": "Corroborated",
+   "note": "Evidence strength lowered from Strong: four records from the firm's own documents, graded B and C, are one origin (auditor E-27). 'Builds' is confirmed by the installed library; 'runs' has no run log behind it."
+  },
+  {
+   "finding_id": "F-087",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held. 33% and 31% confirmed; the 22% figure not found directly (auditor E-23). The survey populations are mostly very small firms, not the 10-500 person buyer."
+  },
+  {
+   "finding_id": "F-104",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held. Select-tier thresholds confirmed by two secondary sources; Services Track launch date is 2026-06-03 per Anthropic (auditor E-11). Registered-tier requirements remain unconfirmed (C-006, G-049)."
+  },
+  {
+   "finding_id": "F-129",
+   "status": "headline",
+   "confidence": "Moderate",
+   "evidence_strength": "Corroborated",
+   "note": "Held. The 8os and 8bot announcement date and the early-2027 availability are verified (auditor E-6); one report says early access excludes production use and no price exists yet, so the timing in the finding is a forecast."
+  }
+ ],
+ "corrections": [
+  {
+   "type": "citation",
+   "finding_id": "F-123",
+   "replace": "E-002",
+   "with": "E-208"
+  },
+  {
+   "type": "citation",
+   "finding_id": "F-124",
+   "replace": "E-001",
+   "with": "E-207"
+  },
+  {
+   "type": "citation",
+   "finding_id": "F-126",
+   "replace": "E-003",
+   "with": "E-209"
+  },
+  {
+   "type": "citation",
+   "finding_id": "F-128",
+   "replace": "E-003",
+   "with": "E-209"
+  },
+  {
+   "type": "status_value",
+   "finding_ids": [
+    "F-122",
+    "F-123",
+    "F-124",
+    "F-125",
+    "F-126",
+    "F-127",
+    "F-128"
+   ],
+   "replace": "supported",
+   "with": "supporting"
+  },
+  {
+   "type": "evidence_strength_value",
+   "finding_ids": [
+    "F-095",
+    "F-097",
+    "F-099",
+    "F-101"
+   ],
+   "replace": "Indicated",
+   "with": "Inferred"
+  },
+  {
+   "type": "evidence_strength_value",
+   "finding_ids": [
+    "F-134",
+    "F-137"
+   ],
+   "replace": "Moderate",
+   "with": "Inferred"
+  },
+  {
+   "type": "source_tier",
+   "evidence_ids": [
+    "E-014",
+    "E-015",
+    "E-017",
+    "E-065",
+    "E-139",
+    "E-144",
+    "E-145",
+    "E-147",
+    "E-148",
+    "E-185",
+    "E-187",
+    "E-188",
+    "E-191",
+    "E-192",
+    "E-193",
+    "E-194",
+    "E-195",
+    "E-197",
+    "E-198",
+    "E-199",
+    "E-209",
+    "E-210",
+    "E-212"
+   ],
+   "replace": "T2",
+   "with": "T3",
+   "see": "evidence-auditor-E-25"
+  }
+ ]
+}

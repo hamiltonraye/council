@@ -8,7 +8,7 @@ created: 2026-12-21
 ## Benches
 | slug | name | role | noun | efforts | last round |
 | --- | --- | --- | --- | --- | --- |
-| hamilton-raye-founder | Hamilton Raye founder | Founder and CEO, Hamilton Raye | idea | agent-builders | r1 (in progress) |
+| hamilton-raye-founder | Hamilton Raye founder | Founder and CEO, Hamilton Raye | idea | agent-builders | r1-20261221: 26% ±23 |
 ## Hats not yet benched
 - Meeting Score (product founder), if a separate bench is wanted later
 ## Cloud
